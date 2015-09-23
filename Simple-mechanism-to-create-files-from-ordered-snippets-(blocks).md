@@ -57,7 +57,7 @@ The specified source directories are scanned in the order they appear on the com
     (R92, R93)
   - **D92** For st.cmd generation, the script is run from the Makefile in the IOC startup directory.<br/>
     (R91)
-  - **D92** The output file name is set on the command line.<br/>
+  - **D93** The output file name is set on the command line.<br/>
     (R02)
 
 ## Example
