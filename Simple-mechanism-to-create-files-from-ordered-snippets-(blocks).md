@@ -17,7 +17,8 @@ The specified source directories are scanned in the order they appear on the com
   - **R01** Ordering of snippets shall be well-defined and comprehensive.
   - **R02** There shall be no assumptions being made on the output file (st.cmd) name, schema, sections and content.
   - **R11** Files that are recognizable as backup files shall be ignored.
-  - **R12** There shall be an easy way to mark a snippet as "don't use" without removing it.
+  - **R12** There shall be a way to mark a snippet as "don't use" without removing it.
+  - **R13** There shall be a way to restrict the input files to those have a specified extension (suffix).
   - **R21** Macro expansion shall be done on snippet content.
   - **R31** Multiple ordered source directories shall be supported, to allow global/local scopes.
   - **R32** The contents (snippets) of all source directories shall be merged, using a global snippet ordering.
@@ -40,6 +41,8 @@ The specified source directories are scanned in the order they appear on the com
     (R33, R34)
   - **D03** Snippet names containing a dot ('.') or ending with a tilde ('~') result in the snippet being ignored.<br/>
     (R11, R12)
+  - **D04** By command line option, names can be restricted to match a specific pattern, taking precedence over D03.<br/>
+    (R13)
 
 ### Multiple Source Directories
   - **D11** Script takes arbitrary number of directories as arguments, which are evaluated in the order they appear on the command line. Evaluation of a directory puts snippets into a global sorted list of snippets, honoring command tags in snippet names.<br/>
