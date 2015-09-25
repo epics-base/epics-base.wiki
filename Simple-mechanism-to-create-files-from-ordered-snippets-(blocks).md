@@ -16,6 +16,7 @@ The specified source directories are scanned in the order they appear on the com
 ### Functional
   - **R01** Ordering of snippets shall be well-defined and comprehensive.
   - **R02** There shall be no assumptions being made on the output file (st.cmd) name, schema, sections and content.
+  - **R03** The mechanism shall be deterministic, so that the same inputs always generate the same output.
   - **R11** Files that are recognizable as backup files shall be ignored.
   - **R12** There shall be a way to mark a snippet as "don't use" without removing it.
   - **R13** There shall be a way to restrict the input files to those having a specified extension (suffix).
@@ -32,8 +33,8 @@ The specified source directories are scanned in the order they appear on the com
 
 ## Design Specification
 ### Snippet Naming
-  - **D01** Snippet names start with a non-negative integer number that determines the order they appear in the output.<br/>
-    (R01, R02)
+  - **D01** Snippet names start with a non-negative integer number that determines the order they appear in the output. Snippets starting with the same number are ordered alphabetically.<br/>
+    (R01, R02, R03)
   - **D02** Snippet names may have a single capital letter as prefix that allows to control how snippets with the same number are treated:<br/>
     A - Add: snippet is added to existing snippets with the same number (default, may be omitted).<br/>
     R - Replace: snippet replaces all existing snippets (from source directories earlier on the command line) with the same number.<br/>
