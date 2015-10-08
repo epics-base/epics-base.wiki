@@ -40,7 +40,7 @@ The specified source directories are scanned in the order they appear on the com
     R - Replace: snippet replaces all existing snippets (from source directories earlier on the command line) with the same number.<br/>
     D - Default: snippet is being replaced by any non-default snippet with the same number. (Defaults from directories later on the command line overwrite defaults from directories scanned earlier.)<br/>
     (R33, R34)
-  - **D03** Snippet names containing a dot ('.') or ending with a tilde ('~') result in the snippet being ignored.<br/>
+  - **D03** Snippet names starting with a dot ('.') or ending with a tilde ('~') result in the snippet being ignored.<br/>
     (R11, R12)
   - **D04** By command line option, names can be restricted to match a specific pattern, taking precedence over D03.<br/>
     (R13)
