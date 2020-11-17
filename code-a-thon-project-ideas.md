@@ -44,3 +44,4 @@ May be a good task for someone with an interest in RT Linux.
 
 Add/expand the `iocshFuncDef::usage` message for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
+Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
