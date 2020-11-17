@@ -1,0 +1,37 @@
+# Code-a-thon project ideas
+
+Collection of projected ideas for codeathon sessions.
+
+Bugs tagged 'codeathon' https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon
+
+## Rework `class epicsTime`
+
+Added by: @mdavidsaver
+Claimed by: ?
+Difficulty: low
+
+Currently, the C support routines for `struct epicsTimeStamp` are implemented using `class epicsTime`.
+The definition of these two structures is different.  This leads to eg. incorrect handling of overflow on targets where `sizeof(long)==8`.
+Also, epicsTime.cpp contains a lot of unused complexity which attempts to handle the possibility of `time_t` being floating point.
+
+I think it would be beneficial to rework epicsTime.cpp so that the c++ class was a wrapper around the C struct and support functions.
+The possibility of some future target having a floating point `time_t` could be detected with a `STATIC_ASSERT()`,
+allowing simpler/faster integer arithmetic to be used.
+
+The code to be changed has test coverage in epicsTimeTest.cpp.  So I think it should be a mostly mechanical exercise.
+
+## Periodic SCAN tasks use `clock_nanosleep()`
+
+Added by: @mdavidsaver
+Claimed by: ?
+Difficulty: high
+
+Currently `periodicTask()` in dbScan.c uses relative sleeps coupled with measurement logic which attempts to provide accurate rates.
+Recommended practice favors deadline sleeps.  eg. POSIX 2011 adds `clock_nanosleep(CLOCK_MONOTONIC, TIMER_ABSTIME, ...)`.
+
+Explore the possibility and benefits of changing some/all targets to use a deadline sleep.
+If portability proves impossible, I think it would still be worthwhile to have a special
+case for POSIX targets using `clock_nanosleep()`.
+
+The difficulty of this task is first in investigating portability, and second in measuring effects.
+May be a good task for someone with an interest in RT Linux.
