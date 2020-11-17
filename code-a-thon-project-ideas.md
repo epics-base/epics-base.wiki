@@ -35,3 +35,12 @@ case for POSIX targets using `clock_nanosleep()`.
 
 The difficulty of this task is first in investigating portability, and second in measuring effects.
 May be a good task for someone with an interest in RT Linux.
+
+## Add help for iocsh commands
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: low
+
+Add/expand the `iocshFuncDef::usage` message for the builtin IOC shell commands.
+This string is printed by `help <cmd>`.
