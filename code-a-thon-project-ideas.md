@@ -6,9 +6,9 @@ Bugs tagged 'codeathon' https://bugs.launchpad.net/epics-base/+bugs?field.tag=co
 
 ## Rework `class epicsTime`
 
-Added by: @mdavidsaver
-Claimed by: ?
-Difficulty: low
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: low
 
 Currently, the C support routines for `struct epicsTimeStamp` are implemented using `class epicsTime`.
 The definition of these two structures is different.  This leads to eg. incorrect handling of overflow on targets where `sizeof(long)==8`.
@@ -22,9 +22,9 @@ The code to be changed has test coverage in epicsTimeTest.cpp.  So I think it sh
 
 ## Periodic SCAN tasks use `clock_nanosleep()`
 
-Added by: @mdavidsaver
-Claimed by: ?
-Difficulty: high
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: high
 
 Currently `periodicTask()` in dbScan.c uses relative sleeps coupled with measurement logic which attempts to provide accurate rates.
 Recommended practice favors deadline sleeps.  eg. POSIX 2011 adds `clock_nanosleep(CLOCK_MONOTONIC, TIMER_ABSTIME, ...)`.
