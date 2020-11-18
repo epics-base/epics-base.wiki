@@ -2,7 +2,11 @@
 
 Collection of projected ideas for codeathon sessions.
 
-Bugs tagged 'codeathon' https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon
+Bugs tagged 'codeathon'
+
+https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon
+
+https://github.com/epics-base/epics-base/labels/Codeathon
 
 ## Rework `class epicsTime`
 
