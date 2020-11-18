@@ -58,4 +58,4 @@ Most of these commands were documented in the [Application Developers Guide](htt
 
 https://github.com/epics-base/pvAccessCPP/issues/168
 
-Rework pvget/put/... argument parsing to distinguish eg. `A==0` from `field=0`.
+Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `value=A==0`) from `field=0`.
