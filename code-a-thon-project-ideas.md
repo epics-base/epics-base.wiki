@@ -12,7 +12,7 @@ https://github.com/epics-base/epics-base/labels/Codeathon
 
 * Added by: @mdavidsaver
 * Claimed by: ?
-* Difficulty: low
+* Difficulty: moderate
 
 Currently, the C support routines for `struct epicsTimeStamp` are implemented using `class epicsTime`.
 The definition of these two structures is different.  This leads to eg. incorrect handling of overflow on targets where `sizeof(long)==8`.
