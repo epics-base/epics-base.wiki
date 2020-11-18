@@ -49,3 +49,13 @@ May be a good task for someone with an interest in RT Linux.
 Add/expand the `iocshFuncDef::usage` message for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
+
+## pvtools argument handling
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: moderate
+
+https://github.com/epics-base/pvAccessCPP/issues/168
+
+Rework pvget/put/... argument parsing to distinguish eg. `A==0` from `field=0`.
