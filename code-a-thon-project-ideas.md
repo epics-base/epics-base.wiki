@@ -59,3 +59,13 @@ Most of these commands were documented in the [Application Developers Guide](htt
 https://github.com/epics-base/pvAccessCPP/issues/168
 
 Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `value=A==0`) from `field=0`.
+
+## Cleanup warnings
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: low/moderate
+
+Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Triage the various warnings.  Identify any actual issues, and quiet false positives.
+
+A task for multiple people working together.  eg. could be partitioned by module and/or compiler.
