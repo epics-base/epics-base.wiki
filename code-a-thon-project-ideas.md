@@ -2,11 +2,10 @@
 
 Collection of projected ideas for codeathon sessions.
 
-Bugs tagged 'codeathon'
+## Bugs tagged 'codeathon'
 
-https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon
-
-https://github.com/epics-base/epics-base/labels/Codeathon
+* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon)
+* [On GitHub](https://github.com/epics-base/epics-base/labels/Codeathon)
 
 ## Rework `class epicsTime`
 
@@ -46,7 +45,7 @@ May be a good task for someone with an interest in RT Linux.
 * Claimed by: ?
 * Difficulty: low
 
-Add/expand the `iocshFuncDef::usage` message for the builtin IOC shell commands.
+Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
 
@@ -56,11 +55,11 @@ Most of these commands were documented in the [Application Developers Guide](htt
 * Claimed by: ?
 * Difficulty: moderate
 
-https://github.com/epics-base/pvAccessCPP/issues/168
+See https://github.com/epics-base/pvAccessCPP/issues/168
 
 Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `value=A==0`) from `field=0`.
 
-## Cleanup warnings
+## Cleanup compiler warnings
 
 * Added by: @mdavidsaver
 * Claimed by: ?
@@ -69,3 +68,14 @@ Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `va
 Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Triage the various warnings.  Identify any actual issues, and quiet false positives.
 
 A task for multiple people working together.  eg. could be partitioned by module and/or compiler.
+
+## Improve the CAS error message generated when an IOC gets port-scanned
+
+* Added by: @anjohnson
+* Claimed by: ?
+* Difficulty: moderate
+
+Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
+
+The code that needs changing is in [camessage.c::camessage()](https://github.com/epics-base/epics-base/blob/7050bded319cafcb92b14ff82a95716aa44dffcd/modules/database/src/ioc/rsrv/camessage.c#L2453).
+In the case described in tech-talk above, checking the condition `msg.m_cmmd < NELEMENTS(tcpJumpTable)` would have indicated that the TCP socket was not opened by a real CA client. There may be better ways to distinguish the first message received over TCP from a pre-3.12.0-beta1 client, but the IOC should attempt to detect non-CA clients and report them as such.
