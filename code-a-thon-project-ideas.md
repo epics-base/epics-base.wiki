@@ -49,6 +49,18 @@ Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
 
+## Teach iocsh about the current directory
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: low
+
+Currently there is no special handling of `${PWD}` and `%CD%`.
+So these not effected by any `cd ...` appearing in an iocsh script, which can be surprising.
+
+This could be accomplished in `iocshBody()` (in iocsh.cpp) with a `getcwd()` and `macPutValue()`.
+
+
 ## pvtools argument handling
 
 * Added by: @mdavidsaver
