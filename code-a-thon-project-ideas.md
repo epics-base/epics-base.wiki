@@ -110,7 +110,7 @@ A compress record e.g. showing the average of a signal over the last hour would 
 * Claimed by: ?
 * Difficulty: high
 
-Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gateway/issues/33)
+Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gateway/issues/33).
 
 Commit [90b24a7](https://github.com/epics-extensions/ca-gateway/commit/90b24a75da26591b73bc200f146ecace0f74b5f9) in the CA Gateway introduced an erroneous behaviour that makes array type data stop working through the Gateway after doing a `caget -d37 ...` on the channel.
 
