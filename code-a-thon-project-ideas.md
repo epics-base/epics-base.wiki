@@ -101,6 +101,7 @@ In the case described in tech-talk above, checking the condition `msg.m_cmmd < N
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00239.php).
 
 As described in the tech-talk thread, after adding a field to the record to switch on this option, the compress record would not wait until the input buffers are filled before starting to execute its algorithm, but provide best effort on a partial buffer before that.
+
 A compress record e.g. showing the average of a signal over the last hour would benefit from showing the average of all samples it has until the ring buffer is full (i.e., during the first hour after reboot). The record should signal the "incomplete buffer" mode by setting STAT/SEVR - with the severity being configurable, probably.
 
 ## Fix CA Gateway bug that stops arrays from working after doing a `caget -d37 ...`
@@ -110,5 +111,7 @@ A compress record e.g. showing the average of a signal over the last hour would 
 * Difficulty: high
 
 Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gateway/issues/33)
+
 Commit [90b24a7](https://github.com/epics-extensions/ca-gateway/commit/90b24a75da26591b73bc200f146ecace0f74b5f9) in the CA Gateway introduced an erroneous behaviour that makes array type data stop working through the Gateway after doing a `caget -d37 ...` on the channel.
-**Public Announcement: The CA Gateway could use a maintainer.**
+
+**Public Announcement: The CA Gateway could really use a maintainer.**
