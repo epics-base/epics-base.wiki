@@ -91,3 +91,24 @@ Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
 
 The code that needs changing is in [camessage.c::camessage()](https://github.com/epics-base/epics-base/blob/7050bded319cafcb92b14ff82a95716aa44dffcd/modules/database/src/ioc/rsrv/camessage.c#L2453).
 In the case described in tech-talk above, checking the condition `msg.m_cmmd < NELEMENTS(tcpJumpTable)` would have indicated that the TCP socket was not opened by a real CA client. There may be better ways to distinguish the first message received over TCP from a pre-3.12.0-beta1 client, but the IOC should attempt to detect non-CA clients and report them as such.
+
+## Improve the compress record to work while buffers are partially filled
+
+* Added by: @ralphlange
+* Claimed by: ?
+* Difficulty: moderate
+
+Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00239.php).
+
+As described in the tech-talk thread, after adding a field to the record to switch on this option, the compress record would not wait until the input buffers are filled before starting to execute its algorithm, but provide best effort on a partial buffer before that.
+A compress record e.g. showing the average of a signal over the last hour would benefit from showing the average of all samples it has until the ring buffer is full (i.e., during the first hour after reboot). The record should signal the "incomplete buffer" mode by setting STAT/SEVR - with the severity being configurable, probably.
+
+## Fix CA Gateway bug that stops arrays from working after doing a `caget -d37 ...`
+
+* Added by: @ralphlange
+* Claimed by: ?
+* Difficulty: high
+
+Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gateway/issues/33)
+Commit [90b24a7](https://github.com/epics-extensions/ca-gateway/commit/90b24a75da26591b73bc200f146ecace0f74b5f9) in the CA Gateway introduced an erroneous behaviour that makes array type data stop working through the Gateway after doing a `caget -d37 ...` on the channel.
+**Public Announcement: The CA Gateway could use a maintainer.**
