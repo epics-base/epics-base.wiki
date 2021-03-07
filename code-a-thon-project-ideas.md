@@ -115,3 +115,14 @@ Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gate
 Commit [90b24a7](https://github.com/epics-extensions/ca-gateway/commit/90b24a75da26591b73bc200f146ecace0f74b5f9) in the CA Gateway introduced an erroneous behaviour that makes array type data stop working through the Gateway after doing a `caget -d37 ...` on the channel.
 
 **Public Announcement: The CA Gateway could really use a maintainer.**
+
+## Update .gitignore db match for case insensitive filesystems  
+
+* Added by: @freddieakeroyd
+* Claimed by: ?
+* Difficulty: low
+
+EPICS has a toplevel `db` generated directory (for installs) and a `yyyApp/Db` directory for original source. If a `.gitignore` file contains the pattern `db` or `db/` this will work fine on Linux to exclude the generated top level directory, but on systems with case insensitive file systems (such as windows) it will also match `yyyApp/Db` and so newly created db files could get initially missed. This issue is most likely to happen if you are working on a vendor branch workflow where you unpack a new tar files onto your own vendor branch before merging to your own master, newly added db files in the tar file would get excluded from a subsequent simple `git add`. 
+
+The task would involve checking `.gitignore` files for repositories in https://github.com/epics-modules/ and submitting PRs changing `db` or `db/` to `/db/` where necessary.
+
