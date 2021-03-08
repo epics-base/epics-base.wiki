@@ -150,3 +150,12 @@ When communicating with a device through StreamDevice if this device becomes dis
 ```
 
 This can quickly fill up logs if the device is disconnected for an extended period of time. I propose that if a PV hits a timeout then we log one message then supress further timeout messages on that PV and only log again when it becomes valid. [Similarly to how asynStatus errors are handled](https://github.com/paulscherrerinstitute/StreamDevice/blob/75bbb1a25240a106dc36debcbd5eafe5ec5daeb5/src/AsynDriverInterface.cc#L534).
+
+## Generated Base Documentation: Provide versioned content on ReadTheDocs
+* Added by: @ralphlange
+* Difficulty: medium
+* Claiming: @ralphlange
+
+The generated documentation from EPICS Base (Doxygen and static HTML) should be prepared for Read-The-Docs in a way that allows browsing it by release version.
+
+RTD provides the necessary tools and configurations, the modularized structure of Base is making this more complicated than usual.
