@@ -10,7 +10,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] errlog.h @mp49 (Matt Pearson)
 - [ ] ellLib.h
 - [ ] epicsTime.h
-- [ ] epicsTypes.h
+- [ ] epicsTypes.h @DominicOram
 - [ ] epicsThread.h
 - [ ] epicsAssert.h
 - [ ] cantProceed.h
