@@ -137,3 +137,16 @@ At the previous Codeathon we started annotating the C/C++ API header files for t
 This task requires you to checkout and build the EPICS 7.0 development branch, and to have installed the Doxygen program and any tools which it needs (the tool `dot` is used to generate diagrams for instance). To run Doxygen: `cd documentation; make`. To view the results in your browser, use File Open and navigate to the `base/documentation/O.linux-x86_64/html` directory (or its equivalent for your `$EPICS_HOST_ARCH` setting) and open the `index.html` file to see the main page.
 
 Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. Chapters 19 and 20 document the libCom APIs, about half of which were annotated at the last Codeathon so we recommend continuing to work on these first. Note that the header files get installed into the `base/include` directory when you build EPICS so don't edit them there (your editor might not let you anyway since they should be installed read-only); find them inside the `base/modules/libcom/src` area, edit them there and run `make` in that directory before running `make` in the `base/documentation` directory to run Doxygen.
+
+## StreamDevice: Suppress Duplicate Timeout Messages
+* Added by: @DominicOram
+* Difficulty: low
+* Claiming: @DominicOram
+
+When communicating with a device through StreamDevice if this device becomes disconnected messages sent to the device will continually timeout. This causes something like the following to be continually logged for every PV on every timeout period:
+
+```
+[2020-08-17 00:00:01] 2020/08/17 00:00:01.682936 L0 IN:MAPS:EUROTHRM_01:A02:SP:RBV: No reply within 200 ms to "0022SP"
+```
+
+This can quickly fill up logs if the device is disconnected for an extended period of time. I propose that if a PV hits a timeout then we log one message then supress further timeout messages on that PV and only log again when it becomes valid. [Similarly to how asynStatus errors are handled](https://github.com/paulscherrerinstitute/StreamDevice/blob/75bbb1a25240a106dc36debcbd5eafe5ec5daeb5/src/AsynDriverInterface.cc#L534).
