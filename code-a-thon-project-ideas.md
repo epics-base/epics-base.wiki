@@ -132,6 +132,8 @@ The task would involve checking `.gitignore` files for repositories in https://g
 * Difficulty: low
 * Claiming: List the name(s) of the header file(s) you work on in a GitHub Discussions message.
 
+https://github.com/epics-base/epics-base/wiki/Header-annotations-project
+
 At the previous Codeathon we started annotating the C/C++ API header files for the libCom library that get installed into the `base/include` directory so they can be parsed by the [Doxygen](http://www.doxygen.nl/manual/docblocks.html) to generate reference documentation. The task then was to take the API descriptions from the libCom and libCom OSI chapters of the Application Developers Guide and add them to the relevant header files as Doxygen annotations. Many of those annotations were completed, but there are still others including all the APIs for the IOC code.
 
 This task requires you to checkout and build the EPICS 7.0 development branch, and to have installed the Doxygen program and any tools which it needs (the tool `dot` is used to generate diagrams for instance). To run Doxygen: `cd documentation; make`. To view the results in your browser, use File Open and navigate to the `base/documentation/O.linux-x86_64/html` directory (or its equivalent for your `$EPICS_HOST_ARCH` setting) and open the `index.html` file to see the main page.
