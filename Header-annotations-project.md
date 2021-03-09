@@ -8,7 +8,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 ## Common libCom
 
 - [ ] errlog.h @mp49 (Matt Pearson)
-- [ ] ellLib.h
+- [ ] ellLib.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] epicsTime.h
 - [ ] epicsTypes.h @DominicOram - done [here](https://github.com/epics-base/epics-base/pull/122)
 - [ ] epicsThread.h
