@@ -12,7 +12,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] epicsTime.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] epicsTypes.h @DominicOram - done [here](https://github.com/epics-base/epics-base/pull/122)
 - [ ] epicsThread.h - existing annotations seem clear enough to @KathrynBaker
-- [ ] epicsAssert.h @KathrynBaker
+- [ ] epicsAssert.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] cantProceed.h
 - [ ] epicsStdio.h
 - [ ] epicsMutex.h
