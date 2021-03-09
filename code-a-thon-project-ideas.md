@@ -64,7 +64,7 @@ This could be accomplished in `iocshBody()` (in iocsh.cpp) with a `getcwd()` and
 ## pvtools argument handling
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @jesusvasquez333
 * Difficulty: moderate
 
 See https://github.com/epics-base/pvAccessCPP/issues/168
@@ -84,13 +84,15 @@ A task for multiple people working together.  eg. could be partitioned by module
 ## Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
-* Claimed by: ?
+* Claimed by: @jesusvasquez333
 * Difficulty: moderate
 
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
 
 The code that needs changing is in [camessage.c::camessage()](https://github.com/epics-base/epics-base/blob/7050bded319cafcb92b14ff82a95716aa44dffcd/modules/database/src/ioc/rsrv/camessage.c#L2453).
 In the case described in tech-talk above, checking the condition `msg.m_cmmd < NELEMENTS(tcpJumpTable)` would have indicated that the TCP socket was not opened by a real CA client. There may be better ways to distinguish the first message received over TCP from a pre-3.12.0-beta1 client, but the IOC should attempt to detect non-CA clients and report them as such.
+
+Github issue: https://github.com/epics-base/epics-base/issues/128
 
 ## Improve the compress record to work while buffers are partially filled
 
