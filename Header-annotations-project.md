@@ -11,8 +11,8 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] ellLib.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] epicsTime.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] epicsTypes.h @DominicOram - done [here](https://github.com/epics-base/epics-base/pull/122)
-- [ ] epicsThread.h @KathrynBaker
-- [ ] epicsAssert.h
+- [ ] epicsThread.h - existing annotations seem clear enough to @KathrynBaker
+- [ ] epicsAssert.h @KathrynBaker
 - [ ] cantProceed.h
 - [ ] epicsStdio.h
 - [ ] epicsMutex.h
