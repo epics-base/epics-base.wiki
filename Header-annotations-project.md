@@ -33,7 +33,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] logClient.h
 - [ ] bucketLib.h
 - [ ] epicsGeneralTime.h
-- [ ] freeList.h
+- [ ] freeList.h @KathrynBaker - done [here](https://github.com/epics-base/epics-base/pull/121)
 - [ ] osiProcess.h
 - [ ] ipAddrToAsciiAsynchronous.h
 - [ ] generalTimeSup.h
@@ -123,7 +123,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] caeventmask.h
 - [ ] chfPlugin.h
 - [ ] compilerDependencies.h
-- [ ] cvtFast.h
+- [ ] cvtFast.h @KathrynBaker - done [here](https://github.com/epics-base/epics-base/pull/121)
 - [ ] cvtTable.h
 - [ ] dbBkpt.h
 - [ ] dbCa.h
