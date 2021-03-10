@@ -17,7 +17,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] epicsStdio.h @KathrynBaker
 - [ ] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
 - [ ] epicsGuard.h
-- [ ] epicsStdlib.h
+- [ ] epicsStdlib.h @mp49 (Matt Pearson)
 - [ ] epicsString.h
 - [ ] epicsEvent.h
 - [ ] epicsExit.h
