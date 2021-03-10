@@ -15,7 +15,7 @@ Process in flux, please edit to "claim" by adding your @name and PR# to list ite
 - [ ] epicsAssert.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] cantProceed.h - existing annotations seem clear enough to @KathrynBaker
 - [ ] epicsStdio.h @KathrynBaker
-- [ ] epicsMutex.h
+- [ ] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
 - [ ] epicsGuard.h
 - [ ] epicsStdlib.h
 - [ ] epicsString.h
