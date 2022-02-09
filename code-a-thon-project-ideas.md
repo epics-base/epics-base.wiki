@@ -7,22 +7,6 @@ Collection of projected ideas for codeathon sessions.
 * [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon)
 * [On GitHub](https://github.com/epics-base/epics-base/labels/Codeathon)
 
-## Rework `class epicsTime`
-
-* Added by: @mdavidsaver
-* Claimed by: ?
-* Difficulty: moderate
-
-Currently, the C support routines for `struct epicsTimeStamp` are implemented using `class epicsTime`.
-The definition of these two structures is different.  This leads to eg. incorrect handling of overflow on targets where `sizeof(long)==8`.
-Also, epicsTime.cpp contains a lot of unused complexity which attempts to handle the possibility of `time_t` being floating point.
-
-I think it would be beneficial to rework epicsTime.cpp so that the c++ class was a wrapper around the C struct and support functions.
-The possibility of some future target having a floating point `time_t` could be detected with a `STATIC_ASSERT()`,
-allowing simpler/faster integer arithmetic to be used.
-
-The code to be changed has test coverage in epicsTimeTest.cpp.  So I think it should be a mostly mechanical exercise.
-
 ## Periodic SCAN tasks use `clock_nanosleep()`
 
 * Added by: @mdavidsaver
@@ -48,18 +32,6 @@ May be a good task for someone with an interest in RT Linux.
 Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
-
-## Teach iocsh about the current directory
-
-* Added by: @mdavidsaver
-* Claimed by: ?
-* Difficulty: low
-
-Currently there is no special handling of `${PWD}` and `%CD%`.
-So these not effected by any `cd ...` appearing in an iocsh script, which can be surprising.
-
-This could be accomplished in `iocshBody()` (in iocsh.cpp) with a `getcwd()` and `macPutValue()`.
-
 
 ## pvtools argument handling
 
