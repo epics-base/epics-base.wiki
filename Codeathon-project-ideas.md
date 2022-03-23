@@ -26,22 +26,12 @@ May be a good task for someone with an interest in RT Linux.
 ## Add help for iocsh commands
 
 * Added by: @mdavidsaver
-* Claimed by: @zioven
+* Claimed by: ?
 * Difficulty: low
 
 Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
-
-## pvtools argument handling
-
-* Added by: @mdavidsaver
-* Claimed by: @jesusvasquez333
-* Difficulty: moderate
-
-See https://github.com/epics-base/pvAccessCPP/issues/168
-
-Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `value=A==0`) from `field=0`.
 
 ## Cleanup compiler warnings
 
@@ -52,11 +42,12 @@ Rework pvget/put/... argument parsing to distinguish eg. `A==0` (meant to be `va
 Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Triage the various warnings.  Identify any actual issues, and quiet false positives.
 
 A task for multiple people working together.  eg. could be partitioned by module and/or compiler.
+Check the LGTM.com scanner output for other similar kinds of issues.
 
 ## Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
-* Claimed by: @jesusvasquez333
+* Claimed by: ?
 * Difficulty: moderate
 
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
@@ -65,6 +56,8 @@ The code that needs changing is in [camessage.c::camessage()](https://github.com
 In the case described in tech-talk above, checking the condition `msg.m_cmmd < NELEMENTS(tcpJumpTable)` would have indicated that the TCP socket was not opened by a real CA client. There may be better ways to distinguish the first message received over TCP from a pre-3.12.0-beta1 client, but the IOC should attempt to detect non-CA clients and report them as such.
 
 Github issue: https://github.com/epics-base/epics-base/issues/128
+
+This task has been partially completed (but not merged), Jesus should re-claim it to continue working on it in 2022.
 
 ## Improve the compress record to work while buffers are partially filled
 
@@ -77,18 +70,6 @@ Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00239.php).
 As described in the tech-talk thread, after adding a field to the record to switch on this option, the compress record would not wait until the input buffers are filled before starting to execute its algorithm, but provide best effort on a partial buffer before that.
 
 A compress record e.g. showing the average of a signal over the last hour would benefit from showing the average of all samples it has until the ring buffer is full (i.e., during the first hour after reboot). The record should signal the "incomplete buffer" mode by setting STAT/SEVR - with the severity being configurable, probably.
-
-## Fix CA Gateway bug that stops arrays from working after doing a `caget -d37 ...`
-
-* Added by: @ralphlange
-* Claimed by: ?
-* Difficulty: high
-
-Have a look at [this CA Gateway bug](https://github.com/epics-extensions/ca-gateway/issues/33).
-
-Commit [90b24a7](https://github.com/epics-extensions/ca-gateway/commit/90b24a75da26591b73bc200f146ecace0f74b5f9) in the CA Gateway introduced an erroneous behaviour that makes array type data stop working through the Gateway after doing a `caget -d37 ...` on the channel.
-
-**Public Announcement: The CA Gateway could really use a maintainer.**
 
 ## Update .gitignore db match for case insensitive filesystems  
 
@@ -114,23 +95,10 @@ This task requires you to checkout and build the EPICS 7.0 development branch, a
 
 Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. Chapters 19 and 20 document the libCom APIs, about half of which were annotated at the last Codeathon so we recommend continuing to work on these first. Note that the header files get installed into the `base/include` directory when you build EPICS so don't edit them there (your editor might not let you anyway since they should be installed read-only); find them inside the `base/modules/libcom/src` area, edit them there and run `make` in that directory before running `make` in the `base/documentation` directory to run Doxygen.
 
-## StreamDevice: Suppress Duplicate Timeout Messages
-* Added by: @DominicOram
-* Difficulty: low
-* Claiming: @DominicOram
-
-When communicating with a device through StreamDevice if this device becomes disconnected messages sent to the device will continually timeout. This causes something like the following to be continually logged for every PV on every timeout period:
-
-```
-[2020-08-17 00:00:01] 2020/08/17 00:00:01.682936 L0 IN:MAPS:EUROTHRM_01:A02:SP:RBV: No reply within 200 ms to "0022SP"
-```
-
-This can quickly fill up logs if the device is disconnected for an extended period of time. I propose that if a PV hits a timeout then we log one message then supress further timeout messages on that PV and only log again when it becomes valid. [Similarly to how asynStatus errors are handled](https://github.com/paulscherrerinstitute/StreamDevice/blob/75bbb1a25240a106dc36debcbd5eafe5ec5daeb5/src/AsynDriverInterface.cc#L534).
-
 ## Generated Base Documentation: Provide versioned content on ReadTheDocs
 * Added by: @ralphlange
 * Difficulty: medium
-* Claiming: @ralphlange
+* Claiming: @ralphlange & Timo
 
 The generated documentation from EPICS Base (Doxygen and static HTML) should be prepared for Read-The-Docs in a way that allows browsing it by release version.
 
