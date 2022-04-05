@@ -54,13 +54,13 @@ See about applying [`_Printf_format_string_`](https://docs.microsoft.com/en-us/c
 
 This feature works ~like `__attribute__((format, ...` with GCC/clang, but is expressed differently.  So the existing `EPICS_PRINTF_STYLE()` macro won't be enough.
 
-## (Complete) Improve the CAS error message generated when an IOC gets port-scanned
+## Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
 * Claimed by: ?
 * Difficulty: moderate
 
-cf. https://github.com/epics-base/epics-base/pull/141
+cf. previous work https://github.com/epics-base/epics-base/pull/141
 
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
 
