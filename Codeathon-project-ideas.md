@@ -54,11 +54,13 @@ See about applying [`_Printf_format_string_`](https://docs.microsoft.com/en-us/c
 
 This feature works ~like `__attribute__((format, ...` with GCC/clang, but is expressed differently.  So the existing `EPICS_PRINTF_STYLE()` macro won't be enough.
 
-## Improve the CAS error message generated when an IOC gets port-scanned
+## (Complete) Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
 * Claimed by: ?
 * Difficulty: moderate
+
+cf. https://github.com/epics-base/epics-base/pull/141
 
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00064.php).
 
@@ -66,8 +68,6 @@ The code that needs changing is in [camessage.c::camessage()](https://github.com
 In the case described in tech-talk above, checking the condition `msg.m_cmmd < NELEMENTS(tcpJumpTable)` would have indicated that the TCP socket was not opened by a real CA client. There may be better ways to distinguish the first message received over TCP from a pre-3.12.0-beta1 client, but the IOC should attempt to detect non-CA clients and report them as such.
 
 Github issue: https://github.com/epics-base/epics-base/issues/128
-
-This task has been partially completed (but not merged), Jesus should re-claim it to continue working on it in 2022.
 
 ## Improve the compress record to work while buffers are partially filled
 
@@ -80,6 +80,18 @@ Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00239.php).
 As described in the tech-talk thread, after adding a field to the record to switch on this option, the compress record would not wait until the input buffers are filled before starting to execute its algorithm, but provide best effort on a partial buffer before that.
 
 A compress record e.g. showing the average of a signal over the last hour would benefit from showing the average of all samples it has until the ring buffer is full (i.e., during the first hour after reboot). The record should signal the "incomplete buffer" mode by setting STAT/SEVR - with the severity being configurable, probably.
+
+## Add CI builds for Linux/ARM and/or aarch64
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: moderate
+
+Add builds for `linux-arm` and `linux-aarch64` for one of the CI builder services.
+One option is cross-compiling from an ubuntu VM w/ github actions.
+A native ARM builder would be nice, but atm. I don't think any of the free services offer this.
+
+cf. https://github.com/epics-base/ci-scripts/issues/67
 
 ## Update .gitignore db match for case insensitive filesystems  
 
