@@ -44,6 +44,16 @@ Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Tri
 A task for multiple people working together.  eg. could be partitioned by module and/or compiler.
 Check the LGTM.com scanner output for other similar kinds of issues.
 
+## MSVC `printf()` spec. validation
+
+* Added by: @mdavidsaver
+* Claimed by: ?
+* Difficulty: low/moderate
+
+See about applying [`_Printf_format_string_`](https://docs.microsoft.com/en-us/cpp/code-quality/annotating-function-parameters-and-return-values) and the `-analysis` compiler pass to various printf wrapper functions in Base.
+
+This feature works ~like `__attribute__((format, ...` with GCC/clang, but is expressed differently.  So the existing `EPICS_PRINTF_STYLE()` macro won't be enough.
+
 ## Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
