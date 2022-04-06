@@ -93,6 +93,15 @@ A native ARM builder would be nice, but atm. I don't think any of the free servi
 
 cf. https://github.com/epics-base/ci-scripts/issues/67
 
+## Create set of container images with different EPICS Base releases for testing 
+
+* Added by: @ralphlange
+* Claimed by: ?
+* Difficulty: low/moderate
+
+Invent the recipe for creating Linux container images with EPICS Base of a variety of released versions, to facilitate easier testing against breaking compatibilities (with respect to e.g Channel Access and the database parser).
+Ideally, these images would be available on DockerHub for easy access by all kinds of CI and manual testing.
+
 ## Update .gitignore db match for case insensitive filesystems  
 
 * Added by: @freddieakeroyd
