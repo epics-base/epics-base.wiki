@@ -99,7 +99,7 @@ cf. https://github.com/epics-base/ci-scripts/issues/67
 * Claimed by: ?
 * Difficulty: low/moderate
 
-Invent the recipe for creating Linux container images with EPICS Base of a variety of released versions, to facilitate easier testing against breaking compatibilities (with respect to e.g Channel Access and the database parser).
+Invent the recipe for creating Linux container images with EPICS Base of a variety of released versions, to facilitate easier interoperability and regression testing (e.g., Channel Access across versions and changes in the database parser).
 
 Ideally, these images would be available on DockerHub for easy access by all kinds of CI and manual testing.
 
