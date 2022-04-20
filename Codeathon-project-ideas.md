@@ -112,7 +112,7 @@ Invent the recipe for creating Linux container images with EPICS Base of a varie
 Ideally, these images would be available on DockerHub for easy access by all kinds of CI and manual testing.
 
 
-## Update .gitignore db match for case insensitive filesystems  
+## Update `db` entries in .gitignore files for case insensitive filesystems
 
 * Added by: @freddieakeroyd
 * Claimed by: ?
@@ -127,15 +127,15 @@ The task would involve checking `.gitignore` files for repositories in https://g
 
 * Added by: @anjohnson
 * Difficulty: low
-* Claiming: List the name(s) of the header file(s) you work on in a GitHub Discussions message.
+* Claiming: Edit the wiki page linked below
 
 https://github.com/epics-base/epics-base/wiki/Header-annotations-project
 
-At the previous Codeathon we started annotating the C/C++ API header files for the libCom library that get installed into the `base/include` directory so they can be parsed by the [Doxygen](http://www.doxygen.nl/manual/docblocks.html) to generate reference documentation. The task then was to take the API descriptions from the libCom and libCom OSI chapters of the Application Developers Guide and add them to the relevant header files as Doxygen annotations. Many of those annotations were completed, but there are still others including all the APIs for the IOC code.
+At previous Codeathons we have been annotating the public C/C++ API header files that get installed into the `base/include` directory so they can be parsed by [Doxygen](http://www.doxygen.nl/manual/docblocks.html) to generate reference documentation. The task then was to take the API descriptions from the libCom and libCom OSI chapters of the Application Developers Guide and add them to the relevant header files as Doxygen annotations. Many of those annotations have now been completed, but there are still many remaining, including those for the IOC and Channel Access APIs.
 
-This task requires you to checkout and build the EPICS 7.0 development branch, and to have installed the Doxygen program and any tools which it needs (the tool `dot` is used to generate diagrams for instance). To run Doxygen: `cd documentation; make`. To view the results in your browser, use File Open and navigate to the `base/documentation/O.linux-x86_64/html` directory (or its equivalent for your `$EPICS_HOST_ARCH` setting) and open the `index.html` file to see the main page.
+This task requires you to checkout and build the EPICS 7.0 development branch, and to have installed the Doxygen program and any tools which it needs (the tool `dot` is used to generate diagrams for instance, that may be installed as part of GraphicsMagick). Before you can run Doxygen you must have configured and built Base for your host architecture, or at least run `make inc` at the top level. Run that again after you've edited any header files (don't edit files directly in the `include` directory, it's easy to lose all your work if you do that). Then to have Doxygen process the annotations `cd documentation; make`. To view the results in your browser, use File Open and navigate to the `base/documentation/O.linux-x86_64/html` directory (or its equivalent for your `$EPICS_HOST_ARCH` setting) and open the `index.html` file to see the main page.
 
-Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. Chapters 19 and 20 document the libCom APIs, about half of which were annotated at the last Codeathon so we recommend continuing to work on these first. Note that the header files get installed into the `base/include` directory when you build EPICS so don't edit them there (your editor might not let you anyway since they should be installed read-only); find them inside the `base/modules/libcom/src` area, edit them there and run `make` in that directory before running `make` in the `base/documentation` directory to run Doxygen.
+Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. There's a useful Index at the end of that which can help you find documentation about specific functions or commands.
 
 
 ## Create tests for functionality of the Base record types and device support
