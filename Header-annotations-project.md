@@ -1,11 +1,29 @@
-Roughly prioritized TODO list of 2022 Codeathon project to add/fix/verify Doxygen-annotated comments in public headers.
+Roughly prioritized TODO list of 2022 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
 Many headers already have annotations, which can provide examples to follow if you're not sure how to do something.
 If you find a file which has been marked as "Done" below still needs work, please un-check it here an add a note that it's incomplete.
-There are also files which don't appear in this list which might be worth working on, if unsure please ask.
+There are also files which don't appear in this list which might be worth working on, if unsure about them please ask.
 
-Please edit this Wiki page to "claim" a file by adding your @name to its list item below, then add a link to your. PR and mark "checked" (`[X]`) on completion.
+Some header files (mostly in libCom) have multiple versions that are each specific to a particular compiler or OS. Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS/compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if it has).
 
+Please edit this Wiki page to "claim" a file by adding your @name to it in the list below, then once you've finished you can add a link to your PR. The check-box will be marked as completed after your PR has been merged.
+
+## How to check out Base-7.0, install headers, run Doxygen
+
+These steps should be sufficient to get started,  assuming you have all the necessary programs installed:
+
+```
+$ git clone git@github.com:epics-base/epics-base.git base-7.0
+...
+$ cd base-7.0
+$ make inc
+$ cd documentation
+$ make
+```
+
+If you don't have experience using GitHub to create a Pull Request, ask other participants if they can help you.
+
+***
 
 ## Common libCom
 
