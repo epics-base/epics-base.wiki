@@ -11,7 +11,7 @@ Check the existing discussions and when there was last any activity to judge whe
 ## Bugs tagged 'codeathon'
 
 * [On GitHub](https://github.com/epics-base/epics-base/labels/Codeathon)
-* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon) — most of these are old and many may no longer be applicable, so try to replicate them and comment if they don't seem to be a problem any ore.
+* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon) — most of these are old and many may no longer be applicable, so try to replicate them and comment if they don't seem to be a problem any more.
 
 
 ## Periodic SCAN tasks use `clock_nanosleep()`
