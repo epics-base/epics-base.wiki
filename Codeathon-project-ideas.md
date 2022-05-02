@@ -1,11 +1,17 @@
-# Code-a-thon project ideas
+# Codeathon Project Ideas
 
-Collection of projected ideas for codeathon sessions.
+A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
+
+## Review Recent Pull Requests
+
+* [Pull Requests on GitHub](https://github.com/epics-base/epics-base/pulls)
+
+Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon if possible.
 
 ## Bugs tagged 'codeathon'
 
-* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon)
 * [On GitHub](https://github.com/epics-base/epics-base/labels/Codeathon)
+* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon) — most of these are old and many may no longer be applicable, so try to replicate them and comment if they don't seem to be a problem any ore.
 
 
 ## Periodic SCAN tasks use `clock_nanosleep()`
