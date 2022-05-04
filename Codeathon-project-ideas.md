@@ -110,7 +110,7 @@ cf. https://github.com/epics-base/ci-scripts/issues/67
 ## Create set of container images with different EPICS Base releases for testing 
 
 * Added by: @ralphlange
-* Claimed by: ?
+* Claimed by: @stephane-cea
 * Difficulty: low/moderate
 
 Invent the recipe for creating Linux container images with EPICS Base of a variety of released versions, to facilitate easier interoperability and regression testing (e.g., Channel Access across versions and changes in the database parser).
