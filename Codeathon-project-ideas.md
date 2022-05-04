@@ -45,7 +45,7 @@ Most of these commands were documented in the [Application Developers Guide](htt
 ## Cleanup compiler warnings
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @dirk-zimoch (in particular VxWorks)
 * Difficulty: low/moderate
 
 Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Triage the various warnings.  Identify any actual issues, and quiet false positives.
