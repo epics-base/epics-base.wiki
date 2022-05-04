@@ -84,7 +84,7 @@ Github issue: https://github.com/epics-base/epics-base/issues/128
 ## Improve the compress record to work while buffers are partially filled
 
 * Added by: @ralphlange
-* Claimed by: @dirk-zimoch
+* Claimed by: @dirk-zimoch and @simon-ess
 * Difficulty: moderate
 
 Read [this tech-talk thread](https://epics.anl.gov/tech-talk/2021/msg00239.php).
