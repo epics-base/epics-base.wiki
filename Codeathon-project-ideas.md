@@ -161,3 +161,14 @@ and soft device support included. New tests that demonstrate the documented oper
 The generated documentation from EPICS Base (Doxygen and static HTML) should be prepared for Read-The-Docs in a way that allows browsing it by release version.
 
 RTD provides the necessary tools and configurations, the modularized structure of Base is making this more complicated than usual.
+
+
+## `genVersionHeader.pl` emit commit date
+
+* Added by: @mdavidsaver
+* Claimed by:
+* Difficulty: low (assuming familiarity with Perl)
+
+`genVersionHeader.pl` current generates a header file with commit/revision ID from a number of VCS tools (darcs, mercurial, git, svn, bzr).
+
+It would be nice to also emit a timestamp associated with that revision (eg. git commit time) as a [reproducible](https://reproducible-builds.org/) alternative to `__DATE__`.  This could be directly formatted as a string, and/or as a numeric value (to handle timezone at runtime).
