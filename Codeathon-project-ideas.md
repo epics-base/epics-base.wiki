@@ -34,7 +34,7 @@ May be a good task for someone with an interest in RT Linux.
 ## Add help for iocsh commands
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @minijackson
 * Difficulty: low
 
 Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
@@ -97,7 +97,7 @@ A compress record e.g. showing the average of a signal over the last hour would 
 ## Add CI builds for Linux/ARM and/or aarch64
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @minijackson & @stephane-cea
 * Difficulty: moderate
 
 Add builds for `linux-arm` and `linux-aarch64` for one of the CI builder services.
