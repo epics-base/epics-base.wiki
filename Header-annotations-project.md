@@ -38,7 +38,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
 - [ ] epicsGuard.h @brendanchandler
 - [x] epicsStdlib.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/139)
-- [ ] epicsString.h
+- [ ] epicsString.h @echandler-anl 
 - [x] epicsEvent.h
 - [x] epicsExit.h
 - [x] macLib.h
