@@ -46,7 +46,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] macLib.h
 - [x] epicsUnitTest.h
 - [ ] testMain.h @brendanchandler
-- [ ] osiSock.h
+- [ ] osiSock.h @brendanchandler
 - [x] shareLib.h
 - [x] epicsExport.h
 
