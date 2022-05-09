@@ -36,6 +36,7 @@ May be a good task for someone with an interest in RT Linux.
 * Added by: @mdavidsaver
 * Claimed by: @minijackson
 * Difficulty: low
+* PR: #242
 
 Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
 This string is printed by `help <cmd>`.
