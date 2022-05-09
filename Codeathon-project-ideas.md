@@ -17,7 +17,7 @@ Check the existing discussions and when there was last any activity to judge whe
 ## Periodic SCAN tasks use `clock_nanosleep()`
 
 * Added by: @mdavidsaver
-* Claimed by: till-s
+* Claimed by: @till-s
 * Difficulty: high
 
 Currently `periodicTask()` in dbScan.c uses relative sleeps coupled with measurement logic which attempts to provide accurate rates.
