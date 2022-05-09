@@ -68,7 +68,7 @@ This feature works ~like `__attribute__((format, ...` with GCC/clang, but is exp
 ## Improve the CAS error message generated when an IOC gets port-scanned
 
 * Added by: @anjohnson
-* Claimed by: ?
+* Claimed by: Marcio (SLAC)
 * Difficulty: moderate
 
 cf. previous work https://github.com/epics-base/epics-base/pull/141
