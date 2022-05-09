@@ -38,7 +38,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] cantProceed.h - existing annotations seem clear enough to @KathrynBaker
 - [x] epicsStdio.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/143)
 - [x] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
-- [ ] epicsGuard.h @brendanchandler
+- [x] epicsGuard.h @brendanchandler
 - [x] epicsStdlib.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/139)
 - [ ] epicsString.h @echandler-anl 
 - [x] epicsEvent.h
