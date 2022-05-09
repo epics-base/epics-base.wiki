@@ -121,7 +121,7 @@ Ideally, these images would be available on DockerHub for easy access by all kin
 ## Update `db` entries in .gitignore files for case insensitive filesystems
 
 * Added by: @freddieakeroyd
-* Claimed by: ?
+* Claimed by: @justincslac
 * Difficulty: low
 
 EPICS has a toplevel `db` generated directory (for installs) and a `yyyApp/Db` directory for original source. If a `.gitignore` file contains the pattern `db` or `db/` this will work fine on Linux to exclude the generated top level directory, but on systems with case insensitive file systems (such as windows) it will also match `yyyApp/Db` and so newly created db files could get initially missed. This issue is most likely to happen if you are working on a vendor branch workflow where you unpack a new tar files onto your own vendor branch before merging to your own master, newly added db files in the tar file would get excluded from a subsequent simple `git add`. 
