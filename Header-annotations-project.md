@@ -1,5 +1,7 @@
 Roughly prioritized TODO list of 2022 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
+You can find the output from running Doxygen on the EPICS 7.0.6.1 release [here](https://epics.anl.gov/base/R7-0/6-docs/doxygen/index.html).
+
 Many headers already have annotations, which can provide examples to follow if you're not sure how to do something.
 If you find a file which has been marked as "Done" below still needs work, please un-check it here an add a note that it's incomplete.
 There are also files which don't appear in this list which might be worth working on, if unsure about them please ask.
