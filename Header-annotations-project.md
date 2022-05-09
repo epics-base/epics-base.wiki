@@ -41,7 +41,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] epicsGuard.h @brendanchandler
 - [x] epicsStdlib.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/139)
 - [ ] epicsString.h @echandler-anl 
-- [x] epicsEvent.h
+- [x] epicsEvent.h @brendanchandler
 - [x] epicsExit.h
 - [x] macLib.h
 - [x] epicsUnitTest.h
