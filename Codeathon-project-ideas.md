@@ -172,3 +172,22 @@ RTD provides the necessary tools and configurations, the modularized structure o
 `genVersionHeader.pl` current generates a header file with commit/revision ID from a number of VCS tools (darcs, mercurial, git, svn, bzr).
 
 It would be nice to also emit a timestamp associated with that revision (eg. git commit time) as a [reproducible](https://reproducible-builds.org/) alternative to `__DATE__`.  This could be directly formatted as a string, and/or as a numeric value (to handle timezone at runtime).
+
+## CA Gateway undefined timestamp bug
+
+* Added by: @bhill-slac
+* Claimed by: @bhill-slac
+* Difficulty: high
+
+https://github.com/epics-extensions/ca-gateway/issues/35
+A bug was introduced into the CA gateway when it started subscribing to DBE_PROPERTY.
+The DBE_PROPERTY events have zero in the timestamp fields, and under certain
+circumstances the timestamp from the DBE_PROPERTY event can step on the timestamp
+from the normal DBR_TIME_* event leaving the timestamp undefined from the user perspective.
+I have a hack fix for this that guards against stepping on a valid timestamp, and
+a better fix that isn't tested as much that creates two subscriptions for DBE_PROPERTY.
+One is a dataType subscription and the other is an event subscription.
+This allows the zero timestamp in the dataType subscription to be ignored while
+getting the correct timestamp from the eventType subscription.
+The code appears to work but I want to extend the unit tests to cover this bug and
+validate the fix.
