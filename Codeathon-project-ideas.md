@@ -191,3 +191,14 @@ This allows the zero timestamp in the dataType subscription to be ignored while
 getting the correct timestamp from the eventType subscription.
 The code appears to work but I want to extend the unit tests to cover this bug and
 validate the fix.
+
+## asCheckClientIP not working correctly in EPICS base asLib
+
+* Added by: @bhill-slac
+* Claimed by: 
+* Difficulty: medium
+
+When asCheckClientIP is set to 1, access security based on the hostname fails.
+It appears to be comparing the IP addr against the hostname.
+Using the IP addr in the ACF file works, but existing ACF files use hostnames
+which work when asCheckClientIP is 0, but not when it's set to 1.
