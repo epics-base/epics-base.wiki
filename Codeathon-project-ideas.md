@@ -166,7 +166,7 @@ RTD provides the necessary tools and configurations, the modularized structure o
 ## `genVersionHeader.pl` emit commit date
 
 * Added by: @mdavidsaver
-* Claimed by:
+* Claimed by: @hanlet
 * Difficulty: low (assuming familiarity with Perl)
 
 `genVersionHeader.pl` current generates a header file with commit/revision ID from a number of VCS tools (darcs, mercurial, git, svn, bzr).
