@@ -52,7 +52,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 
 ## Less common libCom
 
-- [ ] logClient.h @echandler-anl
+- [ ] logClient.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [x] bucketLib.h
 - [x] epicsGeneralTime.h
 - [x] freeList.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/121)
