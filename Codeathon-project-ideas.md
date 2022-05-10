@@ -100,6 +100,7 @@ A compress record e.g. showing the average of a signal over the last hour would 
 * Added by: @mdavidsaver
 * Claimed by: @minijackson & @stephane-cea
 * Difficulty: moderate
+* PR: [#69](https://github.com/epics-base/ci-scripts/pull/69)
 
 Add builds for `linux-arm` and `linux-aarch64` for one of the CI builder services.
 One option is cross-compiling from an ubuntu VM w/ github actions.
