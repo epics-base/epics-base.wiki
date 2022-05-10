@@ -38,15 +38,15 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] cantProceed.h - existing annotations seem clear enough to @KathrynBaker
 - [x] epicsStdio.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/143)
 - [x] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
-- [ ] epicsGuard.h @brendanchandler
+- [ ] epicsGuard.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
 - [x] epicsStdlib.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/139)
 - [ ] epicsString.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [x] epicsEvent.h
 - [x] epicsExit.h
 - [x] macLib.h
 - [x] epicsUnitTest.h
-- [ ] testMain.h @brendanchandler
-- [ ] osiSock.h @brendanchandler
+- [ ] testMain.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
+- [ ] osiSock.h @brendanchandler PR[here] (https://github.com/epics-base/epics-base/pull/247)
 - [x] shareLib.h
 - [x] epicsExport.h
 
@@ -57,8 +57,8 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] epicsGeneralTime.h
 - [x] freeList.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/121)
 - [ ] osiProcess.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [ ] ipAddrToAsciiAsynchronous.h
-- [ ] generalTimeSup.h
+- [ ] ipAddrToAsciiAsynchronous.h @brendanchandler
+- [ ] generalTimeSup.h @brendanchandler
 - [ ] epicsSpin.h
 - [ ] epicsStackTrace.h
 - [x] envDefs.h
