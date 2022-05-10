@@ -56,7 +56,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] bucketLib.h
 - [x] epicsGeneralTime.h
 - [x] freeList.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/121)
-- [ ] osiProcess.h @echandler-anl
+- [ ] osiProcess.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [ ] ipAddrToAsciiAsynchronous.h
 - [ ] generalTimeSup.h
 - [ ] epicsSpin.h
