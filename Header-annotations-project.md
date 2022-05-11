@@ -90,13 +90,13 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 
 ## Common dbCore
 
-- [ ] callback.h
+- [ ] callback.h @oksanagit
 - [x] alarm.h
-- [ ] recGbl.h
+- [ ] recGbl.h @oksanagit
 - [ ] recSup.h
-- [ ] dbChannel.h
+- [ ] dbChannel.h @oksanagit
 - [ ] iocsh.h @roehrig
-- [ ] initHooks.h
+- [ ] initHooks.h @oksanagit
 - [ ] iocInit.h
 - [x] dbDefs.h
 - [ ] dbAccessDefs.h
