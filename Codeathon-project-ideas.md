@@ -54,6 +54,7 @@ Build Base with a recent compiler(s): GCC (eg. `>= 8`), clang, and/or msvc.  Tri
 A task for multiple people working together.  eg. could be partitioned by module and/or compiler.
 Check the LGTM.com scanner output for other similar kinds of issues.
 
+See PR [#250](https://github.com/epics-base/epics-base/pull/250)
 
 ## MSVC `printf()` spec. validation
 
