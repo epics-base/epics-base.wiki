@@ -60,7 +60,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] ipAddrToAsciiAsynchronous.h @brendanchandler
 - [ ] generalTimeSup.h @brendanchandler
 - [ ] epicsSpin.h @echandler-anl
-- [ ] epicsStackTrace.h
+- [ ] epicsStackTrace.h @echandler-anl
 - [x] envDefs.h
 - [ ] epicsAtomic.h
 - [ ] epicsConvert.h
