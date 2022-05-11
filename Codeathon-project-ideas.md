@@ -149,10 +149,12 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 ## Create tests for functionality of the Base record types and device support
 * Added by: @anjohnson
 * Difficulty: medium-low
-* Claiming: TBD
+* Claiming: Edit this wiki page, add the record type and your name/handle to the list below:
+
+0. xxRecord your-name
 
 The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
-and soft device support included. New tests that demonstrate the documented operation of these would be welcome. A first project might be to examine what tests would be worth adding.
+and soft device support included. Some do have tests, although they might only cover some more recently-added functionality. New tests that demonstrate the documented operation of these would be welcome. The descriptions in the Record's reference page might also be out of date, so please check and update the text first and ask if you're not sure — in general the code should be definitive. A first project might be to examine what tests would be worth adding.
 
 
 ## Generated Base Documentation: Provide versioned content on ReadTheDocs
