@@ -59,8 +59,8 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] osiProcess.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [ ] ipAddrToAsciiAsynchronous.h @brendanchandler
 - [ ] generalTimeSup.h @brendanchandler
-- [ ] epicsSpin.h @echandler-anl
-- [ ] epicsStackTrace.h @echandler-anl
+- [ ] epicsSpin.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
+- [ ] epicsStackTrace.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [x] envDefs.h
 - [ ] epicsAtomic.h
 - [ ] epicsConvert.h
