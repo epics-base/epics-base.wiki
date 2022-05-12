@@ -57,9 +57,11 @@ Check the LGTM.com scanner output for other similar kinds of issues.
 See PR [#250](https://github.com/epics-base/epics-base/pull/250)
 
 Used complilers (for various 64 and 32 bit x86, ppc and arm Linux, 32 bit ppc vxWorks 6, and 32 and 64 bit Windows targets):
- * gcc 3.4.3,4.2.2, 4.3.3, 4.4.2, 4.4.7, 4.6.1, 4.6.4, 4.7.2, 4.8.3, 4.8.5, 7.2.0, 11.2.0
+ * gcc 3.4.3, 4.2.2, 4.3.3, 4.4.2, 4.4.7, 4.6.1, 4.6.4, 4.7.2, 4.8.3, 4.8.5, 7.2.0, 11.2.0
  * clang 3.4.2, 12.0.0
- * MSVC 1916
+ * (MSVC 1916 not yet...)
+Tested C++ standards (using gcc): c++98, c++0x, c++11, c++17, c++20, c++23
+GNU compilers could use `-Wall -Werror` now.
 
 ## MSVC `printf()` spec. validation
 
