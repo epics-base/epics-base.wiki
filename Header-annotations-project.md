@@ -62,7 +62,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] epicsSpin.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [ ] epicsStackTrace.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
 - [x] envDefs.h
-- [ ] epicsAtomic.h @echandler-anl
+- [ ] epicsAtomic.h @echandler-anl [here](https://github.com/epics-base/epics-base/pull/259)
 - [ ] epicsConvert.h
 - [ ] epicsEndian.h
 - [ ] epicsTimer.h
