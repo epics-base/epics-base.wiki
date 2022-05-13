@@ -65,6 +65,8 @@ Tested C++ standards (using gcc): c++98, c++0x, c++11, c++17, c++20, c++23
 
 GNU compilers could use `-Wall -Werror` now.
 
+Further suggestion for either removind or marking all unused function arguments with `EPICS_UNUSED`: https://github.com/dirk-zimoch/epics-base/pull/4 
+
 ## MSVC `printf()` spec. validation
 
 * Added by: @mdavidsaver
