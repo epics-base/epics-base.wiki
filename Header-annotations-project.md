@@ -46,7 +46,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [x] macLib.h
 - [x] epicsUnitTest.h
 - [ ] testMain.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
-- [ ] osiSock.h @brendanchandler PR[here] (https://github.com/epics-base/epics-base/pull/247)
+- [ ] osiSock.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
 - [x] shareLib.h
 - [x] epicsExport.h
 
