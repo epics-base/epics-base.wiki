@@ -102,7 +102,7 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] dbAccessDefs.h
 - [ ] dbAccess.h
 - [ ] dbAddr.h
-- [ ] dbBase.h @KuktaeKim
+- [ ] dbBase.h @KuktaeKim PR [here](https://github.com/epics-base/epics-base/pull/271)
 - [x] devSup.h
 - [x] drvSup.h
 - [ ] link.h
