@@ -1,4 +1,4 @@
-## EPICS base, EPICS tools and Services Core developers Meeting
+## EPICS Base, EPICS Tools and Services Core Developers Meeting
 ### 24th to 28th Oct, 2022 
 
 A meeting for EPICS base and EPICS tools and services Core developers to prepare for the next development cycles and future releases of the EPICS control system, EPICS middle layer services and the CS-Studio/Phoebus toolkit. 
