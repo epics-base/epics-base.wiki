@@ -1,9 +1,10 @@
-## 24th to 28th Oct, 2022 EPICS base, EPICS tools and Services Core developers Meeting
+## EPICS base, EPICS tools and Services Core developers Meeting
+### 24th to 28th Oct, 2022 
 
 A meeting for EPICS base and EPICS tools and services Core developers to prepare for the next development cycles and future releases of the EPICS control system, EPICS middle layer services and the CS-Studio/Phoebus toolkit. 
 
 ### Location: 
-NSLSII Brookhaven National Laboratory
+Brookhaven National Laboratory, NSLS-II
 
 ### Register:
 [Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSdPNqt9pVjMOZoIvea6tXJhpz0mK-VRR8b_exyb2YkNaRVc6w/viewform?usp=sf_link)
