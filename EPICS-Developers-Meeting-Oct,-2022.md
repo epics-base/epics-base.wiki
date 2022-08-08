@@ -6,6 +6,9 @@ A meeting for EPICS base and EPICS tools and services Core developers to prepare
 ### Location: 
 Brookhaven National Laboratory, NSLS-II
 
+### Contact info:  
+shroffk@bnl.gov
+
 ### Register:
 [Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSdPNqt9pVjMOZoIvea6tXJhpz0mK-VRR8b_exyb2YkNaRVc6w/viewform?usp=sf_link)
 
@@ -28,7 +31,7 @@ Phone: +16314476200
 Address: 2 Sawgrass Dr, Bellport, NY 11713  
 Phone:+16319240090  
 
-[Hampton Inn Long Island - Brookhaven](https://secure3.hilton.com/en_US/hp/reservation/book.htm?execution=e1s1)
+[Hampton Inn Long Island - Brookhaven](https://www.hilton.com/en/hotels/ispbhhx-hampton-long-island-brookhaven/)
 
 3-star hotel  
 2000 North Ocean Avenue, Farmingville, New York, 11738  
