@@ -7,7 +7,7 @@ A meeting for EPICS base and EPICS tools and services Core developers to prepare
 Brookhaven National Laboratory, NSLS-II
 
 ### Agenda:
-Details TBD
+Details TBD based on registered attendees
 
 ### Contact info:  
 shroffk@bnl.gov
