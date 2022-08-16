@@ -15,7 +15,7 @@ shroffk@bnl.gov
 ### Register:
 [Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSdPNqt9pVjMOZoIvea6tXJhpz0mK-VRR8b_exyb2YkNaRVc6w/viewform?usp=sf_link)
 
-Attendance at this meeting is free of charge.
+Attendance at this meeting is free of charge.  
 Please register as soon as possible so that we can start the BNL guest registration process.  
 
 
