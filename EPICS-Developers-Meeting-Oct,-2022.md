@@ -16,6 +16,8 @@ shroffk@bnl.gov
 [Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSdPNqt9pVjMOZoIvea6tXJhpz0mK-VRR8b_exyb2YkNaRVc6w/viewform?usp=sf_link)
 
 Attendance at this meeting is free of charge.
+Please register as soon as possible so that we can start the BNL guest registration process.  
+
 
 ### Hotel information:
 [Home2 Suites by Hilton](https://www.hilton.com/en/hotels/ispliht-home2-suites-long-island-brookhaven/?SEO_id=GMB-AMER-HT-ISPLIHT&y_source=1_MTQ2MTkwNTYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D)
