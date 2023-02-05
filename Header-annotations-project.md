@@ -1,18 +1,18 @@
-Roughly prioritized TODO list of 2022 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
+Roughly prioritized TODO list of 2023 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
-You can find the output from running Doxygen on the EPICS 7.0.6.1 release [here](https://epics.anl.gov/base/R7-0/6-docs/doxygen/index.html).
+You can find the published Doxygen output from the EPICS 7.0.7 release [here](https://epics.anl.gov/base/R7-0/7-docs/doxygen/index.html).
 
-Many headers already have annotations, which can provide examples to follow if you're not sure how to do something.
-If you find a file which has been marked as "Done" below still needs work, please un-check it here an add a note that it's incomplete.
+Many of the headers in Base already have annotations, which can be good examples to follow if you're not sure how to do something.
+If you find a file marked as "Done" below which still needs work, please un-check it here an add a note that it's incomplete.
 There are also files which don't appear in this list which might be worth working on, if unsure about them please ask.
 
-Some header files (mostly in libCom) have multiple versions that are each specific to a particular compiler or OS. Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS/compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if it has).
+Some header files come in different versions that are specific to a particular OS (in subdirectories under `modules/libcom/src/osi/os`), or to a particular compiler (in subdirectories under `modules/libcom/src/osi/compiler`). Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS and compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if it has).
 
 Please edit this Wiki page to "claim" a file by adding your @name to it in the list below, then once you've finished you can add a link to your PR. The check-box will be marked as completed after your PR has been merged.
 
-## How to check out Base-7.0, install headers, run Doxygen
+## How to check out Base-7.0, install headers and run Doxygen
 
-These steps should be sufficient to get started,  assuming you have all the necessary programs installed:
+These steps should be sufficient to get started, assuming you have all the necessary programs installed:
 
 ```
 $ git clone git@github.com:epics-base/epics-base.git base-7.0
@@ -22,6 +22,9 @@ $ make inc
 $ cd documentation
 $ make
 ```
+The `make` command will run Doxygen against the header files in the `include` directories and generating output files in an `html` directory inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
+
+Add your annotations by editing the header files in their original source directory (not in the `include` install directories). To look at the results, run `make inc` in the nearest parent of your source directory that contains an `O.Common` subdirectory, then go up to the `documentation` directory again and run `make` there to re-run Doxygen.
 
 If you don't have experience using GitHub to create a Pull Request, ask other participants if they can help you.
 
