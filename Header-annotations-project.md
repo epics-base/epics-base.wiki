@@ -8,7 +8,10 @@ There are also files which don't appear in this list which might be worth workin
 
 Some header files come in different versions that are specific to a particular OS (in subdirectories under `modules/libcom/src/osi/os`), or to a particular compiler (in subdirectories under `modules/libcom/src/osi/compiler`). Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS and compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if it has).
 
-Please edit this Wiki page to "claim" a file by adding your @name to it in the list below, then once you've finished you can add a link to your PR. The check-box will be marked as completed after your PR has been merged.
+Please edit this Wiki page to "claim" a file by adding your @name to it in the appropriate list below, then once you've finished you can add a link to your PR as well. The check-box will be marked as completed after your PR has been merged.
+
+
+***
 
 ## How to check out Base-7.0, install headers and run Doxygen
 
@@ -22,126 +25,72 @@ $ make inc
 $ cd documentation
 $ make
 ```
-The `make` command will run Doxygen against the header files in the `include` directories and generating output files in an `html` directory inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
+The `make inc` command performs the minimal necessary build steps to install the header files and generate and install the HTML files that Doxygen depends on or will link to. Running `make` in the `documentation` directory runs Doxygen against the header files in the `include` directories and generates output files in an `html` directory inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
 
-Add your annotations by editing the header files in their original source directory (not in the `include` install directories). To look at the results, run `make inc` in the nearest parent of your source directory that contains an `O.Common` subdirectory, then go up to the `documentation` directory again and run `make` there to re-run Doxygen.
+Some of these APIs were documented in the old [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html), looking for the header filename or routine names on the [Index page](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/indexname.html) is a quick way to find out.
+
+Add your annotations by editing the header files in their original source directory and not in the `include` install directories — if you find yourself trying to edit a read-only file you're editing the installed copy, not the original. To look at the results, run `make inc` in the nearest parent of your source directory that contains an `O.Common` subdirectory, then go up to the `documentation` directory again and run `make` there to re-run Doxygen.
 
 If you don't have experience using GitHub to create a Pull Request, ask other participants if they can help you.
 
 ***
 
-## Common libCom
+The files listed below are for common public APIs that do not yet have Doxygen annotations.
 
-- [x] errlog.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/127)
-- [x] ellLib.h - existing annotations seem clear enough to @KathrynBaker
-- [x] epicsTime.h - existing annotations seem clear enough to @KathrynBaker
-- [x] epicsTypes.h @DominicOram - done [here](https://github.com/epics-base/epics-base/pull/122)
-- [x] epicsThread.h - existing annotations seem clear enough to @KathrynBaker
-- [x] epicsAssert.h - existing annotations seem clear enough to @KathrynBaker
-- [x] cantProceed.h - existing annotations seem clear enough to @KathrynBaker
-- [x] epicsStdio.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/143)
-- [x] epicsMutex.h - seems to be documented already (checked by Matt Pearson)
-- [ ] epicsGuard.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
-- [x] epicsStdlib.h @mp49 (Matt Pearson) - done [here](https://github.com/epics-base/epics-base/pull/139)
-- [ ] epicsString.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [x] epicsEvent.h
-- [x] epicsExit.h
-- [x] macLib.h
-- [x] epicsUnitTest.h
-- [ ] testMain.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
-- [ ] osiSock.h @brendanchandler PR [here](https://github.com/epics-base/epics-base/pull/247)
-- [x] shareLib.h
-- [x] epicsExport.h
-
-## Less common libCom
-
-- [ ] logClient.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [x] bucketLib.h
-- [x] epicsGeneralTime.h
-- [x] freeList.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/121)
-- [ ] osiProcess.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [ ] ipAddrToAsciiAsynchronous.h @brendanchandler
-- [ ] generalTimeSup.h @brendanchandler
-- [ ] epicsSpin.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [ ] epicsStackTrace.h @echandler-anl PR [here](https://github.com/epics-base/epics-base/pull/244)
-- [x] envDefs.h
-- [ ] epicsAtomic.h @echandler-anl [here](https://github.com/epics-base/epics-base/pull/259)
-- [ ] epicsConvert.h
-- [ ] epicsEndian.h
-- [ ] epicsTimer.h
-- [x] epicsRingBytes.h
-- [x] epicsRingPointer.h
-- [x] epicsSignal.h
-- [ ] epicsInterrupt.h
-- [x] epicsMessageQueue.h
-- [ ] epicsFindSymbol.h
-- [x] devLib.h
-- [x] devLibVME.h
-- [x] devLibVMEImpl.h
-- [ ] errMdef.h
-- [ ] errSymTbl.h
-- [x] postfix.h
-
-## libca
-
-- [ ] cadef.h
-- [ ] caerr.h
-- [ ] caProto.h
-- [ ] net_convert.h
-- [ ] db_convert.h
-- [ ] db_access_routines.h
-
-## Common dbCore
-
-- [ ] callback.h @oksanagit
-- [x] alarm.h
-- [ ] recGbl.h @oksanagit
-- [ ] recSup.h
-- [ ] dbChannel.h @oksanagit
-- [ ] iocsh.h @roehrig
-- [ ] initHooks.h @oksanagit
-- [ ] iocInit.h
-- [x] dbDefs.h
-- [ ] dbAccessDefs.h
-- [ ] dbAccess.h
-- [ ] dbAddr.h
-- [ ] dbBase.h @KuktaeKim PR [here](https://github.com/epics-base/epics-base/pull/271)
-- [x] devSup.h
-- [x] drvSup.h
-- [ ] link.h
-- [ ] dbEvent.h
-- [ ] dbLock.h
-- [ ] dbStaticLib.h
-- [ ] dbScan.h
-- [ ] dbUnitTest.h
-
-## Less common dbCore
+## `modules/libcom/src/*`
 
 - [ ] asLib.h
-- [ ] special.h
+- [ ] epicsConvert.h
+- [ ] epicsEndian.h
+- [ ] epicsFindSymbol.h
+- [ ] epicsInterrupt.h
+- [ ] epicsTimer.h
+- [ ] errMdef.h
+- [ ] errSymTbl.h
+- [ ] generalTimeSup.h
 - [ ] gpHash.h
-- [ ] guigroup.h
-- [ ] dbNotify.h
-- [ ] dbServer.h
-- [ ] dbLoadTemplate.h
-- [ ] dbExtractArray.h
-- [ ] db_field_log.h
+- [ ] iocLog.h
+- [ ] taskwd.h
 
-## Unclassified
+
+## `modules/ca/src/client`
+
+These APIs are documented in the Channel Access Reference Manual (`html/CAref.html` in your Base tree after the `make inc` step above).
 
 - [ ] addrList.h
-- [ ] adjustment.h
-- [ ] alarmString.h
-- [ ] asCa.h
-- [ ] asDbLib.h
-- [ ] asIocRegister.h
-- [ ] asTrapWrite.h
-- [ ] cacIO.h
-- [ ] caDiagnostics.h
+- [ ] cadef.h
+- [ ] caerr.h
 - [ ] caeventmask.h
-- [ ] chfPlugin.h
-- [ ] compilerDependencies.h
-- [x] cvtFast.h @KathrynBaker - PR [here](https://github.com/epics-base/epics-base/pull/121)
+- [ ] db_access.h
+
+
+## `modules/database/src/ioc/*`
+
+- [ ] callback.h
+- [ ] dbAccess.h
+- [ ] dbAccessDefs.h
+- [ ] dbAddr.h
+- [ ] dbBase.h
+- [ ] dbEvent.h
+- [ ] dbExtractArray.h
+- [ ] dbLoadTemplate.h
+- [ ] dbLock.h
+- [ ] dbNotify.h
+- [ ] dbScan.h
+- [ ] dbServer.h
+- [ ] dbStaticLib.h
+- [ ] db_access_routines.h
+- [ ] db_convert.h
+- [ ] db_field_log.h
+- [ ] guigroup.h
+- [ ] iocInit.h
+- [ ] link.h
+- [ ] recGbl.h
+- [ ] recSup.h
+- [ ] special.h
+
+## Lower priority `modules/database/src/ioc/*`
+
 - [ ] cvtTable.h
 - [ ] dbBkpt.h
 - [ ] dbCa.h
@@ -152,43 +101,59 @@ If you don't have experience using GitHub to create a Pull Request, ask other pa
 - [ ] dbConvertJSON.h
 - [ ] dbDbLink.h
 - [ ] dbFldTypes.h
-- [ ] dbIocRegister.h
 - [ ] dbJLink.h
-- [x] dbLink.h
-- [ ] dbmf.h
-- [x] dbState.h
-- [ ] dbStaticIocRegister.h
-- [ ] dbtoolsIocRegister.h
-- [x] epicsReadline.h
-- [ ] epicsTempFile.h
-- [ ] iocLog.h
-- [ ] iocshRegisterCommon.h
-- [ ] libComRegister.h
-- [ ] miscIocRegister.h
 - [ ] registryCommon.h
 - [ ] registryDeviceSupport.h
 - [ ] registryDriverSupport.h
 - [ ] registryFunction.h
 - [ ] registry.h
-- [ ] registryIocRegister.h
 - [ ] registryJLinks.h
-- [ ] registryRecordType.h
-- [ ] taskwd.h
-
-## Ignore.  Internal, obscure...
-
-- [ ] osiClockTime.h
-- [ ] epicsSingleton.h
-- [ ] epicsMemFs.h
-- [ ] osiPoolStatus.h
-- [ ] osiWireFormat.h
-- [ ] epicsThreadPool.h
-- [ ] resourceLib.h
 - [ ] rsrv.h
+
+## Do not annotate
+
+The headers listed below are for internal use, or are less common APIs that may be deprecated.
+
+### `modules/libcom/RTEMS`
+
+- [ ] epicsMemFs.h
+- [ ] epicsNtp.h
+- [ ] epicsRtemsInitHooks.h
+
+### `modules/libcom/src/*`
+
+- [ ] epicsSingleton.h
+- [ ] epicsThreadPool.h
 - [ ] fdManager.h
 - [ ] fdmgr.h
+- [ ] libComRegister.h
+- [ ] locationException.h
+- [ ] osiClockTime.h
+- [ ] osiPoolStatus.h
+- [ ] osiWireFormat.h
+- [ ] resourceLib.h
 - [ ] tsDLList.h
 - [ ] tsFreeList.h
 - [ ] tsMinMax.h
 - [ ] tsSLList.h
-- [ ] locationException.h
+
+### `modules/ca/src/client`
+
+- [ ] caDiagnostics.h
+- [ ] caProto.h
+- [ ] caVersion.h
+- [ ] cacIO.h
+- [ ] net_convert.h
+
+### `modules/database/src/ioc/*`
+
+- [ ] asCa.h
+- [ ] asDbLib.h
+- [ ] asIocRegister.h
+- [ ] dbIocRegister.h
+- [ ] dbStaticIocRegister.h
+- [ ] dbtoolsIocRegister.h
+- [ ] iocshRegisterCommon.h
+- [ ] miscIocRegister.h
+- [ ] registryIocRegister.h
+- [ ] registryRecordType.h
