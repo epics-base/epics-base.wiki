@@ -6,12 +6,12 @@ A collection of projects and development ideas for EPICS Codeathon sessions. The
 
 * [Pull Requests on GitHub](https://github.com/epics-base/epics-base/pulls)
 
-Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon if possible.
+Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon, but if you see an older PR in an area that you have experience in we'd be happy for any additional insight that you might have in that area.
 
 ## Bugs tagged 'codeathon'
 
 * [On GitHub](https://github.com/epics-base/epics-base/labels/Codeathon)
-* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon) — most of these are old and many may no longer be applicable, so try to replicate them and comment if they don't seem to be a problem any more.
+* [On Launchpad](https://bugs.launchpad.net/epics-base/+bugs?field.tag=codeathon) — most of these are old and some may no longer be applicable, so try to replicate them and comment if they don't seem to be a problem any more.
 
 
 ## Add help for iocsh commands
@@ -24,7 +24,7 @@ Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands
 This string is printed by `help <cmd>`.
 Most of these commands were documented in the [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html) – look in the IOC Test Facilities chapter, or in the index.
 
-This work can also be performed on external modules.
+Similar work can also be performed on external modules, but make sure that you use conditional compilation so the module can still be built against older versions of Base which don't support the extended usage help text.
 
 
 ## Cleanup compiler warnings
