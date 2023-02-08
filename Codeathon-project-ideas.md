@@ -121,3 +121,22 @@ and soft device support included. Some do have tests, although they might only c
 * Claimed by: @ralphlange & Timo
 
 The generated documentation from EPICS Base (Doxygen and static HTML) should be run on GHA in a way that allows browsing it by release version. Still using RTD tools and styles, but not published there.
+
+
+## RTEMS: Generate Documentation
+* Added by: @hjunkes
+* Difficulty: medium
+* Claimed by: @hjunkes
+
+The idea is to write a usable guide to install EPICS7 (base + modules) on a RTEMS6 system.
+
+1. beatnik (MVME6100)with modules : seq, asyn, busy, calc, autosave, devlib2, recsnyc, iocStats, motor, sscan, StreamDevice, ...)
+( We have access to this hardware and I/O cards, e.g. SIS3316 )
+2. qemu-arm, qemu-pc686, qemu-mvme3100?
+3. If we still have time, we can adapt the manual to RTEMS5 (with and without LEGACY_STACK).
+4. And if there is still time ;-)
+5. also for new boards like MVME2500 ...
+
+It would be nice if a native speaker could join in here.
+
+
