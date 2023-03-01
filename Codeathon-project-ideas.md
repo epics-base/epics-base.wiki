@@ -139,4 +139,12 @@ The idea is to write a usable guide to install EPICS7 (base + modules) on a RTEM
 
 It would be nice if a native speaker could join in here.
 
+# Programming work:
+Finish RTEMS5/6 for epics-base, possibly add support for raspi-2 hardware and build it as a demo project.
+Requests from SLAC for cexp and other stuff?
+Finish iocDevStat for RTEMS5/6 and release it (there is an implementation by Miroslav Dach that already works quite well).
+Discuss NFSv4 with Chris Johns.
+Discuss NTP/PTP2 with Chris.
+
+
 
