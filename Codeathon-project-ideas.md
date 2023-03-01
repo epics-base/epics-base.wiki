@@ -139,7 +139,7 @@ The idea is to write a usable guide to install EPICS7 (base + modules) on a RTEM
 
 It would be nice if a native speaker could join in here.
 
-# Programming work:
+### Programming work:
 Finish RTEMS5/6 for epics-base, possibly add support for raspi-2 hardware and build it as a demo project.
 
 Requests from SLAC for cexp and other stuff?
