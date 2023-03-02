@@ -158,6 +158,17 @@ Discuss NFSv4 with Chris Johns.
 Discuss NTP/PTP2 with Chris.
 
 
+
+
+## Allow qsrv fields to be generated in parse order
+* Added by: @coretl
+* Difficulty: medium
+* Claimed by: 
+
+Add a mechanism to control the order that records are aded in qsrv.
+
+See https://github.com/epics-base/pva2pva/issues/53
+
 ## JCA lockup when IOC responds to UDP but not TCP
 * Added by: @aawdls
 * Difficulty: medium
@@ -166,3 +177,18 @@ Discuss NTP/PTP2 with Chris.
 When connecting to a PV, if the IOC will respond to the UDP search request but establishing the TCP connection fails, JCA will take an extremely long time to connect to any other PVs, effectively locking up the session. This is seen in CS-Studio as almost all widgets showing white / disconnected. Although a relatively rare case, there are a couple of mechanisms for such a failure and the impact is severe.
 
 See https://github.com/epics-base/jca/issues/36
+
+
+## Prototype a spec for the BOB file format
+* Added by @aawdls
+* Difficulty: medium/big
+* Claimed by: @aawdls, @joehshannon
+
+We would like to collaborate around the BOB file format and allow multiple client implementations to coexist (DLS's interest is in a new web-based client). The knowledge of the widgets, properties and defaults is contained in the Phoebus code. We are proposing to develop a spec for the file format to capture this information, and agree a process for making changes that can propagate to all client implementations. 
+
+There are three technical levels at which this can be done:
+1. Documentation only: extract existing information into a spec document. Implementations are based on this. Changes need to be synced by hand.
+2. Write an XML schema and use this for validation in all implementations. Changes are agreed and updated in the schema, prompting implementations to update
+3. Write an XML schema and write a library that uses the schema to generate dataclasses/records in java, typescript,... to be used for the model in the client implementations. 
+
+During the codeathon we could agree an approach and develop a very basic prototype. DLS like idea number 3.
