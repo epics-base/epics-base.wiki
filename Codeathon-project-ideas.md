@@ -158,4 +158,11 @@ Discuss NFSv4 with Chris Johns.
 Discuss NTP/PTP2 with Chris.
 
 
+## JCA lockup when IOC responds to UDP but not TCP
+* Added by: @aawdls
+* Difficulty: medium
+* Claimed by: @rjwills
 
+When connecting to a PV, if the IOC will respond to the UDP search request but establishing the TCP connection fails, JCA will take an extremely long time to connect to any other PVs, effectively locking up the session. This is seen in CS-Studio as almost all widgets showing white / disconnected. Although a relatively rare case, there are a couple of mechanisms for such a failure and the impact is severe.
+
+See https://github.com/epics-base/jca/issues/36
