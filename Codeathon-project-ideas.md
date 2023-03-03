@@ -2,13 +2,6 @@
 
 A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
 
-## Online link
-The conference room V/0-0 - FHI Zoom Room 01
-has been booked for Heinz Junkes
-daily booking from Monday, 06/03/2023 to Friday, 10/03/2023 between 06:00 and 22:00.
-
-easy shareable link (with password included) https://zoom.fhi.berlin/room1
-
 ## Review Recent Pull Requests
 
 * [Pull Requests on GitHub](https://github.com/epics-base/epics-base/pulls)
