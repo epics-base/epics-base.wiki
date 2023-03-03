@@ -156,7 +156,7 @@ Finish iocDevStat for RTEMS5/6 and release it (there is an implementation by Mir
 Discuss NFSv4 with Chris Johns.
 
 Discuss NTP/PTP2 with Chris.
-
+**Info just for myself: hw-host == rizzo**
 
 
 
