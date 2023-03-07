@@ -26,6 +26,7 @@ Most of these commands were documented in the [Application Developers Guide](htt
 
 Similar work can also be performed on external modules, but make sure that you use conditional compilation so the module can still be built against older versions of Base which don't support the extended usage help text.
 
+Note that previous work has been done on this: https://github.com/epics-base/epics-base/pull/242
 
 ## Cleanup compiler warnings
 
