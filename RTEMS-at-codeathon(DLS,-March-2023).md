@@ -190,7 +190,8 @@ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:st
 ```
 15:45: And now I get a core-dump unfortunately. Now I still have to find the error :-(
 
-16:49: Ok, I found it. It has something to do that environments are not set correctly. Probably missing info from the DHCP server. I have to investigate tomorrow morning.
+16:49: Ok, I found it. It has something to do that environments are not set correctly. Probably missing info from the DHCP server.
+21:40: Ok, fixed. Without NVRAM boot_cmdline argument from dhcp-server must be set. I have to do this tomorrow.
 ```
 *** FATAL ***
 fatal source: 9 (RTEMS_FATAL_SOURCE_EXCEPTION)
@@ -289,6 +290,16 @@ What does this means?
 
 
 ntp for RTEMS6 and libbsd?
+
+To run in memory filesystem the following gets set:
+```
+       extern char _edata[];
+        size_t flashIndex = _edata - _DownloadLocation;
+        char *header = _FlashBase + flashIndex;
+...
+```
+@Chris: ??? With rtems6 there is no _edata[] anymore. What to use?
+
 Support for MVME2700?
 Removing the BSP MVME5500 from den bsp-list of rtems,
 Use of beatnik also for MVME5500 board, wird diese Woche bei DLS getestet.
