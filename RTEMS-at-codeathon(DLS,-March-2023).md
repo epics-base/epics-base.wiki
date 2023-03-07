@@ -139,6 +139,50 @@ total 532912
 -r-xr-xr-x 1 rtems rtems 74769608 Mar  7 14:53 softIocPVA
 
 ```
+If no motload-environment-variables are set, DHCP is now used for starting EPICS. In order to be able to test this meaningfully, a DHCP server must also be able to assign addresses to the qemu system on the computer on which qemu is used.
+To do this, you can create a so-called tap interface and let a DHCP server listen to it.
+```
+sudo ip tuntap add tap0 mode tap user root
+sudo ip addr add dev tap0 10.1.2.3/8
+sudo ip link set tap0 up
+```
+This can be checked with _ip addr_
+
+To set up a DHCP server that listens to the tap0 interface you can do the following:
+```
+sudo apt install -y isc-dhcp-server
+sudo cat >/etc/dhcp/dhcpd.conf << EOF
+subnet 10.0.0.0 netmask 255.0.0.0 {
+        authoritative;
+        range 10.1.3.0 10.1.3.80;
+        default-lease-time 3600;
+        max-lease-time 3600;
+        option subnet-mask 255.0.0.0;
+        option broadcast-address 10.255.255.255;
+        option routers 10.1.2.3;
+        option domain-name-servers 8.8.8.8;
+        option domain-name "bastel.com";
+}
+
+#host your-client {
+#   hardware ethernet <your mac address>;
+#   #fixed-address 192.10.0.100;
+#   option host-name "your-client";
+#}
+
+EOF
+
+sudo cat > /etc/default/isc-dhcp-server << EOF
+INTERFACESv4="tap0"
+
+EOF
+
+sudo systemctl restart isc-dhcp-server.service
+```
+To check if it is working : _sudo systemctl status isc-dhcp-server.service_
+
+ 
+
 Test it (bin immer noch am Versuch einen DHCP-Server zu starten):
 ```
 DHCP???
