@@ -102,5 +102,12 @@ build in progress...
 The previous step makes sense as per the instructions of the rtems manual <https://docs.rtems.org/branches/master/user/start/preparation.html>
 
 14:30
+```
 Staging Size: 2.301GB
 Build Set: Time 0:45:31.796496
+```
+Next, find the equivalent of 
+```
+sudo apt install qemu-system-arm
+```
+for a rhel7 system
