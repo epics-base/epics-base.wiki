@@ -49,8 +49,15 @@ I'm using a linux Server-System Debian GNU/Linux 10
 ```
 sudo apt install qemu-system-arm
 ```
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial \
+null -serial mon:stdio -nographic \
+-net nic,model=cadence_gem \
+-kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/ticker.exe
 
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic -net nic,model=cadence_gem -kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/paranoia.exe
 
+...
+```
 
 
 Just for tomorrow, MVME6100, setup:
