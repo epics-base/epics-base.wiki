@@ -17,7 +17,7 @@ Check the existing discussions and when there was last any activity to judge whe
 ## Add help for iocsh commands
 
 * Added by: @mdavidsaver
-* Claimed by: @henrique-silva
+* Claimed by: @henrique-silva and @AlexanderWells-diamond
 * Difficulty: low
 
 Add/expand the `iocshFuncDef::usage` messages for the builtin IOC shell commands.
