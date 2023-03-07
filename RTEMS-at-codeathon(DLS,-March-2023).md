@@ -122,7 +122,26 @@ Then:
 ```
 make distclean
 make -j17
+...
+rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/epics-base$ ls -l bin/RTEMS-xilinx_zynq_a9_qemu/
+total 532912
+-r-xr-xr-x 1 rtems rtems 69261192 Mar  7 14:47 caTestHarness
+-r-xr-xr-x 1 rtems rtems 34599088 Mar  7 14:38 dbTestHarness
+-r-xr-xr-x 1 rtems rtems 34271000 Mar  7 14:39 filterTestHarness
+-r-xr-xr-x 1 rtems rtems 35040500 Mar  7 14:35 libComTestHarness
+-r-xr-xr-x 1 rtems rtems 34164100 Mar  7 14:39 linkTestHarness
+-r-xr-xr-x 1 rtems rtems 64560320 Mar  7 14:47 pvaTestHarness
+-r-xr-xr-x 1 rtems rtems 66447056 Mar  7 14:52 pvDbTestHarness
+-r-xr-xr-x 1 rtems rtems 54206612 Mar  7 14:42 pvdTestHarness
+-r-xr-xr-x 1 rtems rtems 39258280 Mar  7 14:39 recordTestHarness
+-r-xr-xr-x 1 rtems rtems 39096936 Mar  7 14:38 softIoc
+-r-xr-xr-x 1 rtems rtems 74769608 Mar  7 14:53 softIocPVA
+
 ```
+Test it:
+```
+```
+Test debugger (not available yet with powerpc?) ....
 
 
 
