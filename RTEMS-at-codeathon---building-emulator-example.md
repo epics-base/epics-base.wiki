@@ -41,3 +41,20 @@ As of 12:10 I have to troubleshoot this on the system I am testing the script on
   Build Set: Time 0:00:10.309879
   Build FAILED
 ```
+
+The error comes from
+```
+checking for docbook2man... docbook2man
+configure: error: Your local docbook2man was found to work with SGML rather
+  than XML. Please install docbook2X and use variable DOCBOOK_TO_MAN to point
+  configure to command docbook2x-man of docbook2X.
+  Or use DOCBOOK_TO_MAN="xmlto man --skip-validation" if you have xmlto around.
+  You can also configure using --without-docbook if you can do without a man
+  page for xmlwf.
+shell cmd failed: /bin/sh -ex  /scratch/ronaldo/DLS_Codeathlon_ARM_INST/rsb/rtems/build/expat-2.4.8-x86_64-linux\
+-gnu-1/do-build
+error: building expat-2.4.8-x86_64-linux-gnu-1
+
+```
+
+Next step - look for docbook2X for this RHEL7 system
