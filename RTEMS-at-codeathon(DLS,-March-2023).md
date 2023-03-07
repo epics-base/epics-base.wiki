@@ -87,6 +87,7 @@ cd ..
 So, now to EPICS:
 ```
 mkdir EPICS; cd EPICS
+git clone --recursive https://github.com/hjunkes/epics-base.git
 cd epics-base
 git checkout rtems6
 ```
