@@ -71,6 +71,7 @@ Next step - look for docbook2X for this RHEL7 system
 - I cant find docbook2X for RHEL7
 Heinz mentioned that the build for powerpc does not have gdb support and expat is used for the gdb
 
+# sourcebuilder patch for rhel7 system
 
 I was able to overcome the expat problem with this patch
 ```
