@@ -186,3 +186,33 @@ There are three technical levels at which this can be done:
 3. Write an XML schema and write a library that uses the schema to generate dataclasses/records in java, typescript,... to be used for the model in the client implementations. 
 
 During the codeathon we could agree an approach and develop a very basic prototype. DLS like idea number 3.
+
+## Phoebus documentation
+* Added by @katysaintin
+* Difficulty: medium
+* Claimed by: @katysaintin
+
+1. Development of a java tool to generate document file for all the existing widgets in Phoebus (property name and type).
+This tool will use Java Reflection Api to create dynamically this documentation each time a new widget or a new property is created.
+The document file format has to be defined (see the previous topic)
+
+2. Add documentation on script python and jython
+Conversion impact when convert CSS opi file to Phoebus Bob file
+Add examples of scripts to use MACRO (change the value dynamically ...)
+Improve examples for Table and ComboBox ... widgets (function are note the same from SWT to JavaFX)
+
+## JCA issues
+* Added by @katysaintin
+* Difficulty: medium
+* Claimed by: @katysaintin
+
+1. On the same idea of previous topic on JCA issue (lockup)
+All client using JCA (CSS and Phoebus) are sometime freezing when some PV are disconnected.
+I will analyse the problem through Java Profiling tool jvisualvm
+
+2. When closing a jca Client, a CARepeater is still running, and sometime we have to kill the process.
+(Port is already used by the old one). So we will try to clear properly the process.
+
+
+
+
