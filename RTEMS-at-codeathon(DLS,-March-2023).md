@@ -106,7 +106,24 @@ Date:   Mon Mar 6 17:41:18 2023 +0100
 
     Merge branch '7.0' into rtems6
 ...
+`
+``
+In the configure/os/CONFIG_SITE.Common.RTEMS file, the location of the RTEMS toolkit must be specified.
+In our case:
 ```
+RTEMS_VERSION = 6
+RTEMS_BASE = /home/rtems/DLS_Codeathlon_ARM_RUN/rtems/$(RTEMS_VERSION)
+```
+The configure/CONFIG_SITE.local file must be created with the following content:
+```
+CROSS_COMPILER_TARGET_ARCHS=RTEMS-xilinx_zynq_a9_qemu
+```
+Then:
+```
+make distclean
+make -j17
+```
+
 
 
 
@@ -134,14 +151,21 @@ Total Number of GE Variables =11, Bytes Utilized =649, Bytes Free =2943
 
 
 
-
 # Issues
 expat can not be build for arm on redhat 7
+Ronaldo fixed it. Changed the sourcebuilder config file --nodoc??
 
 ./waf building tests for xilinx_zynq_a9_qemu:
 ...
 /home/rtems/DLS_Codeathlon_ARM_RUN/rtems/6/bin/../lib/gcc/arm-rtems6/12.2.1/../../../../arm-rtems6/bin/ld: warning: /home/rtems/DLS_Codeathlon_ARM_INST/kernel/build/arm/xilinx_zynq_a9_qemu/testsuites/validation/ts-validation-no-clock-0.exe has a LOAD segment with RWX permissions
 ...
+
+in EPics the same messages:
+
+ld: warning: softIoc has a LOAD segment with RWX permissions
+
+What does this means?
+
 
 ntp for RTEMS6 and libbsd?
 Support for MVME2700?
