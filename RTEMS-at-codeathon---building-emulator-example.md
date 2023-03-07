@@ -111,3 +111,58 @@ Next, find the equivalent of
 sudo apt install qemu-system-arm
 ```
 for a rhel7 system
+
+14:58
+Found that EPEL includes the qemu packages needed
+
+installation was done so:
+```
+sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+sudo yum install qemu-system-arm
+
+```
+
+The test works so:
+```
+2023-Mar-07 14:58[rjq35657@diamtr527 kernel]$ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial \
+> null -serial mon:stdio -nographic \
+> -net nic,model=cadence_gem \
+> -kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/ticker.exe
+
+(process:17668): GLib-WARNING **: 14:58:06.972: gmem.c:489: custom memory allocation vtable not supported
+Warning: vlan 0 is not connected to host network
+Warning: nic cadence_gem.1 has no peer
+
+
+*** BEGIN OF TEST CLOCK TICK ***
+*** TEST VERSION: 6.0.0.3612dc7d61d91e0bc121b2d226a1b3082ff9e333
+*** TEST STATE: EXPECTED_PASS
+*** TEST BUILD: RTEMS_POSIX_API
+*** TEST TOOLS: 12.2.1 20230224 (RTEMS 6, RSB 6dc462d2849990814d285105dd2881da065e254e, Newlib 17ac400)
+TA1  - rtems_clock_get_tod - 09:00:00   12/31/1988
+TA2  - rtems_clock_get_tod - 09:00:00   12/31/1988
+TA3  - rtems_clock_get_tod - 09:00:00   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:04   12/31/1988
+TA2  - rtems_clock_get_tod - 09:00:09   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:09   12/31/1988
+TA3  - rtems_clock_get_tod - 09:00:14   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:14   12/31/1988
+TA2  - rtems_clock_get_tod - 09:00:19   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:19   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:24   12/31/1988
+TA3  - rtems_clock_get_tod - 09:00:29   12/31/1988
+TA2  - rtems_clock_get_tod - 09:00:29   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:29   12/31/1988
+TA1  - rtems_clock_get_tod - 09:00:34   12/31/1988
+
+*** END OF TEST CLOCK TICK ***
+
+
+[ RTEMS shutdown ]
+RTEMS version: 6.0.0.3612dc7d61d91e0bc121b2d226a1b3082ff9e333
+RTEMS tools: 12.2.1 20230224 (RTEMS 6, RSB 6dc462d2849990814d285105dd2881da065e254e, Newlib 17ac400)
+executing thread ID: 0x0a010003
+executing thread name: TA2 
+
+```
