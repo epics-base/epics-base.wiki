@@ -136,6 +136,8 @@ Total Number of GE Variables =11, Bytes Utilized =649, Bytes Free =2943
 
 
 # Issues
+expat can not be build for arm on redhat 7
+
 ./waf building tests for xilinx_zynq_a9_qemu:
 ...
 /home/rtems/DLS_Codeathlon_ARM_RUN/rtems/6/bin/../lib/gcc/arm-rtems6/12.2.1/../../../../arm-rtems6/bin/ld: warning: /home/rtems/DLS_Codeathlon_ARM_INST/kernel/build/arm/xilinx_zynq_a9_qemu/testsuites/validation/ts-validation-no-clock-0.exe has a LOAD segment with RWX permissions
