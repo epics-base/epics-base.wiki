@@ -82,7 +82,7 @@ Github issue: https://github.com/epics-base/epics-base/issues/128
 ## Enable CI builds of Base for Linux/ARM and aarch64
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @minijackson (Rémi NICOLE)
 * Difficulty: moderate
 
 Builds for `linux-arm` and `linux-aarch64` were added to the CI builder services, but are not yet configured for EPICS Base builds.
