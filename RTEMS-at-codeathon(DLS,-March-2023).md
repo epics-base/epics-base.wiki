@@ -2,7 +2,97 @@
 
 ## First day 7.3.2023
 
+**For Ronaldo:**
+/etc/exports on NFS v4 Server:
+```
+/srv/nfsv4	141.14.128.0/20(rw,sync,no_subtree_check,crossmnt,fsid=0)
+#rizzo MVME6100 Test
+/srv/nfsv4/Volumes 141.14.139.12(rw,sync,no_subtree_check)
+```
+
 ### Installing RTEMS6 with Epics7 for xilinx_zynq_a9_qemu, and test it on qemu
+```
+mkdir DLS_Codeathlon_ARM_INST
+mkdir DLS_Codeathlon_ARM_RUN
+```
+I give the individual steps to install here. I recommend to store them in a script so that the steps are reproducible.
+```
+cd DLS_Codeathlon_ARM_INST
+
+export RTEMS_VERSION=6
+export RTEMS_ARCH=arm
+export RTEMS_BSP=xilinx_zynq_a9_qemu
+export RTEMS_ROOT=/home/rtems/DLS_Codeathlon_ARM_RUN/rtems/${RTEMS_VERSION}
+
+#install rsb and rtems arm tools
+git clone https://github.com/RTEMS/rtems-source-builder.git rsb
+cd rsb
+cd rtems
+../source-builder/sb-set-builder --jobs=20 --prefix=${RTEMS_ROOT} ${RTEMS_VERSION}/rtems-${RTEMS_ARCH}
+
+export PATH=${RTEMS_ROOT}/bin:${PATH}
+cd ../..
+git clone git://git.rtems.org/rtems.git kernel
+cd kernel
+( list of all available bsps: ./waf bsplist )
+./waf bspdefaults --rtems-bsps=${RTEMS_ARCH}/${RTEMS_BSP} > config.ini
+sed -i \
+-e "s|RTEMS_POSIX_API = False|RTEMS_POSIX_API = True|" \
+-e "s|BUILD_TESTS = False|BUILD_TESTS = True|" \
+config.ini
+./waf configure --prefix=${RTEMS_ROOT}
+./waf
+./waf install
+```
+**Now it is time to install qemu-server for this architecture:**
+I'm using a linux Server-System Debian GNU/Linux 10
+```
+sudo apt install qemu-system-arm
+```
+
+
+
+
+Just for tomorrow, MVME6100, setup:
+```
+MVME6100> gevShow
+mot-script-boot
+tftpGet -a04000000 -c141.14.139.12 -s141.14.131.192 -m255.255.240.0 -g141.14.128.128 -fnfsTest.boot
+waitProbe
+netShut
+go -a04000000
+
+mot_script_boot=tftpGet -a04000000 -c141.14.139.12 -s141.14.131.192 -m255.255.240.0 -g141.14.128.128 -fnfsTest.boot
+mot-/dev/enet0-cipa=141.14.139.12
+mot-/dev/enet0-sipa=141.14.131.192
+mot-/dev/enet0-snma=255.255.240.0
+mot-/dev/enet0-gipa=141.14.128.128
+mot-/dev/enet0-file=/Volumes/Epics/MVME6100/nfsTest/bin/RTEMS-beatnik/nfsTest.boot
+rtems-client-name=rizzo
+rtems-dns-server=141.14.128.1
+rtems-dns-domainname=rz-berlin.mpg.de
+epics-script=/Volumes/Epics/MVME6100/nfsTest/iocBoot/iocnfsTest/st.cmd
+Total Number of GE Variables =11, Bytes Utilized =649, Bytes Free =2943
+```
+
+
+
+
+# Issues
+./waf building tests for xilinx_zynq_a9_qemu:
+...
+/home/rtems/DLS_Codeathlon_ARM_RUN/rtems/6/bin/../lib/gcc/arm-rtems6/12.2.1/../../../../arm-rtems6/bin/ld: warning: /home/rtems/DLS_Codeathlon_ARM_INST/kernel/build/arm/xilinx_zynq_a9_qemu/testsuites/validation/ts-validation-no-clock-0.exe has a LOAD segment with RWX permissions
+...
+
+ntp for RTEMS6 and libbsd?
+Support for MVME2700?
+Removing the BSP MVME5500 from den bsp-list of rtems,
+Use of beatnik also for MVME5500 board, wird diese Woche bei DLS getestet.
+
+readline??
+rpc-call in asyn ??
+
+Sebastian is working on vmesupport for mvme2500 ...
 
 
 
