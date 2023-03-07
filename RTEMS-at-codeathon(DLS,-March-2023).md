@@ -189,6 +189,8 @@ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:st
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
 15:45: And now I get a core-dump unfortunately. Now I still have to find the error :-(
+
+16:49: Ok, I found it. It has something to do that environments are not set correctly. Probably missing info from the DHCP server. I have to investigate tomorrow morning.
 ```
 *** FATAL ***
 fatal source: 9 (RTEMS_FATAL_SOURCE_EXCEPTION)
