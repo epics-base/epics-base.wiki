@@ -92,3 +92,8 @@ config: tools/rtems-gdb-13.1.cfg
 error: config error: gdb-common-1.cfg:101: "gdb: python: header file not found: python3.6/Python.h, please install"
 
 ```
+13:42
+Trying out a solution by installing python3-devel
+```
+sudo yum install python3-devel
+```
