@@ -43,7 +43,7 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 - [ ] epicsConvert.h
 - [ ] epicsEndian.h
 - [ ] epicsFindSymbol.h
-- [ ] epicsInterrupt.h
+- [ ] epicsInterrupt.h - Martin Stegler
 - [ ] epicsTimer.h - Martin Stegler
 - [ ] errMdef.h
 - [ ] errSymTbl.h
