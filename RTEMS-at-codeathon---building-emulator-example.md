@@ -58,6 +58,15 @@ error: building expat-2.4.8-x86_64-linux-gnu-1
 ```
 
 Next step - look for docbook2X for this RHEL7 system
+  961  git clone https://github.com/RTEMS/rtems-libbsd.git
+  962  cd rtems-libbsd/
+  963  git checkout 6-freebsd-12
+  964  git submodule init
+  965  git submodule update rtems_waf
+  966  env | grep RTEM
+  967  ./waf configure --prefix=${RTEMS_ROOT} --rtems-bsps=${RTEMS_ARCH}/${RTEMS_BSP} --buildset=buildset/default.ini
+  968  ./waf
+  969  ./waf install
 
 - I cant find docbook2X for RHEL7
 Heinz mentioned that the build for powerpc does not have gdb support and expat is used for the gdb
@@ -122,7 +131,7 @@ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noa
 sudo yum install qemu-system-arm
 
 ```
-
+# emulator test
 The test works so:
 ```
 2023-Mar-07 14:58[rjq35657@diamtr527 kernel]$ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial \
@@ -319,4 +328,17 @@ RTEMS tools: 12.2.1 20230224 (RTEMS 6, RSB 6dc462d2849990814d285105dd2881da065e2
 executing thread ID: 0x0a010001
 executing thread name: UI1 
 
+```
+
+# libbsd steps
+```
+  961  git clone https://github.com/RTEMS/rtems-libbsd.git
+  962  cd rtems-libbsd/
+  963  git checkout 6-freebsd-12
+  964  git submodule init
+  965  git submodule update rtems_waf
+  966  env | grep RTEM
+  967  ./waf configure --prefix=${RTEMS_ROOT} --rtems-bsps=${RTEMS_ARCH}/${RTEMS_BSP} --buildset=buildset/default.ini
+  968  ./waf
+  969  ./waf install
 ```
