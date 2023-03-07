@@ -181,22 +181,17 @@ sudo systemctl restart isc-dhcp-server.service
 ```
 To check if it is working : _sudo systemctl status isc-dhcp-server.service_
 
- 
-
-Test it (bin immer noch am Versuch einen DHCP-Server zu starten):
+Now we can start the qemu-system. To do this, switch back to epics-base and then: 
 ```
-DHCP???
-qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
--serial mon:stdio -nographic -net nic,model=cadence_gem \
--netdev tap,id=tap0,ifname=tap0,script=no -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
-
-
-qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
--serial mon:stdio -nographic -net nic,model=cadence_gem \
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic \
+-netdev type=tap,id=net0,ifname=tap0,script=no,downscript=no \
+-net nic,model=cadence_gem,netdev=net0  
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
-Test debugger (not available yet with powerpc?) ....
+15:45: And now I get a core-dump unfortunately. Now I still have to find the error :-(
 
+
+***
 
 
 
