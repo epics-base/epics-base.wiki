@@ -106,8 +106,7 @@ Date:   Mon Mar 6 17:41:18 2023 +0100
 
     Merge branch '7.0' into rtems6
 ...
-`
-``
+```
 In the configure/os/CONFIG_SITE.Common.RTEMS file, the location of the RTEMS toolkit must be specified.
 In our case:
 ```
@@ -118,6 +117,7 @@ The configure/CONFIG_SITE.local file must be created with the following content:
 ```
 CROSS_COMPILER_TARGET_ARCHS=RTEMS-xilinx_zynq_a9_qemu
 ```
+
 Then:
 ```
 make distclean
