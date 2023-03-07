@@ -81,8 +81,33 @@ And again some tests with the qemu:
 qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
 -serial mon:stdio -nographic -net nic,model=cadence_gem \
 -kernel build/arm-rtems6-xilinx_zynq_a9_qemu-default/ftpd02.exe
+
+cd ..
 ```
 So, now to EPICS:
+```
+mkdir EPICS; cd EPICS
+cd epics-base
+git checkout rtems6
+```
+_git log_ shows:
+```
+rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/epics-base$ git log
+commit ec6ad3cb8ebfe3ba0355eaf867f2dac62a7ecd52 (HEAD -> rtems6, origin/rtems6)
+Author: Heinz Junkes <junkes@fhi-berlin.mpg.de>
+Date:   Mon Mar 6 17:47:22 2023 +0100
+
+    Add -isystems to CONFIG due to conflict with rtems dblink.h
+
+commit ae1112ea86cc8cdccb676d724b18048c74476894
+Merge: f860532fe fa0057278
+Author: Heinz Junkes <junkes@fhi-berlin.mpg.de>
+Date:   Mon Mar 6 17:41:18 2023 +0100
+
+    Merge branch '7.0' into rtems6
+...
+```
+
 
 
 Just for tomorrow, MVME6100, setup:
