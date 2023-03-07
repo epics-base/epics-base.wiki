@@ -140,6 +140,9 @@ total 532912
 ```
 Test it:
 ```
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
+-serial mon:stdio -nographic -net nic,model=cadence_gem \
+-kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
 Test debugger (not available yet with powerpc?) ....
 
