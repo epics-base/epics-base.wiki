@@ -97,3 +97,6 @@ Trying out a solution by installing python3-devel
 ```
 sudo yum install python3-devel
 ```
+14:11
+build in progress...
+The previous step makes sense as per the instructions of the rtems manual <https://docs.rtems.org/branches/master/user/start/preparation.html>
