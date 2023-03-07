@@ -138,8 +138,14 @@ total 532912
 -r-xr-xr-x 1 rtems rtems 74769608 Mar  7 14:53 softIocPVA
 
 ```
-Test it:
+Test it (bin immer noch am Versuch einen DHCP-Server zu starten):
 ```
+DHCP???
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
+-serial mon:stdio -nographic -net nic,model=cadence_gem \
+-netdev tap,id=tap0,ifname=tap0,script=no -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
+
+
 qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
 -serial mon:stdio -nographic -net nic,model=cadence_gem \
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
