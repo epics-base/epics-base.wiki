@@ -61,3 +61,34 @@ Next step - look for docbook2X for this RHEL7 system
 
 - I cant find docbook2X for RHEL7
 Heinz mentioned that the build for powerpc does not have gdb support and expat is used for the gdb
+
+
+I was able to overcome the expat problem with this patch
+```
+2023-Mar-07 13:29[rjq35657@diamtr527 rsb]$ git diff source-builder/config/expat-2-1.cfg
+diff --git a/source-builder/config/expat-2-1.cfg b/source-builder/config/expat-2-1.cfg
+index 5bd2c07..d95a6f6 100644
+--- a/source-builder/config/expat-2-1.cfg
++++ b/source-builder/config/expat-2-1.cfg
+@@ -44,7 +44,8 @@ URL:     http://expat.sourceforge.net/
+     --exec-prefix=%{_exec_prefix} \
+     --includedir=%{_includedir} --libdir=%{_libdir} \
+     --mandir=%{_mandir} --infodir=%{_infodir} \
+-    --disable-shared
++    --disable-shared \
++    --without-docbook
+ 
+   %{__make} %{?_smp_mflags} all
+```
+The build continues and there is now a different error
+
+```
+copy: /scratch/ronaldo/DLS_Codeathlon_ARM_INST/rsb/rtems/build/tmp/gmp-6.2.1-x86_64-linux-gnu-1-1006783 => /scratch/ronaldo/DLS_Codeathlon_ARM_INST/rsb/rtems/build/tmp/sb-1006783/tools/rtems-default-tools
+reporting: devel/gmp-6.2.1.cfg -> gmp-6.2.1-x86_64-linux-gnu-1.txt
+making dir: /scratch/ronaldo/DLS_Codeathlon_ARM_INST/rsb/rtems/build/tmp/gmp-6.2.1-x86_64-linux-gnu-1-1006783/scratch/ronaldo/DLS_Codeathlon_ARM_RUN/rtems/6/share/rtems/rsb
+reporting: devel/gmp-6.2.1.cfg -> gmp-6.2.1-x86_64-linux-gnu-1.xml
+making dir: /scratch/ronaldo/DLS_Codeathlon_ARM_INST/rsb/rtems/build/tmp/gmp-6.2.1-x86_64-linux-gnu-1-1006783/scratch/ronaldo/DLS_Codeathlon_ARM_RUN/rtems/6/share/rtems/rsb
+config: tools/rtems-gdb-13.1.cfg
+error: config error: gdb-common-1.cfg:101: "gdb: python: header file not found: python3.6/Python.h, please install"
+
+```
