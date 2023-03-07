@@ -45,19 +45,44 @@ config.ini
 ./waf install
 ```
 **Now it is time to install qemu-server for this architecture:**
+
 I'm using a linux Server-System Debian GNU/Linux 10
+
 ```
 sudo apt install qemu-system-arm
+```
+Run some testfiles within the emulator:
 ```
 qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial \
 null -serial mon:stdio -nographic \
 -net nic,model=cadence_gem \
 -kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/ticker.exe
 
-qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic -net nic,model=cadence_gem -kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/paranoia.exe
-
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
+-serial mon:stdio -nographic -net nic,model=cadence_gem \
+-kernel build/arm/xilinx_zynq_a9_qemu/testsuites/samples/paranoia.exe
 ...
 ```
+Now we install the libbsd:
+```
+cd ..
+# Add freebsd network
+git clone https://github.com/RTEMS/rtems-libbsd.git
+cd rtems-libbsd/
+git checkout 6-freebsd-12
+git submodule init
+git submodule update rtems_waf
+./waf configure --prefix=${RTEMS_ROOT} --rtems-bsps=${RTEMS_ARCH}/${RTEMS_BSP} --buildset=buildset/default.ini
+./waf
+./waf install
+```
+And again some tests with the qemu:
+```
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
+-serial mon:stdio -nographic -net nic,model=cadence_gem \
+-kernel build/arm-rtems6-xilinx_zynq_a9_qemu-default/ftpd02.exe
+```
+So, now to EPICS:
 
 
 Just for tomorrow, MVME6100, setup:
