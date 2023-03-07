@@ -185,7 +185,7 @@ Now we can start the qemu-system. To do this, switch back to epics-base and then
 ```
 qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic \
 -netdev type=tap,id=net0,ifname=tap0,script=no,downscript=no \
--net nic,model=cadence_gem,netdev=net0  
+-net nic,model=cadence_gem,netdev=net0 \
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
 15:45: And now I get a core-dump unfortunately. Now I still have to find the error :-(
