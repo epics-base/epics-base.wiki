@@ -214,5 +214,9 @@ I will analyse the problem through Java Profiling tool jvisualvm
 (Port is already used by the old one). So we will try to clear properly the process.
 
 
-
-
+## Archive Appliance improvements
+* Added by @lcaouen
+* Difficulty: medium
+* Claimed by: @lcaouen
+1. Add a "delete selected PV" button to the web page and create the web api route (DeletePVs)
+2. Improve performance when checking status with * wildcard and a lot of PVs in the database
