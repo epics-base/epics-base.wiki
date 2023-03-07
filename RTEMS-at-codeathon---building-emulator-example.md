@@ -100,3 +100,7 @@ sudo yum install python3-devel
 14:11
 build in progress...
 The previous step makes sense as per the instructions of the rtems manual <https://docs.rtems.org/branches/master/user/start/preparation.html>
+
+14:30
+Staging Size: 2.301GB
+Build Set: Time 0:45:31.796496
