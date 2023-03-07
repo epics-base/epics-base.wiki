@@ -2,7 +2,7 @@ Testing Heinz's script on a Diamond system
 
 As of 12:10 I have to troubleshoot this on the system I am testing the script on
 
-
+```
   2023-Mar-07 12:07[rjq35657@diamtr527 rtems]$ ../source-builder/sb-set-builder --jobs=20 --prefix=${RTEMS_ROOT}   ${RTEMS_VERSION}/rtems-${RTEMS_ARCH}
   RTEMS Source Builder - Set Builder, 6 (bfed51462eaf)
   Build Set: 6/rtems-arm
@@ -40,3 +40,4 @@ As of 12:10 I have to troubleshoot this on the system I am testing the script on
   error: building expat-2.4.8-x86_64-linux-gnu-1
   Build Set: Time 0:00:10.309879
   Build FAILED
+```
