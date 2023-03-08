@@ -39,18 +39,18 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 ## `modules/libcom/src/*`
 
-- [ ] asLib.h - Martin Stegler
-- [ ] epicsConvert.h - Martin Stegler
-- [ ] epicsEndian.h - Martin Stegler
-- [ ] epicsFindSymbol.h - Martin Stegler
-- [ ] epicsInterrupt.h - Martin Stegler
-- [ ] epicsTimer.h - Martin Stegler
-- [ ] errMdef.h - Martin Stegler
-- [ ] errSymTbl.h - Martin Stegler
-- [ ] generalTimeSup.h - Martin Stegler
-- [ ] gpHash.h- Martin Stegler
-- [ ] iocLog.h - Martin Stegler
-- [ ] taskwd.h- Martin Stegler
+- [x] asLib.h - Martin Stegler
+- [x] epicsConvert.h - Martin Stegler
+- [x] epicsEndian.h - Martin Stegler
+- [x] epicsFindSymbol.h - Martin Stegler
+- [x] epicsInterrupt.h - Martin Stegler
+- [x] epicsTimer.h - Martin Stegler
+- [x] errMdef.h - Martin Stegler
+- [x] errSymTbl.h - Martin Stegler
+- [x] generalTimeSup.h - Martin Stegler
+- [x] gpHash.h- Martin Stegler
+- [x] iocLog.h - Martin Stegler
+- [x] taskwd.h- Martin Stegler
 
 
 ## `modules/ca/src/client`
