@@ -253,7 +253,14 @@ RTEMS tools: 12.2.1 20230224 (RTEMS 6, RSB bfed51462eafcb6a5102a2d6d80b233f3c6ef
 executing thread ID: 0x0b010001
 executing thread name:
 ```
-
+8.3. 9:39 : Review of modules/libcom/RTEMS/posix/rtems_init.c
+```
+...
+static void
+initialize_remote_filesystem(char **argv, int hasLocalFilesystem)
+{
+...
+```
 ***
 
 
