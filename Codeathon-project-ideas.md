@@ -56,7 +56,7 @@ Further suggestion for either removing or marking all unused function arguments 
 ## MSVC `printf()` spec. validation
 
 * Added by: @mdavidsaver
-* Claimed by: ?
+* Claimed by: @evalott100
 * Difficulty: low/moderate
 
 See about applying [`_Printf_format_string_`](https://docs.microsoft.com/en-us/cpp/code-quality/annotating-function-parameters-and-return-values) and the `-analysis` compiler pass to various printf wrapper functions in Base.
