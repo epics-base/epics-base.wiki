@@ -372,3 +372,81 @@ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
 -kernel build/arm-rtems6-xilinx_zynq_a9_qemu-default/ftpd02.exe
 ```
 It turns out that I had not yet done the steps to build libbsd
+
+## Tests of epics-base on rhel8 build
+
+```
+2023-Mar-08 12:56[rjq35657@pc0122 epics-base]$ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic -net nic,model=cadence_gem -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libC
+omTestHarness                                                
+qemu-system-arm: warning: hub 0 is not connected to host network
+qemu-system-arm: warning: nic cadence_gem.1 has no peer               
+time set to : 04/14/14 07:30:06.000180659 UTC
+Startup.                                
+SYSTEM HAS NO NON-VOLATILE RAM!                                
+YOU MUST USE SOME OTHER METHOD TO OBTAIN NETWORK CONFIGURATION 
+epicsThreadSetPriority called by non epics thread              
+                                               
+***** RTEMS Version: rtems-6.0.0 (ARM/ARMv4/xilinx_zynq_a9_qemu) *****
+                                                             
+***** Initializing network (libbsd) *****
+nexus0: <RTEMS Nexus device>               
+cgem0: <Cadence CGEM Gigabit Ethernet Interface> on nexus0
+miibus0: <MII bus> on cgem0                             
+e1000phy0: <Marvell 88E1111 Gigabit PHY> PHY 7 on miibus0
+e1000phy0:  none, 10baseT, 10baseT-FDX, 100baseTX, 100baseTX-FDX, 1000baseT-FDX, 1000baseT-FDX-master, auto
+info: cgem0: Ethernet address: 52:54:00:12:34:56
+arasan_sdhci1: <Arasan SDIO> on nexus0
+arasan_sdhci1-slot0: Hardware doesn't specify base clock frequency, using 50MHz as default.
+arasan_sdhci1-slot0: Hardware doesn't specify timeout clock frequency, setting BROKEN_TIMEOUT quirk.
+arasan_sdhci0: <Arasan SDIO> on nexus0                                
+arasan_sdhci0-slot0: Hardware doesn't specify base clock frequency, using 50MHz as default.
+arasan_sdhci0-slot0: Hardware doesn't specify timeout clock frequency, setting BROKEN_TIMEOUT quirk.
+zy7_slcr0: <Zynq-7000 slcr block> on nexus0
+
+***** ifconfig lo0 *****
+info: lo0: link state changed to UP
+
+***** add dhcpcd hook *****
+
+***** Start default network dhcpcd *****
+
+ ---- Waiting for DHCP ...
+info: version 6.2.1 starting
+cgem0: cgem_mediachange: could not set ref clk0 to 25000000.
+info: cgem0: link state changed to UP
+debug: cgem0: executing `ioc boot' PREINIT
+debug: cgem0: executing `ioc boot' CARRIER
+debug: cgem0: using ClientID 00:45:50:49:43:53:20:62:6f:6f:74
+info: cgem0: soliciting a DHCP lease
+debug: cgem0: sending DISCOVER (xid 0xda7b5e61), next in %0.1f seconds
+info: cgem0: probing for an IPv4LL address
+debug: cgem0: checking for 169.254.11.91
+debug: cgem0: sending ARP probe (1 of 3), next in %0.1f seconds
+info: cgem0: carrier lost
+debug: cgem0: executing `ioc boot' NOCARRIER
+info: cgem0: carrier acquired
+debug: cgem0: executing `ioc boot' CARRIER
+debug: cgem0: using ClientID 00:45:50:49:43:53:20:62:6f:6f:74
+info: cgem0: soliciting a DHCP lease
+debug: cgem0: sending DISCOVER (xid 0x89c3d721), next in %0.1f seconds
+info: cgem0: probing for an IPv4LL address
+debug: cgem0: checking for 169.254.50.52
+debug: cgem0: sending ARP probe (1 of 3), next in %0.1f seconds
+debug: cgem0: sending ARP probe (2 of 3), next in %0.1f seconds
+debug: cgem0: sending ARP probe (3 of 3), next in %0.1f seconds
+info: cgem0: using IPv4LL address 169.254.50.52
+debug: cgem0: adding IP address 169.254.50.52/16
+info: cgem0: adding host route to 169.254.50.52 via 127.0.0.1
+err: cgem0: ipv4_addroute: File exists
+info: cgem0: adding route to 169.254.0.0/16
+err: cgem0: ipv4_addroute: File exists
+debug: cgem0: writing lease `/var/db/dhcpcd-cgem0.lease'
+debug: cgem0: executing `ioc boot' IPV4LL
+debug: cgem0: sending ARP announce (1 of 2), next in 2.0 seconds
+debug: cgem0: sending ARP announce (2 of 2)
+info: cgem0: soliciting a DHCP lease
+debug: cgem0: sending DISCOVER (xid 0x34eceaf7), next in %0.1f seconds
+debug: cgem0: sending DISCOVER (xid 0x34eceaf7), next in %0.1f seconds
+debug: cgem0: sending DISCOVER (xid 0x34eceaf7), next in %0.1f seconds
+qemu-system-arm: terminating on signal 15 from pid 2338550 (-bash)
+```
