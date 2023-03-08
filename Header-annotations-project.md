@@ -39,7 +39,7 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 ## `modules/libcom/src/*`
 
-- [ ] asLib.h
+- [ ] asLib.h - Martin Stegler
 - [ ] epicsConvert.h - Martin Stegler
 - [ ] epicsEndian.h - Martin Stegler
 - [ ] epicsFindSymbol.h - Martin Stegler
