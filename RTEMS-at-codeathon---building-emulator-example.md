@@ -19,7 +19,65 @@ As of 12:10 I have to troubleshoot this on the system I am testing the script on
   Creating source directory: patches
   download: https://devel.rtems.org/raw-attachment/ticket/4783/0001-checks.c-Ensure-argument-is-an...<see log> -> patches/0001-checks.c-  Ensure-argument-is-an-integer-v2.patch
   downloading: patches/0001-checks.c-Ensure-argument-is-an-integer-v2.patch - 773.0 bytes of 773.0 bytes (100%) 
-  building: dtc-1.6.1-x86_64-linux-gnu-1
+  building: dtc-1.6.1-x86_64-linux-gnu-12023-Mar-08 15:46[rjq35657@pc0122 epics-base]$ git diff modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+diff --git a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+index ee7249f59..7f35a2160 100644
+--- a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
++++ b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+@@ -426,9 +426,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.gateway = "10.0.0.1"; 
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_netmask = "255.0.0.0"; 
++    rtems_bsdnet_config.ifconfig->ip_netmask = "255.255.240.0"; 
+ #else
+-    rtems_static_ifconfig.ip_netmask = "255.0.0.0";
++    rtems_static_ifconfig.ip_netmask = "255.255.240.0";
+ #endif
+     rtems_bsdnet_config.name_server[0] = "10.0.0.1";
+     if (rtems_bsdnet_config.name_server[0] == NULL)
+@@ -437,9 +437,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.domainname = "MY_NET";
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_address = "10.0.0.42"; 
++    rtems_bsdnet_config.ifconfig->ip_address = "172.23.245.122"; 
+ #else
+-    rtems_static_ifconfig.ip_address = "10.0.0.42"; 
++    rtems_static_ifconfig.ip_address = "172.23.245.122"; 2023-Mar-08 15:46[rjq35657@pc0122 epics-base]$ git diff modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+diff --git a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+index ee7249f59..7f35a2160 100644
+--- a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
++++ b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+@@ -426,9 +426,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.gateway = "10.0.0.1"; 
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_netmask = "255.0.0.0"; 
++    rtems_bsdnet_config.ifconfig->ip_netmask = "255.255.240.0"; 
+ #else
+-    rtems_static_ifconfig.ip_netmask = "255.0.0.0";
++    rtems_static_ifconfig.ip_netmask = "255.255.240.0";
+ #endif
+     rtems_bsdnet_config.name_server[0] = "10.0.0.1";
+     if (rtems_bsdnet_config.name_server[0] == NULL)
+@@ -437,9 +437,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.domainname = "MY_NET";
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_address = "10.0.0.42"; 
++    rtems_bsdnet_config.ifconfig->ip_address = "172.23.245.122"; 
+ #else
+-    rtems_static_ifconfig.ip_address = "10.0.0.42"; 
++    rtems_static_ifconfig.ip_address = "172.23.245.122"; 
+ #endif
+ 
+     rtems_bsdnet_config.hostname = "MY_TARGET";
+
+ #endif
+ 
+     rtems_bsdnet_config.hostname = "MY_TARGET";
+
   sizes: dtc-1.6.1-x86_64-linux-gnu-1: 4.280MB (installed: 1.098MB)
   cleaning: dtc-1.6.1-x86_64-linux-gnu-1
   reporting: devel/dtc-1.6.1-1.cfg -> dtc-1.6.1-x86_64-linux-gnu-1.txt
@@ -460,3 +518,36 @@ The matching section of code in epics-base is in modules/libcom/RTEMS/setBootCon
 Using commit 2634b6ecbf12c2 from https://github.com/hjunkes/epics-base.git (branch rtems6)
 the emulator advances beyond dhcp
 
+This is the configuration directly in the source of epics-base
+```
+2023-Mar-08 15:46[rjq35657@pc0122 epics-base]$ git diff modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+diff --git a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+index ee7249f59..7f35a2160 100644
+--- a/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
++++ b/modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+@@ -426,9 +426,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.gateway = "10.0.0.1"; 
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_netmask = "255.0.0.0"; 
++    rtems_bsdnet_config.ifconfig->ip_netmask = "255.255.240.0"; 
+ #else
+-    rtems_static_ifconfig.ip_netmask = "255.0.0.0";
++    rtems_static_ifconfig.ip_netmask = "255.255.240.0";
+ #endif
+     rtems_bsdnet_config.name_server[0] = "10.0.0.1";
+     if (rtems_bsdnet_config.name_server[0] == NULL)
+@@ -437,9 +437,9 @@ setBootConfigFromNVRAM(void)
+     rtems_bsdnet_config.domainname = "MY_NET";
+ 
+ #ifdef RTEMS_LEGACY_STACK
+-    rtems_bsdnet_config.ifconfig->ip_address = "10.0.0.42"; 
++    rtems_bsdnet_config.ifconfig->ip_address = "172.23.245.122"; 
+ #else
+-    rtems_static_ifconfig.ip_address = "10.0.0.42"; 
++    rtems_static_ifconfig.ip_address = "172.23.245.122"; 
+ #endif
+ 
+     rtems_bsdnet_config.hostname = "MY_TARGET";
+
+```
