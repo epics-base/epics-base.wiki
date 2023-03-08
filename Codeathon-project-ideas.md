@@ -112,6 +112,8 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 
 0. xxRecord your-name
 1. bo Karl Vestin
+2. bi Karl Vestin
+3. printf Karl Vestin
 
 The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
 and soft device support included. Some do have tests, although they might only cover some more recently-added functionality. New tests that demonstrate the documented operation of these would be welcome. The descriptions in the Record's reference page might also be out of date, so please check and update the text first and ask if you're not sure — in general the code should be definitive. A first project might be to examine what tests would be worth adding.
