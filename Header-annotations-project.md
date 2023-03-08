@@ -49,7 +49,7 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 - [ ] errSymTbl.h - Martin Stegler
 - [ ] generalTimeSup.h - Martin Stegler
 - [ ] gpHash.h- Martin Stegler
-- [ ] iocLog.h
+- [ ] iocLog.h - Martin Stegler
 - [ ] taskwd.h
 
 
