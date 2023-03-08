@@ -360,3 +360,15 @@ qemu-system-arm-2.0.0-1.el7.6.x86_64 -> These two are the epel7 qemu packages us
 On RHEL8 it turns out that EPEL8 does not yet have a qemu package.
 
 However qemu could be built on rhel8
+
+11:34 Continue building EPICS on the rhel8 system
+
+I can't find the ftp test in the rhel8 system
+
+This command fails
+```
+qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null \
+-serial mon:stdio -nographic -net nic,model=cadence_gem \
+-kernel build/arm-rtems6-xilinx_zynq_a9_qemu-default/ftpd02.exe
+```
+It turns out that I had not yet done the steps to build libbsd
