@@ -47,7 +47,7 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 - [ ] epicsTimer.h - Martin Stegler
 - [ ] errMdef.h - Martin Stegler
 - [ ] errSymTbl.h - Martin Stegler
-- [ ] generalTimeSup.h
+- [ ] generalTimeSup.h - Martin Stegler
 - [ ] gpHash.h
 - [ ] iocLog.h
 - [ ] taskwd.h
