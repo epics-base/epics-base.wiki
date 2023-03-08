@@ -358,4 +358,5 @@ qemu-common-2.0.0-1.el7.6.x86_64
 qemu-system-arm-2.0.0-1.el7.6.x86_64 -> These two are the epel7 qemu packages used in tests
 ```
 On RHEL8 it turns out that EPEL8 does not yet have a qemu package.
-However 
+
+However qemu could be built on rhel8
