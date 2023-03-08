@@ -551,3 +551,38 @@ index ee7249f59..7f35a2160 100644
      rtems_bsdnet_config.hostname = "MY_TARGET";
 
 ```
+## Errors setting up nfs
+
+I see some errors that sound familiar and I recall Paul had the same and fixed them using a different path for the nfs mount
+```
+***** Setting up remote file system *****
+***** Using compiled in file data *****
+-> /iocshTestBadArgIndirect.cmd - ok
+-> /iocshTestBadArg.cmd - ok
+-> /iocshTestSuccessIndirect.cmd - ok
+-> /iocshTestSuccess.cmd - ok
+***** Initializing remote filesystem  *****
+ env_nfsServer string -> 0x0***** Initializing NFS *****
+nfsMount("1001.1001@10.0.0.1", "/Volumes/Epics", "/Volumes/Epics")
+mount: 1001.1001@10.0.0.1:/Volumes/Epics -> /Volumes/Epics options:nfsv4,minorversion=1
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+nfs: mount: nfs -> 1001.1001@10.0.0.1:/Volumes/Epics (nfsv4,minorversion=1)
+nfs: mount: user/group name in path not supported
+mount: 22: Invalid argument
+mount failed: Invalid argument
+
+```
