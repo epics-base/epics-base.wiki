@@ -57,7 +57,7 @@ error: building expat-2.4.8-x86_64-linux-gnu-1
 
 ```
 
-Next step - look for docbook2X for this RHEL7 system
+Next step - look for docbook2X for this RHEL7 systemRTEMS_NETWORK_CONFIG_DNS_DOMAINNAME
   961  git clone https://github.com/RTEMS/rtems-libbsd.git
   962  cd rtems-libbsd/
   963  git checkout 6-freebsd-12
@@ -102,7 +102,7 @@ config: tools/rtems-gdb-13.1.cfg
 error: config error: gdb-common-1.cfg:101: "gdb: python: header file not found: python3.6/Python.h, please install"
 
 ```
-13:42
+13:42RTEMS_NETWORK_CONFIG_DNS_DOMAINNAME
 Trying out a solution by installing python3-devel
 ```
 sudo yum install python3-devel
@@ -455,4 +455,8 @@ The method described in the boot procedure of the epics applications developers'
 https://docs.epics-controls.org/en/latest/appdevguide/gettingStarted.html#rtems-boot-procedure
 
 The matching section of code in epics-base is in modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+
+## progress using hardcoded startup
+Using commit 2634b6ecbf12c2 from https://github.com/hjunkes/epics-base.git (branch rtems6)
+the emulator advances beyond dhcp
 
