@@ -16,7 +16,7 @@ mkdir DLS_Codeathlon_ARM_INST
 mkdir DLS_Codeathlon_ARM_RUN
 ```
 I give the individual steps to install here. I recommend to store them in a script so that the steps are reproducible.
-[INSTALLING_6_ARM_xilinx_zynq_a9_qemu](bla)
+[INSTALLING_6_ARM_xilinx_zynq_a9_qemu](https://github.com/epics-base/epics-base/wiki/INSTALLING_6_ARM_xilinx_zynq_a9_qemu)
 ```
 cd DLS_Codeathlon_ARM_INST
 
