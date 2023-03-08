@@ -343,3 +343,18 @@ executing thread name: UI1
   968  ./waf
   969  ./waf install
 ```
+
+# Notes on 8 March 2023
+At DLS I am able to test in both a RHEL7 and a RHEL8 system
+The notes from yesterday were for a RHEL7 system.
+I was able to install qemu from the EPEL7 repositories for the tests.
+It is qemu version 2
+
+The packages that I ended up installing for the RHEL7 tests were
+python3-devel-3.6.8-18.el7.x86_64  -> This allows the RTEMS build
+epel-release-7-14.noarch  -> This enables the EPEL7 repo
+qemu-common-2.0.0-1.el7.6.x86_64
+qemu-system-arm-2.0.0-1.el7.6.x86_64 -> These two are the epel7 qemu packages used in tests
+
+On RHEL8 it turns out that EPEL8 does not yet have a qemu package.
+However 
