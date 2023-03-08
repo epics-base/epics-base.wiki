@@ -109,7 +109,7 @@ sudo yum install python3-devel
 ```
 14:11
 build in progress...
-The previous step makes sense as per the instructions of the rtems manual <https://docs.rtems.org/branches/master/user/start/preparation.html>
+The previous step makes sense as per the instructions of the rtems manual <https://docs.rtems.org/branches/master/user/start/preparation.html>splitRtemsBsdnetBootpCmdline
 
 14:30
 ```
@@ -450,3 +450,9 @@ debug: cgem0: sending DISCOVER (xid 0x34eceaf7), next in %0.1f seconds
 debug: cgem0: sending DISCOVER (xid 0x34eceaf7), next in %0.1f seconds
 qemu-system-arm: terminating on signal 15 from pid 2338550 (-bash)
 ```
+# Booting up emulator
+The method described in the boot procedure of the epics applications developers' guide is motload.
+https://docs.epics-controls.org/en/latest/appdevguide/gettingStarted.html#rtems-boot-procedure
+
+The matching section of code in epics-base is in modules/libcom/RTEMS/setBootConfigFromNVRAM.c
+
