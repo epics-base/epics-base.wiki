@@ -41,7 +41,7 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 - [ ] asLib.h
 - [ ] epicsConvert.h
-- [ ] epicsEndian.h
+- [ ] epicsEndian.h - Martin Stegler
 - [ ] epicsFindSymbol.h - Martin Stegler
 - [ ] epicsInterrupt.h - Martin Stegler
 - [ ] epicsTimer.h - Martin Stegler
