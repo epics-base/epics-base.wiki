@@ -238,7 +238,36 @@ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:st
 -net nic,model=cadence_gem,netdev=net0 \
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
+The inline file system can of course also be used for an example IOC. Here I just have to 
+solve the chicken and egg problem ;-)
 
+To do this, create the IOC with _makeBaseApp.pl -t example exampleIOC_ and _makeBaseApp.pl -i -t example exampleIOC_.
+Then extend the exampleIOCApp/src/Makefile by:
+```
+...
+# Build the main IOC entry point where needed
+exampleIOC_SRCS_DEFAULT += exampleIOCMain.cpp
+exampleIOC_SRCS_RTEMS += rtemsTestData.c
+exampleIOC_SRCS_vxWorks += -nil-
+...
+
+#----------------------------------------
+#  ADD EXTRA GNUMAKE RULES BELOW HERE
+
+TESTFILES += $(TOP)/dbd/exampleIOC.dbd
+TESTFILES +=$(TOP)/db/circle.db
+TESTFILES +=$(TOP)/db/dbExample2.db
+TESTFILES +=$(TOP)/db/exampleIOCVersion.db
+TESTFILES +=$(TOP)/db/dbExample1.db
+TESTFILES +=$(TOP)/db/dbSubExample.db
+TESTFILES +=$(TOP)/db/user.substitutions
+
+TESTFILES +=$(TOP)/iocBoot/iocexampleIOC/envPaths
+TESTFILES +=$(TOP)/iocBoot/iocexampleIOC/st.cmd
+rtemsTestData.c : $(TESTFILES) $(TOOLS)/epicsMakeMemFs.pl
+        $(PERL) $(TOOLS)/epicsMakeMemFs.pl $@ epicsRtemsFSImage $(TESTFILES)
+
+```
 ***
 
 
