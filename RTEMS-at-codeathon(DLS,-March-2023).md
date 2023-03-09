@@ -282,21 +282,10 @@ ld: warning: softIoc has a LOAD segment with RWX permissions
 
 What does this means?
 
-
 ntp for RTEMS6 and libbsd?
-
-To run in memory filesystem the following gets set:
-```
-       extern char _edata[];
-        size_t flashIndex = _edata - _DownloadLocation;
-        char *header = _FlashBase + flashIndex;
-...
-```
-@Chris: ??? With rtems6 there is no _edata[] anymore. What to use?
 
 Support for MVME2700?
 Removing the BSP MVME5500 from den bsp-list of rtems,
-Use of beatnik also for MVME5500 board, wird diese Woche bei DLS getestet.
 
 readline??
 rpc-call in asyn ??
