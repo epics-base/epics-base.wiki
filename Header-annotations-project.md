@@ -60,8 +60,8 @@ These APIs are documented in the Channel Access Reference Manual (`html/CAref.ht
 - [ ] addrList.h - Martin Stegler
 - [ ] cadef.h - Martin Stegler
 - [ ] caerr.h - Martin Stegler
-- [ ] caeventmask.h
-- [ ] db_access.h
+- [ ] caeventmask.h - Martin Stegler
+- [ ] db_access.h - Martin Stegler
 
 
 ## `modules/database/src/ioc/*`
