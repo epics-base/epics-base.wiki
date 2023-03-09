@@ -268,6 +268,181 @@ rtemsTestData.c : $(TESTFILES) $(TOOLS)/epicsMakeMemFs.pl
         $(PERL) $(TOOLS)/epicsMakeMemFs.pl $@ epicsRtemsFSImage $(TESTFILES)
 
 ```
+Now you can start the test IOC:
+```
+rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/IOCTest$ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic -netdev type=tap,id=net0,ifname=tap0,script=no,downscript=no -net nic,model=cadence_gem,netdev=net0 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/exampleIOC
+qemu-system-arm: warning: nic cadence_gem.1 has no peer
+time set to : 04/14/14 07:30:06.000151609 UTC
+Startup.
+This is Qemu (will not use DHCP)!
+Will set fix-adresse...
+epicsThreadSetPriority called by non epics thread
+
+***** RTEMS Version: rtems-6.0.0 (ARM/ARMv4/xilinx_zynq_a9_qemu) *****
+
+***** Initializing network (libbsd) *****
+nexus0: <RTEMS Nexus device>
+cgem0: <Cadence CGEM Gigabit Ethernet Interface> on nexus0
+miibus0: <MII bus> on cgem0
+e1000phy0: <Marvell 88E1111 Gigabit PHY> PHY 0 on miibus0
+e1000phy0:  none, 10baseT, 10baseT-FDX, 100baseTX, 100baseTX-FDX, 1000baseT-FDX, 1000baseT-FDX-master, auto
+e1000phy1: <Marvell 88E1111 Gigabit PHY> PHY 23 on miibus0
+e1000phy1:  none, 10baseT, 10baseT-FDX, 100baseTX, 100baseTX-FDX, 1000baseT-FDX, 1000baseT-FDX-master, auto
+info: cgem0: Ethernet address: 52:54:00:12:34:56
+arasan_sdhci1: <Arasan SDIO> on nexus0
+arasan_sdhci1-slot0: Hardware doesn't specify base clock frequency, using 50MHz as default.
+arasan_sdhci1-slot0: Hardware doesn't specify timeout clock frequency, setting BROKEN_TIMEOUT quirk.
+arasan_sdhci0: <Arasan SDIO> on nexus0
+arasan_sdhci0-slot0: Hardware doesn't specify base clock frequency, using 50MHz as default.
+arasan_sdhci0-slot0: Hardware doesn't specify timeout clock frequency, setting BROKEN_TIMEOUT quirk.
+zy7_slcr0: <Zynq-7000 slcr block> on nexus0
+
+***** ifconfig lo0 *****
+info: lo0: link state changed to UP
+
+***** set static ifconfig *****
+cgem0: cgem_mediachange: could not set ref clk0 to 25000000.
+info: cgem0: link state changed to UP
+-------------- IFCONFIG -----------------
+cgem0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> metric 0 mtu 1500
+        options=80008<VLAN_MTU,LINKSTATE>
+        ether 52:54:00:12:34:56
+        inet 10.0.0.42 netmask 0xff000000 broadcast 10.255.255.255
+        inet6 fe80::5054:ff:fe12:3456%cgem0 prefixlen 64 tentative scopeid 0x1
+        nd6 options=21<PERFORMNUD,AUTO_LINKLOCAL>
+        media: Ethernet autoselect (100baseTX <full-duplex>)
+        status: active
+lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> metric 0 mtu 16384
+        options=680003<RXCSUM,TXCSUM,LINKSTATE,RXCSUM_IPV6,TXCSUM_IPV6>
+        inet 127.0.0.1 netmask 0xffffff00
+        inet6 ::1 prefixlen 128
+        inet6 fe80::1%lo0 prefixlen 64 scopeid 0x2
+        nd6 options=21<PERFORMNUD,AUTO_LINKLOCAL>
+        groups: lo
+-------------- NETSTAT ------------------
+Routing tables
+
+Internet:
+Destination        Gateway            Flags     Netif Expire
+10.0.0.0/8         link#1             U         cgem0
+10.0.0.42          link#1             UHS         lo0
+127.0.0.1          link#2             UH          lo0
+
+Internet6:
+Destination                       Gateway                       Flags     Netif Expire
+::1                               link#2                        UH          lo0
+fe80::%cgem0/64                   link#1                        U         cgem0
+fe80::5054:ff:fe12:3456%cgem0     link#1                        UHS         lo0
+fe80::%lo0/64                     link#2                        U           lo0
+fe80::1%lo0                       link#2                        UHS         lo0
+
+***** Until now no NTP support in RTEMS 5+ with rtems-libbsd *****
+
+***** Ask ntp server once... *****
+***** No NTP server ...
+
+***** Setting up remote file system *****
+***** Using compiled in file data *****
+-> /dbd/exampleIOC.dbd - ok
+-> /db/circle.db - ok
+-> /db/dbExample2.db - ok
+-> /db/exampleIOCVersion.db - ok
+-> /db/dbExample1.db - ok
+-> /db/dbSubExample.db - ok
+-> /db/user.substitutions - ok
+-> /iocBoot/iocexampleIOC/envPaths - ok
+-> /iocBoot/iocexampleIOC/st.cmd - ok
+***** Initializing remote filesystem  *****
+
+***** Setting up remote file system done *****
+ osdTimeRegister: not implemented for non RTEMS_LEGACY_STACK
+***** Start an rtems shell before main, for debugging RTEMS system issues *****
+
+RTEMS Shell on /dev/console. Use 'help' to list commands.
+SHLL [/] #
+***** Preparing EPICS application *****
+***** Will set Directory to : /iocBoot/iocexampleIOC/st.cmd
+chdir("/iocBoot/iocexampleIOC/")
+***** Starting EPICS application *****
+#< envPaths
+epicsEnvSet("IOC","iocexampleIOC")
+epicsEnvSet("TOP","/")
+cd /
+## Register all support components
+dbLoadDatabase("dbd/exampleIOC.dbd")
+exampleIOC_registerRecordDeviceDriver(pdbbase)
+Warning: IOC is booting with TOP = "/"
+          but was built with TOP = "/home/rtems/DLS_Codeathlon_ARM_INST/EPICS/IOCTest"
+## Load record instances
+dbLoadTemplate("db/user.substitutions")
+dbLoadRecords("db/exampleIOCVersion.db", "user=rtems")
+dbLoadRecords("db/dbSubExample.db", "user=rtems")
+iocInit
+Starting iocInit
+############################################################################
+## EPICS R7.0.7.1-DEV
+## Rev. R7.0.6.1-325-g3787f69233c1ec60f401-dirty
+## Rev. Date Git: 2023-03-09 14:30:49 +0100
+############################################################################
+iocRun: All initialization complete
+## Start any sequence programs
+#seq(sncExample, "user=rtems")
+> dbl
+rtems:aSubExample
+rtems:line:b
+rtems:aiExample
+rtems:aiExample1
+rtems:ai1
+rtems:aiExample2
+rtems:ai2
+rtems:aiExample3
+rtems:ai3
+rtems:circle:step
+rtems:circle:period
+rtems:circle:angle
+rtems:line:a
+rtems:circle:x
+rtems:circle:y
+rtems:calcExample
+rtems:calcExample1
+rtems:calc1
+rtems:calcExample2
+rtems:calc2
+rtems:calcExample3
+rtems:calc3
+rtems:circle:tick
+rtems:compressExample
+rtems:exampleIOC:version
+rtems:subExample
+rtems:xxxExample
+> epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+epicsThreadSetPriority called by non epics thread
+
+[ RTEMS shutdown ]
+RTEMS version: 6.0.0.3612dc7d61d91e0bc121b2d226a1b3082ff9e333
+RTEMS tools: 12.2.1 20230224 (RTEMS 6, RSB bfed51462eafcb6a5102a2d6d80b233f3c6ef635, Newlib 17ac400)
+executing thread ID: 0x0b010001
+executing thread name:
+rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/IOCTest$
+```
+
+
 ***
 
 
