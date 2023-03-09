@@ -57,11 +57,11 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 These APIs are documented in the Channel Access Reference Manual (`html/CAref.html` in your Base tree after the `make inc` step above).
 
-- [ ] addrList.h - Martin Stegler
-- [ ] cadef.h - Martin Stegler
-- [ ] caerr.h - Martin Stegler
-- [ ] caeventmask.h - Martin Stegler
-- [ ] db_access.h - Martin Stegler
+- [x] addrList.h - Martin Stegler
+- [x] cadef.h - Martin Stegler
+- [x] caerr.h - Martin Stegler
+- [x] caeventmask.h - Martin Stegler
+- [x] db_access.h - Martin Stegler
 
 
 ## `modules/database/src/ioc/*`
