@@ -224,3 +224,13 @@ I will analyse the problem through Java Profiling tool jvisualvm
 * Claimed by: @lcaouen
 1. Add a "delete selected PV" button to the web page and create the web api route (DeletePVs)
 2. Improve performance when checking status with * wildcard and a lot of PVs in the database
+
+
+## Add statistic counters to caPutLog
+* Added by: @henrique-silva
+* Difficulty: low
+* Claimed by: @henrique-silva 
+
+See https://github.com/epics-modules/caPutLog/issues/11
+
+PR for review: https://github.com/epics-modules/caPutLog/pull/16
