@@ -57,9 +57,9 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 These APIs are documented in the Channel Access Reference Manual (`html/CAref.html` in your Base tree after the `make inc` step above).
 
-- [ ] addrList.h
-- [ ] cadef.h
-- [ ] caerr.h
+- [ ] addrList.h - Martin Stegler
+- [ ] cadef.h - Martin Stegler
+- [ ] caerr.h - Martin Stegler
 - [ ] caeventmask.h
 - [ ] db_access.h
 
