@@ -70,7 +70,7 @@ These APIs are documented in the Channel Access Reference Manual (`html/CAref.ht
 - [ ] dbAccess.h
 - [ ] dbAccessDefs.h
 - [ ] dbAddr.h
-- [ ] dbBase.h
+- [x] dbBase.h
 - [ ] dbEvent.h
 - [ ] dbExtractArray.h
 - [ ] dbLoadTemplate.h
