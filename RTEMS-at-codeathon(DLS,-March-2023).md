@@ -190,6 +190,47 @@ sudo systemctl restart isc-dhcp-server.service
 ```
 To check if it is working : _sudo systemctl status isc-dhcp-server.service_
 
+If you don't have a dhcp-server etc. available, you can also set the network parameters in
+_modules/libcom/RTEMS/setBootConfigFromNVRAM.c_ directly:
+
+```
+...
+#elif defined(EPICS_IS_QEMU)
+int
+setBootConfigFromNVRAM(void)
+{
+    printf("This is Qemu (will not use DHCP)!\n");
+    printf("Will set fix-adresse...\n");
+
+    rtems_bsdnet_bootp_server_name = "1001.1001@10.0.0.3:/Volumes/Epics";
+    rtems_bsdnet_config.gateway = "10.0.0.3";
+#ifdef RTEMS_LEGACY_STACK
+    rtems_bsdnet_config.ifconfig->ip_netmask = "255.0.0.0";
+#else
+    rtems_static_ifconfig.ip_netmask = "255.0.0.0";
+#endif
+    rtems_bsdnet_config.name_server[0] = "10.0.0.3";
+    rtems_bsdnet_config.domainname = "MY_NET";
+#ifdef RTEMS_LEGACY_STACK
+    rtems_bsdnet_config.ifconfig->ip_address = "10.0.0.42";
+#else
+    rtems_static_ifconfig.ip_address = "10.0.0.42";
+#endif
+    rtems_bsdnet_config.hostname = "MY_TARGET";
+    rtems_bsdnet_bootp_boot_file_name =
+                "/bin/RTEMS-xilinx_zynq_a9_qemu/nfsTest.boot";
+    rtems_bsdnet_bootp_cmdline = "/iocBoot/iocexampleIOC/st.cmd";
+    splitRtemsBsdnetBootpCmdline();
+    rtems_bsdnet_config.ntp_server[0] = "10.0.0.3";
+    epicsEnvSet("TZ", "MSZ-1");
+    return(0);
+}
+```
+A flage must then be set in _configure/os/CONFIG.Common.RTEMS-xilinx_zynq_a9_qemu_:
+```
+#Do not use dhcp
+EPICS_IS_QEMU = YES
+```
 Now we can start the qemu-system. To do this, switch back to epics-base and then: 
 ```
 qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic \
@@ -197,75 +238,12 @@ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:st
 -net nic,model=cadence_gem,netdev=net0 \
 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/libComTestHarness
 ```
-15:45: And now I get a core-dump unfortunately. Now I still have to find the error :-(
 
-16:49: Ok, I found it. It has something to do that environments are not set correctly. Probably missing info from the DHCP server.
-21:40: Ok, fixed. Without NVRAM boot_cmdline argument from dhcp-server must be set. I have to do this tomorrow.
-```
-*** FATAL ***
-fatal source: 9 (RTEMS_FATAL_SOURCE_EXCEPTION)
-
-R0   = 0x00000000 R8  = 0xffffffff
-R1   = 0x003ae89c R9  = 0x0065b14c
-R2   = 0x00000010 R10 = 0x00000000
-R3   = 0x003ae89c R11 = 0x00000000
-R4   = 0x00000000 R12 = 0x00000000
-R5   = 0x0065b608 SP  = 0x0065b10c
-R6   = 0x00000000 LR  = 0x001744ed
-R7   = 0x00616168 PC  = 0x0037e098
-CPSR = 0x200f0173 VEC = 0x00000004
-FPEXC = 0x40000000
-FPSCR = 0x00000010
-D00 = 0x0a0a0a0a0a0a0a0a
-D01 = 0x0a0a0a0a0a0a0a0a
-D02 = 0x0000000000000000
-D03 = 0x0000000000000000
-D04 = 0x0000000000000000
-D05 = 0x0000000000000000
-D06 = 0x8040201008040201
-D07 = 0x8040201008040201
-D08 = 0x0000000000000000
-D09 = 0x0000000000000000
-D10 = 0x0000000000000000
-D11 = 0x0000000000000000
-D12 = 0x0000000000000000
-D13 = 0x0000000000000000
-D14 = 0x0000000000000000
-D15 = 0x0000000000000000
-D16 = 0x0000000000000000
-D17 = 0x0000000000000000
-D18 = 0x0000001100000004
-D19 = 0x0000000000000000
-D20 = 0x0000000000001000
-D21 = 0x0000000000001000
-D22 = 0x0000001100000010
-D23 = 0x0000001300000012
-D24 = 0x0063197800631978
-D25 = 0x0063197800631978
-D26 = 0x0000000000000000
-D27 = 0x0000000000000000
-D28 = 0x0000000400000004
-D29 = 0x0000000400000004
-D30 = 0x0045678800456788
-D31 = 0x0044b1640044b158
-RTEMS version: 6.0.0.3612dc7d61d91e0bc121b2d226a1b3082ff9e333
-RTEMS tools: 12.2.1 20230224 (RTEMS 6, RSB bfed51462eafcb6a5102a2d6d80b233f3c6ef635, Newlib 17ac400)
-executing thread ID: 0x0b010001
-executing thread name:
-```
-8.3. 9:39 : Review of modules/libcom/RTEMS/posix/rtems_init.c
-```
-...
-static void
-initialize_remote_filesystem(char **argv, int hasLocalFilesystem)
-{
-...
-```
 ***
 
 
 
-Just for tomorrow, MVME6100, setup:
+Setup just for MVME6100:
 ```
 MVME6100> gevShow
 mot-script-boot
