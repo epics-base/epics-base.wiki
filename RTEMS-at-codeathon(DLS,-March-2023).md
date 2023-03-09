@@ -247,7 +247,7 @@ Then extend the exampleIOCApp/src/Makefile by:
 ...
 # Build the main IOC entry point where needed
 exampleIOC_SRCS_DEFAULT += exampleIOCMain.cpp
-exampleIOC_SRCS_RTEMS += rtemsTestData.c
+exampleIOC_SRCS_DEFAULT += rtemsTestData.c
 exampleIOC_SRCS_vxWorks += -nil-
 ...
 
