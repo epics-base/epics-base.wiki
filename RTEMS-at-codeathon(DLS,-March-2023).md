@@ -268,6 +268,15 @@ rtemsTestData.c : $(TESTFILES) $(TOOLS)/epicsMakeMemFs.pl
         $(PERL) $(TOOLS)/epicsMakeMemFs.pl $@ epicsRtemsFSImage $(TESTFILES)
 
 ```
+Turn the build order in exampleIOCApp/Makefile to:
+```
+# Directories to be built, in any order.
+# You can replace these wildcards with an explicit list
+DIRS += $(wildcard db* *Db*)
+DIRS += $(wildcard src* *Src*)
+```
+Then _make distclean; make_
+
 Now you can start the test IOC:
 ```
 rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/IOCTest$ qemu-system-arm -M xilinx-zynq-a9 -m 256M -no-reboot -serial null -serial mon:stdio -nographic -netdev type=tap,id=net0,ifname=tap0,script=no,downscript=no -net nic,model=cadence_gem,netdev=net0 -kernel bin/RTEMS-xilinx_zynq_a9_qemu/exampleIOC
