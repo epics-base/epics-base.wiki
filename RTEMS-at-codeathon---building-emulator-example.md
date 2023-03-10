@@ -586,3 +586,10 @@ mount: 22: Invalid argument
 mount failed: Invalid argument
 
 ```
+# tap interface
+These are not possible w/o sudo access
+```
+sudo ip tuntap add tap0 mode tap user root
+sudo ip addr add dev tap0 10.1.2.3/8
+sudo ip link set tap0 up
+```
