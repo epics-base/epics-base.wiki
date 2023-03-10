@@ -451,10 +451,11 @@ executing thread name:
 rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/IOCTest$
 ```
 
-
 ***
+Config file for mvme5500 updated to support RTEMS6, libbsd.
 
-
+Paul still has to test this on his hardware. With the beatnik-BSP the 'em' - interface at the pcibus of the MVME5500 was not recognized.
+***
 
 Setup just for MVME6100:
 ```
