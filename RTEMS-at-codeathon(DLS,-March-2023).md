@@ -455,6 +455,8 @@ rtems@rtems-dev:~/DLS_Codeathlon_ARM_INST/EPICS/IOCTest$
 Config file for mvme5500 updated to support RTEMS6, libbsd.
 
 Paul still has to test this on his hardware. With the beatnik-BSP the 'em' - interface at the pcibus of the MVME5500 was not recognized.
+
+A proper release file update is still missing to document the changes in RTEMS.
 ***
 
 Setup just for MVME6100:
