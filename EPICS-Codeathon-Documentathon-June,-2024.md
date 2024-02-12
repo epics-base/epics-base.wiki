@@ -10,8 +10,8 @@ Previous EPICS Codeathons have drawn between 8 and 35 attendees from various lab
 NSLSII Brookhaven National Laboratory
 
 ### Dates:
-Start : June 10th, 2024  
-End   : June 14th, 2024
+Start : **June 10th, 2024**  
+End   : **June 14th, 2024**
 
 ### Registration:
 
