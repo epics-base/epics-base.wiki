@@ -28,9 +28,9 @@ https://github.com/epics-base/epics-base/discussions/categories/codeathon-2024
 
 ### Agenda:
 
-There will be dedicated codeathon sessions for:
-EPICS core, modules, etc (3-4 days)
-Phoebus tools and services (3-4 days)
-Archiver Appliance (1 day)
+There will be dedicated codeathon sessions for:  
+* EPICS core, modules, etc (3-4 days)  
+* Phoebus tools and services (3-4 days)  
+* Archiver Appliance (1 day)  
 
 Additionally, we will have joint sessions for tackling topics and projects which impact the entire stack
