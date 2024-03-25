@@ -16,6 +16,35 @@ End   : **June 14th, 2024**
 [Registration](https://forms.gle/fdvfsHVSsetKX9QdA)  
 This event is free. We would like to encourage people to register as soon as possible to help us start the process of getting you approved to be on-site.
 
+### Lodging and Transportation:
+
+[Home2 Suites by Hilton](https://www.hilton.com/en/hotels/ispliht-home2-suites-long-island-brookhaven/?SEO_id=GMB-AMER-HT-ISPLIHT&y_source=1_MTQ2MTkwNTYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D)
+
+3-star hotel  
+Address: 101 Boulevard East, Yaphank, NY 11980  
+Phone:+16317751450
+
+Located very close to the lab.
+
+[Danfords Hotel & Marina](https://www.danfords.com/) 
+
+3-star hotel  
+Address: 2695 Route 112, Medford, NY 11763  
+Phone: +16314476200  
+
+Located in the village of Port Jefferson, A walkable town with many dining options.
+
+[Fairfield Inn Medford Long Island ](http://www.marriott.com/hotels/travel/ispmf-fairfield-inn-medford-long-island/) 
+
+3-star hotel  
+Address: 2695 Route 112, Medford, NY 11763  
+Phone: +16314476200  
+
+Conveniently located close to the Long Island Expressway 
+
+
+Unfortunately, Long Island's limited public transportation options necessitate the use of rental cars or rideshares for participants attending the EPICS Codeathon. To facilitate convenient transportation arrangements, we strongly encourage participants to select a common hotel where they can easily coordinate carpooling with fellow attendees.
+
 ### Contact info:
 
 [shroffk@bnl.gov](mailto:shroffk@bnl.gov)
