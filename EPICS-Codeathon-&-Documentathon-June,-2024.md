@@ -24,7 +24,7 @@ This event is free. We would like to encourage people to register as soon as pos
 Address: 101 Boulevard East, Yaphank, NY 11980  
 Phone:+16317751450
 
-Located very close to the lab.
+Located very close to the lab but far from everything else.
 
 [Danfords Hotel & Marina](https://www.danfords.com/) 
 
