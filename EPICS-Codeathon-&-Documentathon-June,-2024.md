@@ -1,1 +1,1 @@
-### Note the Official Meeting webpage is under progress and will be available soon.
+### Note: the Official Meeting webpage is under progress and will be available soon.
