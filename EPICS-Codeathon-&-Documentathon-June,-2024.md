@@ -1,3 +1,5 @@
+###Note the Official Meeting webpage is under progress.
+
 Brookhaven National Lab is pleased to host the EPICS June,2024 codeathon/documentathon.
 
 By providing a dedicated environment away from daily interruptions, developers can focus on specific EPICS development tasks, fostering innovation and collaboration. These events are instrumental in advancing development efforts, resolving bug reports, and welcoming new developers.
@@ -13,8 +15,7 @@ End   : **June 14th, 2024**
 
 ### Registration:
 
-[Registration](https://forms.gle/fdvfsHVSsetKX9QdA)  
-This event is free. We would like to encourage people to register as soon as possible to help us start the process of getting you approved to be on-site.
+Please contact shroffk@bnl.gov
 
 ### Lodging and Transportation:
 
