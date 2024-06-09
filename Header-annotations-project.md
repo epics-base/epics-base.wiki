@@ -1,12 +1,12 @@
 Roughly prioritized TODO list of 2023 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
-You can find the published Doxygen output from the EPICS 7.0.7 release [here](https://epics.anl.gov/base/R7-0/7-docs/doxygen/index.html).
+You can find the published Doxygen output from the EPICS 7.0.8 release [here](https://epics.anl.gov/base/R7-0/8-docs/doxygen/index.html).
 
 Many of the headers in Base already have annotations, which can be good examples to follow if you're not sure how to do something.
 If you find a file marked as "Done" below which still needs work, please un-check it here an add a note that it's incomplete.
 There are also files which don't appear in this list which might be worth working on, if unsure about them please ask.
 
-Some header files come in different versions that are specific to a particular OS (in subdirectories under `modules/libcom/src/osi/os`), or to a particular compiler (in subdirectories under `modules/libcom/src/osi/compiler`). Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS and compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if it has).
+Some header files come in different versions that are specific to a particular OS (in subdirectories under `modules/libcom/src/osi/os`), or to a particular compiler (in subdirectories under `modules/libcom/src/osi/compiler`). Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS and compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if they exist).
 
 Please edit this Wiki page to "claim" a file by adding your @name to it in the appropriate list below, then once you've finished you can add a link to your PR as well. The check-box will be marked as completed after your PR has been merged.
 
@@ -48,9 +48,9 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 - [x] errMdef.h - Martin Stegler
 - [x] errSymTbl.h - Martin Stegler
 - [x] generalTimeSup.h - Martin Stegler
-- [x] gpHash.h- Martin Stegler
+- [x] gpHash.h - Martin Stegler
 - [x] iocLog.h - Martin Stegler
-- [x] taskwd.h- Martin Stegler
+- [x] taskwd.h - Martin Stegler
 
 
 ## `modules/ca/src/client`
