@@ -67,16 +67,16 @@ These APIs are documented in the Channel Access Reference Manual (`html/CAref.ht
 ## `modules/database/src/ioc/*`
 
 - [x] callback.h - Martin Stegler
-- [ ] dbAccess.h
-- [ ] dbAccessDefs.h
-- [ ] dbAddr.h
-- [x] dbBase.h
-- [ ] dbEvent.h
-- [ ] dbExtractArray.h
-- [ ] dbLoadTemplate.h
-- [ ] dbLock.h
-- [ ] dbNotify.h
-- [ ] dbScan.h
+- [x] dbAccess.h - Klemen Vodopivec
+- [x] dbAccessDefs.h - Klemen Vodopivec
+- [x] dbAddr.h - Klemen Vodopivec
+- [x] dbBase.h - Klemen Vodopivec
+- [x] dbEvent.h - Klemen Vodopivec
+- [x] dbExtractArray.h - Klemen Vodopivec
+- [x] dbLoadTemplate.h - Klemen Vodopivec
+- [x] dbLock.h - Klemen Vodopivec
+- [x] dbNotify.h - Klemen Vodopivec
+- [x] dbScan.h - Klemen Vodopivec
 - [ ] dbServer.h
 - [ ] dbStaticLib.h
 - [ ] db_access_routines.h
