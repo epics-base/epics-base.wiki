@@ -7,6 +7,8 @@
 
 Purpose: Review and merge bug-fixes and enhancements, discuss work currently in progress, and plan future developments for EPICS Core.
 
+This meeting will take place on the 2 business days before the full [EPICS Collaboration Meeting](https://indico.stfc.ac.uk/event/1233/) which is being hosted at ISIS from 7-11 April 2025.
+
 ## Attendees
 
 The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. Please add your name here if you hope/intend to come (assuming your employer will send you).
