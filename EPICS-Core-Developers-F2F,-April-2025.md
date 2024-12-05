@@ -12,12 +12,11 @@ Purpose: Review and merge bug-fixes and enhancements, discuss work currently in 
 The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. Please add your name here if you hope/intend to come (assuming your employer will send you).
 
 + Andrew Johnson (chair)
-+ 
++ …
 
-Possible invitees:
+Invitees: Please suggest others who we might want to invite (George for TLS?)
 
-+ George McIntyre
-+ Jure Varlec
++ …
 
 ## Agenda
 
@@ -35,3 +34,22 @@ Possible invitees:
     12:30 Lunch break
     13:30 …
     17:00 Finish
+
+## Items for Agenda
+
+* Pull Requests
+  + [epics-base](https://github.com/epics-base/epics-base/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
+  + [pvDataCPP](https://github.com/epics-base/pvDataCPP/pulls)
+  + [pvAccessCPP](https://github.com/epics-base/pvAccessCPP/pulls)
+  + [normativeTypesCPP](https://github.com/epics-base/normativeTypesCPP/pulls)
+  + [pvDatabaseCPP](https://github.com/epics-base/pvDatabaseCPP/pulls)
+  + [pva2pva](https://github.com/epics-base/pva2pva/pulls)
+  + [pvxs](https://github.com/epics-base/pvxs/pulls)
+
+* Issues
+
+* Additions to support TLS
+  + [PR #563](https://github.com/epics-base/epics-base/pull/563)
+  + …
+
+* …
