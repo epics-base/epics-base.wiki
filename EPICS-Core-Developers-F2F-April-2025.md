@@ -14,6 +14,7 @@ This meeting will take place on the 2 business days before the full [EPICS Colla
 The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. Please add your name here if you hope/intend to come (assuming your employer will send you).
 
 + Andrew Johnson (chair)
++ Simon Rose
 + …
 
 Invitees: Please suggest others who we might want to invite (George for TLS?)
