@@ -16,6 +16,7 @@ The room can hold at most 22 people, so on-site attendees may have to be limited
 + Andrew Johnson (chair)
 + Simon Rose
 + Pierrick Hanlet
++ Timo Korhonen
 
 Invitees: Please suggest others who we might want to invite (George for TLS?)
 
