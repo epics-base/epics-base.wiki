@@ -17,8 +17,9 @@ The room can hold at most 22 people, so on-site attendees may have to be limited
 + Simon Rose
 + Pierrick Hanlet
 + Timo Korhonen
++ Ralph Lange
 
-Invitees: Please suggest others who we might want to invite (George for TLS?)
+Invitees: Please suggest others whom we might want to invite (George for TLS?).
 
 + …
 
