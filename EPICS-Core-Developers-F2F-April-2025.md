@@ -19,6 +19,7 @@ The room can hold at most 22 people, so on-site attendees may have to be limited
 + Timo Korhonen
 + Ralph Lange
 + Heinz Junkes
++ Dirk Zimoch
 
 Invitees: Please suggest others whom we might want to invite (George for TLS?).
 
