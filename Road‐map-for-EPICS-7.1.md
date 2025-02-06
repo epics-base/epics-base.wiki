@@ -1,0 +1,22 @@
+This page is somewhere to collect functionality and other changes that we know we want to develop for the EPICS Base-7.1.x release series.
+The format is this page could (should?) change over time.
+
+Adding something here doesn't mean you're promising to do all the development work yourself, but who does it should be a consideration for anything which will require significant development effort.
+
+## Prerequisites and target support
+
++ C++ Compilers must support C++11 or higher; C compilers 
+  - Drop support for VxWorks 6.x. Most users will probably switch to RTEMS or other targets.
+  - Drop support for RTEMS-4 ?
+
++ PVXS relies on libevent for network handling
+
+## Submodules
+
++ Add pvxs as a git submodule
+  - Initially the older PVA submodules (pvData, pvAccess, pva2pva, normativeTypes, pvaClient, pvDatabase) will still be included
+  - At some point (how to decide when?) the older modules will be unbundled.
+
+## Functionality
+
++ Proper support for UTF-8 strings
