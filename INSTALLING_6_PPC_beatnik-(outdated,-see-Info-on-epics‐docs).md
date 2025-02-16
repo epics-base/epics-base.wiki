@@ -1,3 +1,4 @@
+[RTEMS Installation on epics-docs](https://docs.epics-controls.org/en/latest/getting-started/installation-rtems.html)
 ```
 #!/bin/bash
 
