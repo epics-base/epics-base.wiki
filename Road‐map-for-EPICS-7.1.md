@@ -5,9 +5,10 @@ Adding something here doesn't mean you're promising to do all the development wo
 
 ## Prerequisites and target support
 
-+ C++ Compilers must support C++11 or higher; C compilers 
-  - Drop support for VxWorks 6.x. Most users will probably switch to RTEMS or other targets.
-  - Drop support for RTEMS-4 ?
++ C++ Compilers must support C++11 or higher
+  - Drop support for VxWorks 6.x. Users will have to switch to RTEMS or other targets
+  - Drop support for RTEMS-4? How about RTEMS-5 too?
+  - Which Microsoft VS compilers does that affect?
 
 + PVXS relies on libevent for network handling
 
