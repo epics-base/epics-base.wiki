@@ -24,4 +24,4 @@ Please include a point of contact for any suggestions
 ## Functionality
 
 + Proper support for UTF-8 strings (Dirk)
-+ Macro features: calculations `${${N}-1}`, defaults that set the macro if unset, string manipulations `${name[1:5]}' (Dirk)
++ Macro features: calculations `${${N}-1}`, defaults that set the macro if unset, string manipulations `${name[1:5]}` (Dirk)
