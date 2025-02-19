@@ -13,7 +13,7 @@ Please include a point of contact for any suggestions
   - Which Microsoft VS compilers does that affect?
 
 + PVXS relies on libevent for network handling
-+ Changing all array size type from (signed) `long` (which has 32bits on Windows) to `size_t` (DZ)
++ Changing any array size type (maybe with the exception of CA) from (signed) `long` (which has 32bits on Windows) to `size_t` (DZ)
 
 ## Submodules
 
