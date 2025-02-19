@@ -3,6 +3,8 @@ The format is this page could (should?) change over time.
 
 Adding something here doesn't mean you're promising to do all the development work yourself, but who does it should be a consideration for anything which will require significant development effort.
 
+Please include a point of contact for any suggestions
+
 ## Prerequisites and target support
 
 + C++ Compilers must support C++11 or higher
@@ -14,10 +16,10 @@ Adding something here doesn't mean you're promising to do all the development wo
 
 ## Submodules
 
-+ Add pvxs as a git submodule
++ Add pvxs as a git submodule (Michael)
   - Initially the older PVA submodules (pvData, pvAccess, pva2pva, normativeTypes, pvaClient, pvDatabase) will still be included
   - At some point (how to decide when?) the older modules will be unbundled.
 
 ## Functionality
 
-+ Proper support for UTF-8 strings
++ Proper support for UTF-8 strings (Dirk)
