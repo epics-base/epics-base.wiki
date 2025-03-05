@@ -52,6 +52,7 @@ Invitees: Please suggest others whom we might want to invite (George for TLS?).
   + [pvDatabaseCPP](https://github.com/epics-base/pvDatabaseCPP/pulls)
   + [pva2pva](https://github.com/epics-base/pva2pva/pulls)
   + [pvxs](https://github.com/epics-base/pvxs/pulls)
+  + Autosave and PVXS-programatically-generated data
 
 * Issues
 
