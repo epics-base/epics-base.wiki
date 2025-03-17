@@ -11,17 +11,22 @@ This meeting will take place on the 2 business days before the full [EPICS Colla
 
 ## Attendees
 
-The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. If your name isn't shown below you should ensure that Ivan Finch knows you're coming so you'll be able to get on site.
+The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. If your name isn't listed below you should ensure that Ivan Finch knows you're coming so you'll be able to get on site. This is a separate list to those attending the main EPICS meeting.
 
-+ Andrew Johnson (chair)
-+ Simon Rose
-+ Pierrick Hanlet
-+ Timo Korhonen
-+ Ralph Lange
-+ Heinz Junkes
-+ Dirk Zimoch
-+ Michael Davidsaver
++ Andrew Johnson (Argonne) — chair
++ Simon Rose (ESS)
++ Pierrick Hanlet (FermiLab)
++ Timo Korhonen (ESS)
++ Ralph Lange (ITER)
++ Heinz Junkes (Fritz Haber Institut)
++ Dirk Zimoch (Paul Scherer Institut)
++ Michael Davidsaver (Osprey DCS)
 
+### Remote Access
+
+Virtual attendance should be possible for those who can't travel, but we will need to know what topics you're interested in, what timezone you'll be in, and when you'll be available. You can email me (anj) that information if you can't add it to this Wiki page here:
+
++ _Name_ _TZ_ _Topics_
 
 ## Agenda
 
