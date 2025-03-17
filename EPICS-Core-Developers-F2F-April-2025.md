@@ -11,7 +11,7 @@ This meeting will take place on the 2 business days before the full [EPICS Colla
 
 ## Attendees
 
-The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. Please add your name here if you hope/intend to come (assuming your employer will send you).
+The room can hold at most 22 people, so on-site attendees may have to be limited. Members of the biweekly EPICS Core Group video conference will get priority. If your name isn't shown below you should ensure that Ivan Finch knows you're coming so you'll be able to get on site.
 
 + Andrew Johnson (chair)
 + Simon Rose
@@ -20,10 +20,8 @@ The room can hold at most 22 people, so on-site attendees may have to be limited
 + Ralph Lange
 + Heinz Junkes
 + Dirk Zimoch
++ Michael Davidsaver
 
-Invitees: Please suggest others whom we might want to invite (George for TLS?).
-
-+ …
 
 ## Agenda
 
