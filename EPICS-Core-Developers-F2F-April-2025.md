@@ -57,10 +57,14 @@ Virtual attendance should be possible for those who can't travel, but we will ne
   + [pvxs](https://github.com/epics-base/pvxs/pulls)
   + Autosave and PVXS-programatically-generated data
 
-* Issues
+* Topics
 
 * Additions to support TLS
-  + [PR #563](https://github.com/epics-base/epics-base/pull/563)
+  + [PR #618: Add TLS and certificate-based access security features](https://github.com/epics-base/epics-base/pull/618)
   + …
+
+* RTEMS
+  + [PR #528: Add RTEMS ntpd support](https://github.com/epics-base/epics-base/pull/528)
+  + [IS #595: RTEMS "Init" system](https://github.com/epics-base/epics-base/issues/595)
 
 * …
