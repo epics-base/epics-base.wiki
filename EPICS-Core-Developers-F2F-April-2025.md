@@ -26,30 +26,37 @@ The room can hold at most 22 people, so on-site attendees may have to be limited
 
 Virtual attendance should be possible for those who can't travel, but we will need to know what topics you're interested in, what timezone you'll be in, and when you'll be available. You can email me (anj) that information if you can't add it to this Wiki page here:
 
-| _Name_ | _TZ_ | _Topics_ |
+| _Name (Lab)_ | _TZ_ | _Topics_ |
 | --- | --- | --- |
-| Doug Murray | Pacific | TLS Secure EPICS |
+| Doug Murray (SLAC) | Pacific | TLS Secure EPICS |
 
-## Agenda
+## Timetable
 
 ### Thursday
 
     09:00 Welcome, connect to WiFi etc.
-    09:30 Agenda planning, …
+    09:30 Agenda planning, discussion
     12:30 Lunch break
-    13:30 …
+    13:30 Discussion
     17:00 Finish
 
 ### Friday
 
-    09:00 Discussions continued …
+    09:00 Discussion continued
     12:30 Lunch break
-    13:30 …
+    13:30 Discussion
     17:00 Finish
 
 ## Items for Agenda
 
-* Pull Requests
+### Meeting with Council next week
+
+Who can attend these times?
+
++ Friday 13:45 to 15:15
++ Thursday 15:30 to 17:00
+
+### Pull Requests
   + [epics-base](https://github.com/epics-base/epics-base/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
   + [pvDataCPP](https://github.com/epics-base/pvDataCPP/pulls)
   + [pvAccessCPP](https://github.com/epics-base/pvAccessCPP/pulls)
@@ -59,7 +66,7 @@ Virtual attendance should be possible for those who can't travel, but we will ne
   + [pvxs](https://github.com/epics-base/pvxs/pulls)
   + Autosave and PVXS-programatically-generated data
 
-### Topics
+### Other Topics
 
 * Road Map
   + [Wiki: Road map to 7.1](/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
