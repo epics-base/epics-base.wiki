@@ -51,10 +51,7 @@ Virtual attendance should be possible for those who can't travel, but we will ne
 
 ### Meeting with Council next week
 
-Who can attend these times?
-
-+ Friday 13:45 to 15:15
-+ Thursday 15:30 to 17:00
+Who can't attend Friday from 13:45 to 15:15?
 
 ### Pull Requests
   + [epics-base](https://github.com/epics-base/epics-base/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
