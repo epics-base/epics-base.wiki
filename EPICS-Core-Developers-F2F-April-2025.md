@@ -73,8 +73,17 @@ Who can't attend Friday from 13:45 to 15:15?
   + [PR #618: Add TLS and certificate-based access security features](https://github.com/epics-base/epics-base/pull/618)
   + …
 
-* RTEMS
+* RTEMS _(with Giles Knap)_
   + [PR #528: Add RTEMS ntpd support](https://github.com/epics-base/epics-base/pull/528)
   + [Issue #595: RTEMS "Init" system](https://github.com/epics-base/epics-base/issues/595)
+
+* EPICS / Containers _(with Giles Knap)_
+  + Connectivity/visibility/name resolution (PVA vs. CA)?
+  + Run time linking / device support modules as true plugins?
+  + Wishlist of container users: features to make their life easier?
+
+* Bidirectional records
+  + Findings with bidirectional records in the OPC UA Device Support (apply generally)
+  + General conceptual idea for a better support
 
 * …
