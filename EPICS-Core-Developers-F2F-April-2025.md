@@ -86,4 +86,6 @@ Who can't attend Friday from 13:45 to 15:15?
   + Findings with bidirectional records in the OPC UA Device Support (apply generally)
   + General conceptual idea for a better support
 
+* CA Nameserver problem with older IOCs, i.e. [Issue #426](/epics-base/epics-base/issues/426) with [PR #425](/epics-base/epics-base/pull/425) and [PR #621](/epics-base/epics-base/pull/621)
+
 * …
