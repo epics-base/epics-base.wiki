@@ -42,7 +42,7 @@ Virtual attendance should be possible for those who can't travel, but we will ne
 
 ### Friday
 
-    09:00 Discussion continued
+    09:00 Joint Discussion with Security group
     12:30 Lunch break
     13:30 Discussion
     17:00 Finish
