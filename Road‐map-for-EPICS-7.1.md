@@ -12,16 +12,18 @@ Please include a point of contact for any suggestions
   - Drop support for RTEMS-4? How about RTEMS-5 too?
   - Which Microsoft VS compilers does that affect?
 
-+ PVXS relies on libevent for network handling
-+ Changing any array size type (maybe with the exception of CA) from (signed) `long` (which has 32bits on Windows) to `size_t` (DZ)
++ PVXS relies on libevent for network handling, tested on Linux, Windows, Mac, libBSD on RTEMS
 
-## Submodules
+## PVA Submodules
 
 + Add pvxs as a git submodule (Michael)
   - Initially the older PVA submodules (pvData, pvAccess, pva2pva, normativeTypes, pvaClient, pvDatabase) will still be included
-  - At some point (how to decide when?) the older modules will be unbundled.
+  - At some point (how to decide when?) the older modules will be unbundled
+  - Command-line utilities are named differently and do different things, `softIocPVX` etc.
+    + Consider a built-time switch to install these with the original names?
 
-## Functionality
+## Desired Functionality
 
 + Proper support for UTF-8 strings (Dirk)
 + Macro features: calculations `${${N}-1}`, defaults that set the macro if unset, string manipulations `${name[1:5]}` (Dirk)
++ Change array sizes (maybe with the exception of CA) from (signed) `long` (32bits on Windows) to `size_t` (Dirk)
