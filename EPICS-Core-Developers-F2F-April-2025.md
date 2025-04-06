@@ -88,4 +88,6 @@ Who can't attend Friday from 13:45 to 15:15?
 
 * CA Nameserver problem with older IOCs, i.e. [Issue #426](/epics-base/epics-base/issues/426) with [PR #425](/epics-base/epics-base/pull/425) and [PR #621](/epics-base/epics-base/pull/621)
 
-* …
+## Meeting Notes
+
+Can be found [here on Google Docs](https://docs.google.com/document/d/e/2PACX-1vTUZChfGAkvSHNxJolUT6uhRdzHcBr-FtOB3EcbkUfbd1_LaB3V2U9cm4YclanfBFDnfElfo58VHEdw/pub).
