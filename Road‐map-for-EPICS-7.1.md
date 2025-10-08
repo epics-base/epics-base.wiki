@@ -10,6 +10,7 @@ Please include a point of contact for any suggestions
 + C++ Compilers must support C++11 or higher
   - Drop support for VxWorks 6.x. Users will have to switch to RTEMS or other targets
   - Drop support for RTEMS-4? How about RTEMS-5 too?
+    - RTEMS-4.10.2 official GCC is 4.6, but SLAC has a 4.8.5 GCC that builds RTEMS-4.10.2 which supports C++11.
   - Which Microsoft VS compilers does that affect?
 
 + PVXS relies on libevent for network handling, tested on Linux, Windows, Mac, libBSD on RTEMS
@@ -21,6 +22,7 @@ Please include a point of contact for any suggestions
   - At some point (how to decide when?) the older modules will be unbundled
   - Command-line utilities are named differently and do different things, `softIocPVX` etc.
     + Consider a built-time switch to install these with the original names?
+  - Secure PVA PRs haven't been merged into pvxs or Base yet.
 
 ## Desired Functionality
 
