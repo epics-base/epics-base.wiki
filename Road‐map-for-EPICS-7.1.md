@@ -12,6 +12,7 @@ Please include a point of contact for any suggestions
   - Drop support for RTEMS-4? How about RTEMS-5 too?
     - RTEMS-4.10.2 official GCC is 4.6, but SLAC has a 4.8.5 GCC that builds RTEMS-4.10.2 which supports C++11.
   - Which Microsoft VS compilers does that affect?
+    - MSVC 2017 only supports C++14 or later. Docs for older MSVC versions have been removed from MS websites.
 
 + PVXS relies on libevent for network handling, tested on Linux, Windows, Mac, libBSD on RTEMS
 
