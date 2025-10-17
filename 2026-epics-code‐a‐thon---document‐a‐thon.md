@@ -5,11 +5,17 @@ https://indico.global/event/14049/contributions/135611/attachments/62828/121240/
 * Confirmed dates: 23 to 26 February 2026
 
 • The plan is to follow the format of 2023’s code-a-thon (*):
+
   • Monday core developers’ meeting
+
   • Tuesday to Friday coding
+
   • Able to host about 30 participants
+
 • Social programme: code-a-thon dinner
+
 • Planning to have a website and registrations from early Nov 2025
+
 • Contact: Ronaldo Mercado ronaldo.mercado@diamond.ac.uk
 
 (*) reported on 26/4/23 at the EPICS collaboration meeting
