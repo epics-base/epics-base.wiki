@@ -32,18 +32,8 @@ We have a block of rooms reserved at [The Bear Hotel](http://www.thebearwantage.
 Details of price and how to book are being prepared with the registration.
 
 Timetable
-<HTML><BODY><!--StartFragment-->
-Day | AM | PM
--- | -- | --
-Monday | EPICS Core Developers Group meeting
-Introductions, project selection | Coding
-Coding | Coding
-Coding | Coding
-Coding | Wrap-up session
 
-<!--EndFragment--></BODY></HTML>
+Please see the timetable from the previous event
+https://epics.anl.gov/meetings/codeathon-23/index.php 
 
 • Contact: Ronaldo Mercado ronaldo.mercado@diamond.ac.uk
-
-(*) reported on 26/4/23 at the EPICS collaboration meeting
-https://indico.fnal.gov/event/58280/contributions/264578/attachments/166341/221424/Report-from-the-2023-Codeathon.pdf
