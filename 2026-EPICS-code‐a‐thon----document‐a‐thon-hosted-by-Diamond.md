@@ -31,7 +31,8 @@ Where to stay?
 We have a block of rooms reserved at [The Bear Hotel](http://www.thebearwantage.co.uk/) in the centre of Wantage
 Details of price and how to book are being prepared with the registration.
 
-Timetable (provisional and subject to revision) 
+Timetable (provisional and subject to revision)
+
 Monday
 
 | Time          | Activity                                   |
