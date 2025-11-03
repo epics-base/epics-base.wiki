@@ -116,3 +116,10 @@ https://indico.global/event/14049/contributions/135611/attachments/62828/121240/
 Report of the 2023 Codeathon
 From the EPICS collaboration meeting in Spring 2023 (Fermilab)
 https://indico.fnal.gov/event/58280/contributions/264578/attachments/166341/221424/Report-from-the-2023-Codeathon.pdf 
+
+2023 Codeathon page
+https://epics.anl.gov/meetings/codeathon-23/index.php
+
+EPICS meetings page
+https://epics.anl.gov/meetings/ 
+
