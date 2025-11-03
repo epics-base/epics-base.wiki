@@ -94,18 +94,17 @@ How to Prepare
 
 What can/should you do in advance in order to make life at the event itself easier for you and the other participants? Here are some suggestions, if you have other ideas that you think would help let me know and I'll add them here.
 
-    Make sure your laptop/notebook computer is prepared for the work that you are capable of doing. EPICS development is probably easiest on Linux or MacOS, but if you are a Windows power user or are already using EPICS on your Windows laptop that should be fine too. You should have all of the necessary compilers and other tools to build and run the software you're working on, and in most cases you will need a copy of the [Git DVCS software](https://git-scm.com/) installed.
+Make sure your laptop/notebook computer is prepared for the work that you are capable of doing. EPICS development is probably easiest on Linux or MacOS, but if you are a Windows power user or are already using EPICS on your Windows laptop that should be fine too. You should have all of the necessary compilers and other tools to build and run the software you're working on, and in most cases you will need a copy of the [Git DVCS software](https://git-scm.com/) installed.
 
-    You can also sign up for a free account at [GitHub](https://github.com/), to allow you to push your code changes to a public Git repository for review. Instructions for checking out a local copy of EPICS Base can be found on the [EPICS 7.0 Release Series page](https://epics.anl.gov/base/R7-0/index.php).
+You can also sign up for a free account at [GitHub](https://github.com/), to allow you to push your code changes to a public Git repository for review. Instructions for checking out a local copy of EPICS Base can be found on the [EPICS 7.0 Release Series page](https://epics.anl.gov/base/R7-0/index.php).
 
-    Don't forget to bring a mains adapter; UK power is 240V at 50Hz and comes from a BS1363 socket that takes a[ plug with 3 rectangular pins](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets:_British_and_related_types).
+Don't forget to bring a mains adapter; UK power is 240V at 50Hz and comes from a BS1363 socket that takes a[ plug with 3 rectangular pins](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets:_British_and_related_types).
 
-    Once it's been published, look through the list of suggested work projects and try to identify some that you might be interested in working on. You could examine the existing code to try and get a feel for what might need to be done. If you have additional project ideas of your own, it is worth posting a message to core-talk describing them in advance of the event.
+Once it's been published, look through the list of suggested work projects and try to identify some that you might be interested in working on. You could examine the existing code to try and get a feel for what might need to be done. If you have additional project ideas of your own, it is worth posting a message to core-talk describing them in advance of the event.
 
-    This type of preparation work isn't the same as starting early. It's more a matter of getting your brain ready to sit down and tackle some problems. Rather than spending half a day deciding what to do, you'll already have a bit of an idea about where you could do some work and what the bigger picture looks like in that area.
+This type of preparation work isn't the same as starting early. It's more a matter of getting your brain ready to sit down and tackle some problems. Rather than spending half a day deciding what to do, you'll already have a bit of an idea about where you could do some work and what the bigger picture looks like in that area.
 
 
-• Contact: Ronaldo Mercado ronaldo.mercado@diamond.ac.uk
 
 References
 
@@ -123,3 +122,6 @@ https://epics.anl.gov/meetings/codeathon-23/index.php
 EPICS meetings page
 https://epics.anl.gov/meetings/ 
 
+Contact
+
+Ronaldo Mercado ronaldo.mercado@diamond.ac.uk
