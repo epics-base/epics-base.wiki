@@ -1,6 +1,3 @@
-# 2026 EPICS Codeathon – Documentathon hosted by Diamond
-
----
 
 ## Event Details
 
