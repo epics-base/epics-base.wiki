@@ -24,7 +24,9 @@ There will also be meetings of the EPICS Core Developers, and possibly the Java/
 
 ## What Happens?
 
-Coding Marathons, also called Code Sprints or [Hackathons](http://en.wikipedia.org/wiki/Hackathon) take place in many open source projects as a way of making progress on certain development efforts, clearing up bug reports and introducing new developers to the project internals. They usually involve design discussions between developers, coding (individually or using techniques like Pair Programming), code testing and debugging, writing documentation, and coaching for developers who are new to the code-base.
+"Codeathon" is a portmanteau of "code" and "Marathon", the latter being the name of [a town in Greece](https://en.wikipedia.org/wiki/Marathon,_Greece). The word should never be hyphenated (nobody writes "London Mar-a-thon").
+
+Code Marathons are also called Code Sprints or [Hackathons](http://en.wikipedia.org/wiki/Hackathon) and take place in some open source projects as a way of making progress on current development plans, clearing up bug reports and introducing new developers to the project internals. They usually involve design discussions between developers, coding (individually or using techniques like Pair Programming), code testing and debugging, writing documentation, and coaching for developers who are new to the code-base.
 
 Previous EPICS Codeathons have attracted between 8 and 35 attendees from different labs/sites, and have resulted in many useful advances for EPICS Base and related software. Projects do not have to contribute directly to the EPICS Base code as long as they are related to and shared with the EPICS in some way, so work on documentation, device support, client applications (e.g. CS-Studio) and similar is all appropriate.
 
