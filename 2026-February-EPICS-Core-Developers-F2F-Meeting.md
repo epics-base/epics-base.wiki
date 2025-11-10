@@ -15,6 +15,6 @@ For accommodation, logistics and local contact details see the 2026 Codeathon pa
 
 -----
 
-## Agenda Items
+## Core Developers Agenda Items
 
 * …
