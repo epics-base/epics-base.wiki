@@ -59,7 +59,7 @@ Diamond is on the [Harwell campus near Didcot](http://www.diamond.ac.uk/Home/Dir
 
 We have a block of rooms reserved at [The Bear Hotel](http://www.thebearwantage.co.uk/) in the centre of Wantage.  
 The current daily B & B rate is £75 including breakfast.  
-Details of how to book are being prepared with the registration.
+Please contact the organisers to arrange a room booked at this rate.
 
 ---
 
