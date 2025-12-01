@@ -4,7 +4,7 @@
 **Dates:** Tuesday February 24th to Friday February 27th, 2026  
 **Location:** [Diamond Light Source](http://www.diamond.ac.uk/Home.html), Harwell Campus, Oxfordshire, England  
 **Capacity:** Up to 40 participants  
-**Registration:** Planned to open in November 2025 (required for access)
+**Registration:** Opened 27 November 2025 (required for access)
 
 ---
 
