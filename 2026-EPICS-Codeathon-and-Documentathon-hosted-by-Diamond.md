@@ -119,9 +119,25 @@ The Friday afternoon session will be short to allow participants time to travel 
 
 ## Work Projects
 
-We are developing lists of development projects that we would like to see implemented and bugs that could be fixed, of varying levels of complexity. [This wiki page](https://github.com/epics-base/epics-base/wiki/Codeathon-project-ideas) describes some projects, and has pointers to other lists. These mostly involve EPICS Base, but may include other shared EPICS projects. You can also bring or suggest additional projects (please describe [your ideas here](https://github.com/epics-base/epics-base/discussions/315) before the event), and will pick the project(s) you work on after discussions at the event to avoid possible duplication of effort.
+We are developing lists of development projects
+that we would like to see implemented
+and bugs that could be fixed, of varying levels of complexity.
+The [[2026-Codeathon-project-ideas]] page describes some projects,
+and has pointers to other lists.
+These mostly involve EPICS Base,
+but may include other shared EPICS projects.
 
-The EPICS core developers who attend will be working on their own projects, but will also be available to provide advice and assistance to others as needed. We will also ask attendees to review other people's projects as code reviews are another good source of learning about EPICS.
+You can also bring or suggest additional projects.
+Please describe your ideas
+[in this discussion area](https://github.com/epics-base/epics-base/discussions/categories/codeathon-2026)
+before the event,
+to avoid possible duplication of effort.
+
+The EPICS core developers who attend
+will be available to provide advice and assistance to others as needed.
+(They do have their own projects to work on, too.) 
+We will also ask attendees to review other people's projects
+as code reviews are another great source of learning about EPICS.
 
 ---
 
@@ -135,7 +151,7 @@ You can also sign up for a free account at [GitHub](https://github.com/), to all
 
 Don't forget to bring a mains adapter; UK power is 240V at 50Hz and comes from a BS1363 socket that takes a [plug with 3 rectangular pins](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets:_British_and_related_types).
 
-Once it's been published, look through the list of suggested work projects and try to identify some that you might be interested in working on. You could examine the existing code to try and get a feel for what might need to be done. If you have additional project ideas of your own, it is worth posting a message to core-talk describing them in advance of the event.
+Look through the list of suggested work projects and try to identify some that you might be interested in working on. You could examine the existing code to try and get a feel for what might need to be done. If you have additional project ideas of your own, it is worth posting a message to core-talk describing them in advance of the event.
 
 This type of preparation work isn't the same as starting early. It's more a matter of getting your brain ready to sit down and tackle some problems. Rather than spending half a day deciding what to do, you'll already have a bit of an idea about where you could do some work and what the bigger picture looks like in that area.
 
