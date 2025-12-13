@@ -17,4 +17,6 @@ For accommodation, logistics and local contact details see the 2026 EPICS Codeat
 
 ## Core Developers Agenda Items
 
-* …
+* Catalogue with Epics support (especially streamdevice db, proto, bob) for devices in epics-controls.org.
+  But also things like red pitaya, special things like pyro array with beaglebone black, rapsi devices, etc.
+  We don't really have a useful place where those interested in EPICS can look up which devices are supported.
