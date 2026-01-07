@@ -38,7 +38,7 @@ The following members of the EPICS Core Developers group are expected to attend 
 * Andrew Johnson (Argonne)
 * Timo Korhonen (ESS)
 * Ralph Lange (ITER)
-* Simon Reese (ESS)
+* Simon Rose (ESS)
 * Dirk Zimoch (PSI)
 
 ---
