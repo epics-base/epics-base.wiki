@@ -18,7 +18,10 @@ By taking developers out of their home environment they can be freed up from int
 
 ## Other Meetings
 
-There will also be meetings of the EPICS Core Developers, and possibly the Java/CS-Studio Developers Group, taking place at Diamond starting on Monday, February 23th, the day before the Codeathon begins. Those discussions will not normally be appropriate for non-members, so Codeathon-only attendees should plan to arrive to start working on the Tuesday.
+There will be meetings of the EPICS Core Developers, taking place at Diamond starting on Monday, February 23th, the day before the Codeathon begins.
+ Those discussions will not normally be appropriate for non-members, so Codeathon-only attendees should plan to arrive to start working on the Tuesday.
+
+The Phoebus tools and services session led by Kunal Shroff ([shroffl@bnl.gov](mailto:shroffl@bnl.gov)) will also start on Monday, February 23th, the day before the Codeathon begins.
 
 ---
 
@@ -74,58 +77,58 @@ Please contact the organisers to arrange a room booked at this rate.
 A Public Bus service is available between The Bear and Diamond.
 
 ---
+# Workshop Timetable (provisional and subject to revision)
 
-## Timetable (provisional and subject to revision)
+## Monday 23 February
 
-### Monday
+| Time          | Activity                                   | Parallel activity                                         |
+| ------------- | ------------------------------------------ | --------------------------------------------------------- |
+| 9:30 to 10:30 | Arrival and Registrations                  |                                                           |
+| 9:30 onwards  | Meeting of the EPICS Core Developers Group | Meeting of the Phoebus tools and services core developers |
+|               | Lunch Break                                |                                                           |
+| Afternoon     | Meeting of the EPICS Core Developers Group | Phoebus tools and services session                        |
+| 17:00         | End of the day                             |                                                           |
 
-| Time          | Activity                                   |
-| ------------- | ------------------------------------------ |
-| 9:30 to 10:30 | Arrival and Registrations                  |
-| 9:30 onwards  | Meeting of the EPICS Core Developers Group |
-|               | Lunch Break                                |
-| Afternoon     | Meeting of the EPICS Core Developers Group |
-| 17:00         | End of the day                             |
+## Tuesday
 
-### Tuesday
+| Time          | Activity                            | Parallel activity |
+| ------------- | ----------------------------------- | ----------------- |
+| 9:30 to 10:30 | Arrival and Registrations           |                   |
+| 9:30 onwards  | Introductions and Project Selection |                   |
+|               | Lunch Break                         |                   |
+| Afternoon     | Coding                              |                   |
+| 17:00         | End of the day                      |                   |
 
-| Time          | Activity                            |
-| ------------- | ----------------------------------- |
-| 9:30 to 10:30 | Arrival and Registrations           |
-| 9:30 onwards  | Introductions and Project Selection |
-|               | Lunch Break                         |
-| Afternoon     | Coding                              |
-| 17:00         | End of the day                      |
+## Wednesday
 
-### Wednesday
+| Time         | Activity       | Parallel activity |
+| ------------ | -------------- | ----------------- |
+| 9:30 onwards | Coding         |                   |
+|              | Lunch Break    |                   |
+| Afternoon    | Coding         |                   |
+| 17:00        | End of the day |                   |
 
-| Time         | Activity       |
-|--------------|----------------|
-| 9:30 onwards | Coding         |
-|              | Lunch Break    |
-| Afternoon    | Coding         |
-| 17:00        | End of the day |
+## Thursday
 
-### Thursday
+| Time         | Activity                                                                  | Parallel activity |
+| ------------ | ------------------------------------------------------------------------- | ----------------- |
+| 9:30 onwards | Coding                                                                    |                   |
+|              | Group Photo                                                               |                   |
+|              | Lunch Break                                                               |                   |
+| Afternoon    | Coding                                                                    |                   |
+| 18:00        | Transfer from Diamond House to workshop dinner                            |                   |
+| 20:00        | Transfer from workshop dinner back to Diamond House and to The Bear Hotel |                   |
 
-| Time         | Activity                                                                  |
-|--------------|---------------------------------------------------------------------------|
-| 9:30 onwards | Coding                                                                    |
-|              | Group Photo                                                               |
-|              | Lunch Break                                                               |
-| Afternoon    | Coding                                                                    |
-| 18:00        | Transfer from Diamond House to workshop dinner                            |
-| 20:00        | Transfer from workshop dinner back to Diamond House and to The Bear Hotel |
-
-### Friday
+## Friday
 
 The Friday afternoon session will be short to allow participants time to travel as necessary. We could even have the wrap-up session before lunch if anyone has an early connection.
 
-| Time         | Activity      |
-|--------------|---------------|
-| 9:30 onwards | Coding        |
-|              | Lunch Break   |
-| 14:00        | Workshop ends |
+| Time         | Activity      | Parallel activity |
+| ------------ | ------------- | ----------------- |
+| 9:30 onwards | Coding        |                   |
+|              | Lunch Break   |                   |
+| 14:00        | Workshop ends |                   |
+
 
 ---
 
