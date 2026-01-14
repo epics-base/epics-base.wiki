@@ -12,7 +12,7 @@ Check the existing discussions and when there was last any activity to judge whe
 
 * [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
-
+* [EPICS Archiver Appliance](https://github.com/archiver-appliance/epicsarchiverap/issues?q=state%3Aopen%20label%3ACodeathon)
 
 ## Add Doxygen annotations to C/C++ header files
 
