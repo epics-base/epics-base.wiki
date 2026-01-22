@@ -17,6 +17,9 @@ For accommodation, logistics and local contact details see the 2026 EPICS Codeat
 
 ## Core Developers Agenda Items
 
-* Catalogue with Epics support (especially streamdevice db, proto, bob) for devices in epics-controls.org.
+* Heinz Junkes: Catalogue with Epics support (especially streamdevice db, proto, bob) for devices in epics-controls.org.
   But also things like red pitaya, special things like pyro array with beaglebone black, rapsi devices, etc.
   We don't really have a useful place where those interested in EPICS can look up which devices are supported.
+* Pierrick Hanlet: Survey responses, questions for future follow-up questions directed at specific core topics
+  (e.g. VxWorks & RTEMS support, SPVA, OS & compiler versions etc.).
+* Andrew Johnson: Review of Codeathon projects, edit descriptions, add more information etc.
