@@ -77,6 +77,11 @@ Please contact the organisers to arrange a room booked at this rate.
 A Public Bus service is available between The Bear and Diamond.
 
 ---
+## On and Off-Topic Chat
+
+[#codeathon26:epics-controls.org](https://matrix.to/#/#codeathon26:epics-controls.org)
+
+---
 # Workshop Timetable (provisional and subject to revision)
 
 ## Monday 23 February
@@ -187,6 +192,9 @@ https://epics.anl.gov/meetings/codeathon-23/index.php
 
 EPICS meetings page  
 https://epics.anl.gov/meetings/
+
+EPICS Chat instructions
+https://epics-controls.org/epics-chat/
 
 ---
 
