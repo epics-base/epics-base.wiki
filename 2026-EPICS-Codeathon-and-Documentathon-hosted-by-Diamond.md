@@ -77,7 +77,7 @@ Please contact the organisers to arrange a room booked at this rate.
 A Public Bus service is available between The Bear and Diamond.
 
 ---
-## On and Off-Topic Chat
+## On- and Off-Topic Chat
 
 [#codeathon26:epics-controls.org](https://matrix.to/#/#codeathon26:epics-controls.org)
 
