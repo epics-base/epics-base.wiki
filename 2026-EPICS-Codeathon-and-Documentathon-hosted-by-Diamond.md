@@ -57,8 +57,7 @@ Our numbers will be limited by the space available to 40 people. It's not necess
 ## How to Register
 
 Registration is required to gain access to the Diamond site. 
-The registration link is [here (eventbrite)](https://www.eventbrite.co.uk/e/epics-codeathon-and-documentathon-tickets-1974979745584)
-Registration will close on 30 Jan 2026.
+Registrations have closed.
 If you have questions about logistics (travel, accommodation etc.) that are not answered here or there please email them to [sarah.smith@diamond.ac.uk](mailto:sarah.smith@diamond.ac.uk).
 
 ---
