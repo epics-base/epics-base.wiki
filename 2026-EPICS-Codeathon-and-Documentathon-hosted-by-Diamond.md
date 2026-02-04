@@ -40,9 +40,16 @@ The following members of the EPICS Core Developers group are expected to attend 
 * Michael Davidsaver (Osprey)
 * Andrew Johnson (Argonne)
 * Timo Korhonen (ESS)
-* Ralph Lange (ITER)
 * Simon Rose (ESS)
+* Ralph Lange (ITER)
+* Heinz Junkes (FHI)
 * Dirk Zimoch (PSI)
+
+The following CSS/Phoebus & Archiver developers are available to provide expert help:
+
+* Kunal Shroff (BNL/EIC)
+* Georg Weiss 
+* Sky Brewer
 
 ---
 
