@@ -49,15 +49,15 @@ Create [Language Server](https://microsoft.github.io/language-server-protocol/)s
 
 ## C23 (gcc-15) compatibility of modules
 
+* Added by @dirk-zimoch
+* Claimed by:
+* Difficulty: medium
+
 With gcc-15, several EPICS modules fail to compile, because gcc switched from C17 to the C23 standard which has stricter type checks for function pointers. In particular device support tables and maybe record support tables and callback functions may now cause compiler errors where earlier compiler versions issued just warnings. Other obsolete C coding style may cause errors as well, such as functions without prototypes.
 
 Check the modules in https://github.com/epics-modules for gcc-15/C23 compatibility. List the modules which have problems to compile, the modules which have pending (and working) pull requests to make them compile, and provide pull requests for drivers that do not yet have one.
 
 This task requires that you have gcc-15 installed, of course.
-
-* Added by @dirk-zimoch
-* Claimed by:
-* Difficulty: medium
 
 ## *Add more work packages here, like this*
 
