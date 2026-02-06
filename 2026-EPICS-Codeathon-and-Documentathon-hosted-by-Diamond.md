@@ -121,14 +121,18 @@ A Public Bus service is available between The Bear and Diamond.
 
 ## Thursday
 
-| Time         | Activity                                                                  | Parallel activity |
-| ------------ | ------------------------------------------------------------------------- | ----------------- |
-| 9:30 onwards | Coding                                                                    |                   |
-|              | Group Photo                                                               |                   |
-|              | Lunch Break                                                               |                   |
-| Afternoon    | Coding                                                                    |                   |
-| 18:00        | Transfer from Diamond House to workshop dinner                            |                   |
-| 20:00        | Transfer from workshop dinner back to Diamond House and to The Bear Hotel |                   |
+| Time         | Activity                                                   | Parallel activity |
+| ------------ | ---------------------------------------------------------- | ----------------- |
+| 9:30 onwards | Coding                                                     |                   |
+|              | Group Photo                                                |                   |
+|              | Lunch Break                                                |                   |
+| Afternoon    | Coding                                                     |                   |
+| 18:00        | Transfer from Diamond House to workshop dinner             |                   |
+|              | for participants staying at The Bear                       |                   |
+| 18:30        | Workshop dinner at the Eynston Arms                        |                   |
+|              | Submit menu choice by 19 Feb - form circulated on 5 Feb    |                   |
+| 20:30        | Transfer from dinner to hotel                              |                   |
+|              | for participants staying at The Bear                       |                   |
 
 ## Friday
 
