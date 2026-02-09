@@ -88,7 +88,7 @@ A Public Bus service is available between The Bear and Diamond.
 [#codeathon26:epics-controls.org](https://matrix.to/#/#codeathon26:epics-controls.org)
 
 ---
-# Workshop Timetable (provisional and subject to revision)
+# Workshop Timetable
 
 ## Monday 23 February
 
