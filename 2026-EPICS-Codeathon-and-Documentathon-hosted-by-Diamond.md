@@ -22,6 +22,7 @@ There will be meetings of the EPICS Core Developers, taking place at Diamond sta
  Those discussions will not normally be appropriate for non-members, so Codeathon-only attendees should plan to arrive to start working on the Tuesday.
 
 The Phoebus tools and services session led by Kunal Shroff ([shroffl@bnl.gov](mailto:shroffl@bnl.gov)) will also start on Monday, February 23th, the day before the Codeathon begins.
+ Topics and projects for the Phoebus parts are in this [ControlSystemStudio repository](https://github.com/ControlSystemStudio/phoebus-codeathon).
 
 ---
 
