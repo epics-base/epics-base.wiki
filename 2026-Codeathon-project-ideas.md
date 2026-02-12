@@ -2,17 +2,22 @@
 
 A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
 
-## Review Recent Pull Requests
+## Review and/or Test Pull Requests
 
-* [Pull Requests on GitHub](https://github.com/epics-base/epics-base/pulls)
+* [EPICS Base Pull Requests](https://github.com/epics-base/epics-base/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
+* [EPICS Documentation Pull Requests](https://github.com/epics-docs/epics-docs/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
 
 Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon, but if you see an older PR in an area that you have experience in we'd be happy for any additional insight that you might have in that area.
 
-## Bugs tagged 'codeathon'
+********
+
+## Bugs labelled 'Codeathon'
 
 * [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
-* [EPICS Archiver Appliance](https://github.com/archiver-appliance/epicsarchiverap/issues?q=state%3Aopen%20label%3ACodeathon)
+* [EPICS Archiver Appliance](https://github.com/archiver-appliance/epicsarchiverap/labels/Codeathon)
+
+********
 
 ## Add Doxygen annotations to C/C++ header files
 
@@ -28,6 +33,7 @@ This task requires you to checkout and build the EPICS 7.0 development branch, a
 
 Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. There's a useful Index at the end of that which can help you find documentation about specific functions or commands.
 
+********
 
 ## Create tests for functionality of the Base record types and device support
 * Added by: @anjohnson
@@ -39,25 +45,49 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
 and soft device support included. Some do have tests, although they might only cover some more recently-added functionality. New tests that demonstrate the documented operation of these would be welcome. The descriptions in the Record's reference page might also be out of date, so please check and update the text first and ask if you're not sure — in general the code should be definitive. A first project might be to examine what tests would be worth adding.
 
+********
+
 ## Language Server for DSLs
 
 Create [Language Server](https://microsoft.github.io/language-server-protocol/)s for some of the Domain Specific Languages (DSLs) of the EPICS world.  The most useful, and most difficult, being the DB/DBD language.  Other possibilities include IOCsh or ACF.  The Language Server Protocol (LSP) is an editor agnostic means for UIs to be made aware of language specific context.  Supported by [many](https://microsoft.github.io/language-server-protocol/implementors/tools/) programming IDEs and advanced editors.
 
 * Added by: @mdavidsaver
-* Claimed by: (filled during the event, probably @dev and @otherdev)
+* Claimed by: …
 * Difficulty: high
 
-## C23 (gcc-15) compatibility of modules
+********
+
+## Check C23 (gcc-15) compatibility of modules
 
 * Added by @dirk-zimoch
-* Claimed by:
+* Claimed by: …
 * Difficulty: medium
 
 With gcc-15, several EPICS modules fail to compile, because gcc switched from C17 to the C23 standard which has stricter type checks for function pointers. In particular device support tables and maybe record support tables and callback functions may now cause compiler errors where earlier compiler versions issued just warnings. Other obsolete C coding style may cause errors as well, such as functions without prototypes.
 
-Check the modules in https://github.com/epics-modules for gcc-15/C23 compatibility. List the modules which have problems to compile, the modules which have pending (and working) pull requests to make them compile, and provide pull requests for drivers that do not yet have one.
+Check the EPICS module repositories in the [epics-modules organization](https://github.com/epics-modules) for gcc-15/C23 compatibility. List the modules which have problems to compile, the modules which have pending (and working) pull requests to make them compile, and create pull requests for modules that don't have one yet.
 
 This task requires that you have gcc-15 installed, of course.
+
+********
+
+## Prepare to Release the caPutLog module
+
+* Added by: @anjohnson
+* Claimed by: …
+* Difficulty: low
+
+[Several commits](https://github.com/epics-modules/caPutLog/compare/R4.1...master) have been merged into the
+[caPutLog module](https://github.com/epics-modules/caPutLog) since the last release, but the
+[documentation](https://github.com/epics-modules/caPutLog/blob/master/docs/index.rst) and
+[Release Notes](https://github.com/epics-modules/caPutLog/blob/master/docs/releasenotes.rst) files have not been updated to cover those changes. Create a Pull Request updating those documents.
+
+Optional but encouraged:
+- Build the module and run its self-tests, and check that the changes documented work as claimed.
+- Confirm [this issue comment](https://github.com/epics-modules/caPutLog/issues/21#issuecomment-1927022728) that PVA puts to IOCs running the QSRV pvAccess server from EPICS 7.0.10 get logged.
+- Build an IOC that includes QSRV2 from the PVXS module and test PVA puts to this as well.
+
+********
 
 ## *Add more work packages here, like this*
 
@@ -66,6 +96,3 @@ This task requires that you have gcc-15 installed, of course.
 * Difficulty: low
 
 Add/expand the xyz module to allow things that have never been done before.
-
-Similar work can also be performed on external modules,
-but make sure that you use conditional compilation.
