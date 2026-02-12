@@ -1,15 +1,33 @@
-Roughly prioritized TODO list of 2023 Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
+# Roughly prioritized list of Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
-You can find the published Doxygen output from the EPICS 7.0.8 release [here](https://epics.anl.gov/base/R7-0/8-docs/doxygen/index.html).
+You can find the Doxygen output from the EPICS 7.0.10 release
+[here](https://epics.anl.gov/base/R7-0/10-docs/doxygen/files.html).
+The EPICS release process subsequently passes that output through Sphinx,
+to generate the API Documentation that for the EPICS 7.0.10 release was
+published [here](https://docs.epics-controls.org/projects/base/en/b7.0.10/)
+in the "C++ Headers" section.
 
-Many of the headers in Base already have annotations, which can be good examples to follow if you're not sure how to do something.
-If you find a file marked as "Done" below which still needs work, please un-check it here an add a note that it's incomplete.
-There are also files which don't appear in this list which might be worth working on, if unsure about them please ask.
+Many of the headers in Base already have annotations, which can be good
+examples to follow if you're not sure how to format something.
+If you find a file marked as "Done" below which still needs work,
+please un-check it here an add a note that it's incomplete.
+There are other header files that don't appear in this list which might be
+worth working on, if unsure about them please ask.
 
-Some header files come in different versions that are specific to a particular OS (in subdirectories under `modules/libcom/src/osi/os`), or to a particular compiler (in subdirectories under `modules/libcom/src/osi/compiler`). Doxygen only extracts annotations from the files that were installed in the top-level include directory tree for the host OS and compiler used. For now we've been concentrating on the Linux and GCC versions, but if you're using a different compiler or OS you can annotate those one as well (the Linux/GCC version might already have been done, so copy the annotation comments from there if they exist).
+Some header files come in different versions that are specific to a particular OS
+(in subdirectories under `modules/libcom/src/osi/os`),
+or to a particular compiler
+(in subdirectories under `modules/libcom/src/osi/compiler`).
+Doxygen only extracts annotations from the files that were installed in the
+top-level include directory tree for the host OS and compiler used.
+For now we've been concentrating on the Linux and GCC versions,
+but if you're using a different compiler or OS you can annotate those one as well
+(the Linux/GCC version might already have been done, so copy any appropriate
+annotation comments from there if they exist before writing new ones).
 
-Please edit this Wiki page to "claim" a file by adding your @name to it in the appropriate list below, then once you've finished you can add a link to your PR as well. The check-box will be marked as completed after your PR has been merged.
-
+Please edit this Wiki page to "claim" a file by adding your name to it in the appropriate list below,
+then once you've finished you can add a link to your PR as well.
+The check-box will be marked as completed after your PR has been merged.
 
 ***
 
@@ -19,23 +37,52 @@ These steps should be sufficient to get started, assuming you have all the neces
 
 ```
 $ git clone git@github.com:epics-base/epics-base.git base-7.0
-...
+…
 $ cd base-7.0
 $ make inc
 $ cd documentation
-$ make
+$ make doxygen
 ```
-The `make inc` command performs the minimal necessary build steps to install the header files and generate and install the HTML files that Doxygen depends on or will link to. Running `make` in the `documentation` directory runs Doxygen against the header files in the `include` directories and generates output files in an `html` directory inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
+The `make inc` command performs the minimal necessary build steps to install the header
+files and generate and install some HTML files that Doxygen depends on or will link to.
+Running `make doxygen` in the `documentation` directory runs Doxygen against the header
+files in the `include` directories and generates output files in an `html` directory
+inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
 
-Some of these APIs were documented in the old [Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html), looking for the header filename or routine names on the [Index page](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/indexname.html) is a quick way to find out.
+Some of these APIs were documented in the old
+[Application Developers Guide](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/AppDevGuide.html),
+looking for the header filename or routine names on the
+[Index page](https://epics.anl.gov/base/R3-16/2-docs/AppDevGuide/indexname.html)
+is a quick way to find out.
 
-Add your annotations by editing the header files in their original source directory and not in the `include` install directories — if you find yourself trying to edit a read-only file you're editing the installed copy, not the original. To look at the results, run `make inc` in the nearest parent of your source directory that contains an `O.Common` subdirectory, then go up to the `documentation` directory again and run `make` there to re-run Doxygen.
+Add your annotations by editing the header files in their original source directory,
+not in the `include` install directories.
+If you find yourself trying to edit a read-only file you are editing the installed copy,
+not the original.
+To look at the results, run `make inc` in the nearest parent of your source directory
+that contains an `O.Common` subdirectory,
+then go up to the `documentation` directory again and run `make doxygen` there.
 
-If you don't have experience using GitHub to create a Pull Request, ask other participants if they can help you.
+Once you're happy the Doxygen output from your additions to a header file,
+you should also add the filename (omitting the path and `.h` extension) to the
+`documentation/Makefile.headers` file. This will tell Sphinx to publish the
+Doxygen generated from that header.
+
+When you create an epics-base Rull Request or push additional commits to it,
+the full publication chain will be run automatically, including the Sphinx
+processing, as one of the Continuous Integration checks that all epics-base PRs
+trigger. You can view the result by clicking on the link labelled
+"docs/readthedocs.org:epics-base" within the CI checks area of your PR page:
+
+<img width="864" height="198" alt="image" src="https://github.com/user-attachments/assets/0b876641-5cce-4eca-b62e-052219a014bd" />
+
+
+If you don't have experience using GitHub to create Pull Requests,
+ask other Codeathon participants if they would help you.
 
 ***
 
-The files listed below are for common public APIs that do not yet have Doxygen annotations.
+The unchecked files listed below are for the public APIs that do not yet have Doxygen annotations.
 
 ## `modules/libcom/src/*`
 
@@ -55,7 +102,8 @@ The files listed below are for common public APIs that do not yet have Doxygen a
 
 ## `modules/ca/src/client`
 
-These APIs are documented in the Channel Access Reference Manual (`html/CAref.html` in your Base tree after the `make inc` step above).
+These APIs are documented in the Channel Access Reference Manual
+(`html/CAref.html` in your Base tree after the `make inc` step above).
 
 - [x] addrList.h - Martin Stegler
 - [x] cadef.h - Martin Stegler
@@ -112,7 +160,8 @@ These APIs are documented in the Channel Access Reference Manual (`html/CAref.ht
 
 ## Do not annotate
 
-The headers listed below are for internal use, or are less common APIs that may be deprecated.
+The headers listed below are for internal use,
+or are less common APIs that may be deprecated.
 
 ### `modules/libcom/RTEMS`
 
