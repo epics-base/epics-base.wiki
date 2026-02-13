@@ -1,4 +1,4 @@
-# Roughly prioritized list of Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
+# Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
 You can find the Doxygen output from the EPICS 7.0.10 release
 [here](https://epics.anl.gov/base/R7-0/10-docs/doxygen/files.html).
@@ -76,133 +76,11 @@ trigger. You can view the result by clicking on the link labelled
 
 <img width="864" height="198" alt="image" src="https://github.com/user-attachments/assets/0b876641-5cce-4eca-b62e-052219a014bd" />
 
-
 If you don't have experience using GitHub to create Pull Requests,
-ask other Codeathon participants if they would help you.
+ask other Codeathon participants who do for help.
 
 ***
 
-The unchecked files listed below are for the public APIs that do not yet have Doxygen annotations.
+## Header Files to Annotate
 
-## `modules/libcom/src/*`
-
-- [x] asLib.h - Martin Stegler
-- [x] epicsConvert.h - Martin Stegler
-- [x] epicsEndian.h - Martin Stegler
-- [x] epicsFindSymbol.h - Martin Stegler
-- [x] epicsInterrupt.h - Martin Stegler
-- [x] epicsTimer.h - Martin Stegler
-- [x] errMdef.h - Martin Stegler
-- [x] errSymTbl.h - Martin Stegler
-- [x] generalTimeSup.h - Martin Stegler
-- [x] gpHash.h - Martin Stegler
-- [x] iocLog.h - Martin Stegler
-- [x] taskwd.h - Martin Stegler
-
-
-## `modules/ca/src/client`
-
-These APIs are documented in the Channel Access Reference Manual
-(`html/CAref.html` in your Base tree after the `make inc` step above).
-
-- [x] addrList.h - Martin Stegler
-- [x] cadef.h - Martin Stegler
-- [x] caerr.h - Martin Stegler
-- [x] caeventmask.h - Martin Stegler
-- [x] db_access.h - Martin Stegler
-
-
-## `modules/database/src/ioc/*`
-
-- [x] callback.h - Martin Stegler
-- [x] dbAccess.h - Klemen Vodopivec
-- [x] dbAccessDefs.h - Klemen Vodopivec
-- [x] dbAddr.h - Klemen Vodopivec
-- [x] dbBase.h - Klemen Vodopivec
-- [x] dbEvent.h - Klemen Vodopivec
-- [x] dbExtractArray.h - Klemen Vodopivec
-- [x] dbLoadTemplate.h - Klemen Vodopivec
-- [x] dbLock.h - Klemen Vodopivec
-- [x] dbNotify.h - Klemen Vodopivec
-- [x] dbScan.h - Klemen Vodopivec
-- [ ] dbServer.h
-- [ ] dbStaticLib.h
-- [ ] db_access_routines.h
-- [ ] db_convert.h
-- [ ] db_field_log.h
-- [ ] guigroup.h
-- [ ] iocInit.h
-- [ ] link.h
-- [ ] recGbl.h
-- [ ] recSup.h
-- [ ] special.h
-
-## Lower priority `modules/database/src/ioc/*`
-
-- [ ] cvtTable.h
-- [ ] dbBkpt.h
-- [ ] dbCa.h
-- [ ] dbCaTest.h
-- [ ] dbConstLink.h
-- [ ] dbConvertFast.h
-- [ ] dbConvert.h
-- [ ] dbConvertJSON.h
-- [ ] dbDbLink.h
-- [ ] dbFldTypes.h
-- [ ] dbJLink.h
-- [ ] registryCommon.h
-- [ ] registryDeviceSupport.h
-- [ ] registryDriverSupport.h
-- [ ] registryFunction.h
-- [ ] registry.h
-- [ ] registryJLinks.h
-- [ ] rsrv.h
-
-## Do not annotate
-
-The headers listed below are for internal use,
-or are less common APIs that may be deprecated.
-
-### `modules/libcom/RTEMS`
-
-- [ ] epicsMemFs.h
-- [ ] epicsNtp.h
-- [ ] epicsRtemsInitHooks.h
-
-### `modules/libcom/src/*`
-
-- [ ] epicsSingleton.h
-- [ ] epicsThreadPool.h
-- [ ] fdManager.h
-- [ ] fdmgr.h
-- [ ] libComRegister.h
-- [ ] locationException.h
-- [ ] osiClockTime.h
-- [ ] osiPoolStatus.h
-- [ ] osiWireFormat.h
-- [ ] resourceLib.h
-- [ ] tsDLList.h
-- [ ] tsFreeList.h
-- [ ] tsMinMax.h
-- [ ] tsSLList.h
-
-### `modules/ca/src/client`
-
-- [ ] caDiagnostics.h
-- [ ] caProto.h
-- [ ] caVersion.h
-- [ ] cacIO.h
-- [ ] net_convert.h
-
-### `modules/database/src/ioc/*`
-
-- [ ] asCa.h
-- [ ] asDbLib.h
-- [ ] asIocRegister.h
-- [ ] dbIocRegister.h
-- [ ] dbStaticIocRegister.h
-- [ ] dbtoolsIocRegister.h
-- [ ] iocshRegisterCommon.h
-- [ ] miscIocRegister.h
-- [ ] registryIocRegister.h
-- [ ] registryRecordType.h
+*This list is currently being updated*
