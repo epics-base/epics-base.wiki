@@ -89,6 +89,20 @@ Optional but encouraged:
 
 ********
 
+## Investigate Codacy Unused Code issues
+
+* Added by: @anjohnson
+* Claimed by: …
+* Difficulty: low
+
+[This page](https://app.codacy.com/gh/epics-base/epics-base/issues/current?languages=C%2CCPP&categories=UnusedCode)
+is a report from Codacy about C and C++ code in EPICS Base that may be superfluous.
+The task is to investigate these individual reports (don't believe everything that it says), and create one or more
+pull requests to remove any code that isn't actually needed.
+Please look for and run any self-tests that relate to any code you remove, to confirm that it isn't needed.
+
+********
+
 ## *Add more work packages here, like this*
 
 * Added by: @me
