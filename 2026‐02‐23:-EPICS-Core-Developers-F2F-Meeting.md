@@ -24,7 +24,7 @@ For accommodation, logistics and local contact details see the 2026 EPICS Codeat
   (e.g. VxWorks & RTEMS support, SPVA, OS & compiler versions etc.).
 * Andrew Johnson: Review of Codeathon projects, edit descriptions, add more information etc.
 * Preventing release delays.
-* Timo Korhonen: Documentation topics – restructuring, projects for that.
+* Timo Korhonen: Documentation topics – restructuring, projects for that. (e.g., App Devel Guide port status, see [here](https://drive.google.com/file/d/1lNJtOS5OtmcdutPhPC9MvGO-lJOmTD13/view?usp=sharing).)
 
 * Joint session with CSS/Phoebus:
   + Changing PVA API bundle.
