@@ -23,3 +23,10 @@ For accommodation, logistics and local contact details see the 2026 EPICS Codeat
 * Pierrick Hanlet: Survey responses, questions for future follow-up questions directed at specific core topics
   (e.g. VxWorks & RTEMS support, SPVA, OS & compiler versions etc.).
 * Andrew Johnson: Review of Codeathon projects, edit descriptions, add more information etc.
+* Preventing release delays.
+* Timo Korhonen: Documentation topics – restructuring, projects for that.
+
+* Joint session with CSS/Phoebus:
+  + Changing PVA API bundle.
+  + See [CSS/Phoebus list](https://github.com/ControlSystemStudio/phoebus-codeathon/tree/master/discussion-topics)
+  + Ansible Galaxy collections, namespaces reserved.
