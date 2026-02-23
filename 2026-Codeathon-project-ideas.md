@@ -57,6 +57,19 @@ Create [Language Server](https://microsoft.github.io/language-server-protocol/)s
 
 ********
 
+## Add/Update CI-Scripts for modules
+
+* Added by Core Group
+* Difficulty: low-medium
+
+Check the EPICS module repositories in the [epics-modules organization](https://github.com/epics-modules) for modules with no CI script integration, or with broken or outdated configurations. Using the instructions in the EPICS [CI-Scripts module](https://github.com/epics-base/ci-scripts) to add CI configuration files to the module. At GitHub you will have work in the main branch and enable the Actions process for it to run the scripts.
+
+How to Claim: Add the module(s) you are working on to this list:
+
+- 
+
+********
+
 ## Check C23 (gcc-15) compatibility of modules
 
 * Added by @dirk-zimoch
