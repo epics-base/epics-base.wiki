@@ -13,7 +13,7 @@ Check the existing discussions and when there was last any activity to judge whe
 
 ## Bugs labelled 'Codeathon'
 
-* [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
+* [EPICS Base](https://github.com/epics-base/epics-base/issues?q=is%3Aissue%20state%3Aopen%20label%3ACodeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
 * [EPICS Archiver Appliance](https://github.com/archiver-appliance/epicsarchiverap/labels/Codeathon)
 
