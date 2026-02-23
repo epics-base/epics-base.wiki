@@ -40,6 +40,33 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 * Difficulty: medium-low
 * Claiming: Edit this wiki page, add the record type and your name/handle to the list below:
 
+The following records have PRs adding tests:
+- calcout: https://github.com/epics-base/epics-base/pull/659
+- stringout: https://github.com/epics-base/epics-base/pull/658
+
+The following records do not appear to have tests in EPICS base:
+- aai
+- aao
+- ao
+- aSub
+- calc
+- event
+- fanout
+- histogram
+- int64in
+- int64out
+- longin
+- lsi
+- lso
+- mbbi
+- mbbo
+- permissive
+- sel
+- state
+- stringin
+- subArray
+- waveform
+
 0. xxRecord your-name
 
 The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
