@@ -4,6 +4,7 @@
 **Attendees**: EPICS C/C++ Core Developers; CS/Studio Java Developers.  
 **Location**: [Diamond Light Source](http://www.diamond.ac.uk/Home.html), Harwell Campus, Oxfordshire, England.  
 **Registration**: Required for site access.
+
 **Minutes**: https://docs.google.com/document/d/1vI5RS1DBHLFPixK2N4kwLe0Ntw0DeMJ2n7hJV3eyfyQ/edit?usp=sharing 
 
 -----
