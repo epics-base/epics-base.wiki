@@ -132,7 +132,7 @@ Optional but encouraged:
 ## Investigate Codacy Unused Code issues
 
 * Added by: @anjohnson
-* Claimed by: …
+* Claimed by: @hanlet
 * Difficulty: low
 
 [This page](https://app.codacy.com/gh/epics-base/epics-base/issues/current?languages=C%2CCPP&categories=UnusedCode)
