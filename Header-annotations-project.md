@@ -70,7 +70,7 @@ The `make inc` command performs the minimal necessary build steps to install the
 files and generate and install some HTML files that Doxygen depends on or will link to.
 Running `make doxygen` in the `documentation` directory runs Doxygen against the header
 files in the `include` directories and generates output files in an `html` directory
-inside your `documentation/O.$(EPICS_HOST_ARCH)' build directory.
+inside your `documentation/O.$(EPICS_HOST_ARCH)` build directory.
 In a browser File :: Open dialog, bring up `files.html` inside that `html` directory to
 quickly navigate to a specific header's annotations.
 
