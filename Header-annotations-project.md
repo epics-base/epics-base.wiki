@@ -138,7 +138,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbFldTypes.h
 - [ ] dbJLink.h
 - [ ] dbLoadTemplate.h
-- [ ] dbLock.h
+- [ ] dbLock.h @ReBarsotti-HZB
 - [ ] dbNotify.h
 - [ ] dbScan.h
 - [ ] dbServer.h
