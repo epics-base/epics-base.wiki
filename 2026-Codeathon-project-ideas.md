@@ -38,7 +38,7 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 ## Create tests for functionality of the Base record types and device support
 * Added by: @anjohnson
 * Difficulty: medium-low
-* Claiming: Edit this wiki page, add the record type and your name/handle to the list below:
+* Claiming: Edit this wiki page, add your name/handle to the record type in the list below:
 
 The following records have PRs adding tests:
 - calcout: https://github.com/epics-base/epics-base/pull/659
