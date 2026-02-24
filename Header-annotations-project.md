@@ -145,7 +145,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbStaticLib.h
 - [ ] db_field_log.h
 - [ ] guigroup.h
-- [ ] iocInit.h
+- [ ] iocInit.h @ReBarsotti-HZB
 - [ ] link.h
 - [ ] recGbl.h
 - [ ] recSup.h
