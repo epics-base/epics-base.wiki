@@ -114,7 +114,7 @@ This task requires that you have gcc-15 installed, of course.
 ## Prepare to Release the caPutLog module
 
 * Added by: @anjohnson
-* Claimed by: …
+* Claimed by: Latif Kabir
 * Difficulty: low
 
 [Several commits](https://github.com/epics-modules/caPutLog/compare/R4.1...master) have been merged into the
