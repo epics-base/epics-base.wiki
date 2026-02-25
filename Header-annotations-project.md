@@ -128,7 +128,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 ### `modules/database/src/ioc/*`
 
 - [ ] dbAccess.h @irierr https://github.com/epics-base/epics-base/pull/797
-- [ ] dbAccessDefs.h
+- [ ] dbAccessDefs.h @ronaldomercado
 - [ ] dbAddr.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/800
 - [ ] dbBase.h
 - [ ] dbConvertFast.h
