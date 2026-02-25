@@ -79,7 +79,7 @@ and soft device support included. Some do have tests, although they might only c
 Create [Language Server](https://microsoft.github.io/language-server-protocol/)s for some of the Domain Specific Languages (DSLs) of the EPICS world.  The most useful, and most difficult, being the DB/DBD language.  Other possibilities include IOCsh or ACF.  The Language Server Protocol (LSP) is an editor agnostic means for UIs to be made aware of language specific context.  Supported by [many](https://microsoft.github.io/language-server-protocol/implementors/tools/) programming IDEs and advanced editors.
 
 * Added by: @mdavidsaver
-* Claimed by: @SourabhHalli @AlexanderWells-diamond 
+* Claimed by: @AlexanderWells-diamond 
 * Difficulty: high
 
 ********
