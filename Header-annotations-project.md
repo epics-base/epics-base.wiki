@@ -130,7 +130,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbAccess.h @irierr https://github.com/epics-base/epics-base/pull/797
 - [ ] dbAccessDefs.h @ronaldomercado https://github.com/epics-base/epics-base/pull/811
 - [ ] dbAddr.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/800
-- [ ] dbBase.h @ronaldomercado
+- [ ] dbBase.h @ronaldomercado https://github.com/epics-base/epics-base/pull/815
 - [ ] dbConvertFast.h
 - [ ] dbConvert.h
 - [ ] dbEvent.h
