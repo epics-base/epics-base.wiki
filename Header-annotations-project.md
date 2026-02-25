@@ -135,7 +135,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbConvert.h
 - [ ] dbEvent.h
 - [ ] dbExtractArray.h
-- [ ] dbFldTypes.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/807
+- [ ] dbFldTypes.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/809
 - [ ] dbJLink.h
 - [ ] dbLoadTemplate.h
 - [ ] dbLock.h @ReBarsotti-HZB
