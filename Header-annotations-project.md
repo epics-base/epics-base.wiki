@@ -143,7 +143,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbScan.h
 - [ ] dbServer.h - already annotated(?)
 - [ ] dbStaticLib.h
-- [ ] db_field_log.h
+- [ ] db_field_log.h @ReBarsotti-HZB
 - [ ] guigroup.h
 - [ ] iocInit.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/804
 - [ ] link.h
