@@ -125,9 +125,9 @@ A Public Bus service is available between The Bear and Diamond.
 | Time         | Activity                                                   | Parallel activity |
 | ------------ | ---------------------------------------------------------- | ----------------- |
 | 9:30 onwards | Coding                                                     |                   |
-|              | Group Photo                                                |                   |
 |              | Lunch Break                                                |                   |
 | Afternoon    | Coding                                                     |                   |
+| 15:00        | Group photo before afternoon coffee break                  |                   |
 | 18:00        | Transfer from Diamond House to workshop dinner             |                   |
 |              | for participants staying at The Bear                       |                   |
 | 18:30        | Workshop dinner at the Eynston Arms                        |                   |
