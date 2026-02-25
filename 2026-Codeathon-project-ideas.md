@@ -100,7 +100,7 @@ How to Claim: Add the module(s) you are working on to this list:
 ## Check C23 (gcc-15) compatibility of modules
 
 * Added by @dirk-zimoch
-* Claimed by: @SourabhHalli
+* Claimed by:
 * Difficulty: medium
 
 With gcc-15, several EPICS modules fail to compile, because gcc switched from C17 to the C23 standard which has stricter type checks for function pointers. In particular device support tables and maybe record support tables and callback functions may now cause compiler errors where earlier compiler versions issued just warnings. Other obsolete C coding style may cause errors as well, such as functions without prototypes.
