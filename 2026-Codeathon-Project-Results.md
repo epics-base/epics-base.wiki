@@ -49,6 +49,16 @@ This project is based on the Tree Sitter written by Remi Nicole, found here: htt
 
 The Language Server can be found here: https://github.com/AlexanderWells-diamond/epics_language_server_cmd/
 
+### Project: Add support for destructible drivers to Area Detector
+
+Name, Lab: Jure Varlec, Cosylab
+
+Status: Support was added to the `asynNDArrayDriver`, `NDPluginDriver`, and `ADGenICam` base classes. The functionality is opt-in, so that drivers can be upgraded gradually. This was done for `NDPluginROI` and `ADAravis`. Instructions on how to write a destructible driver were added to the documentation.
+
+Pull requests:
+  - https://github.com/areaDetector/ADCore/pull/572
+  - https://github.com/areaDetector/ADGenICam/pull/49
+  - https://github.com/areaDetector/ADAravis/pull/39
 
 ## EPICS Core Documentation
 
