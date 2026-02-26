@@ -1,4 +1,5 @@
-[RTEMS Installation on epics-docs](https://docs.epics-controls.org/en/latest/getting-started/installation-rtems.html)
+This page is historical, see [RTEMS Installation on epics-docs](https://docs.epics-controls.org/en/latest/getting-started/installation-rtems.html)
+
 # What is being done in terms of RTEMS:
 
 ## First day 7.3.2023
