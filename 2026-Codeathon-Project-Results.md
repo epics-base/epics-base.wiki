@@ -22,6 +22,15 @@ Name, Lab:
 
 Status:
 
+### Project: Add AFTC to bi record
+
+Name, Lab: Edmund Blomley, KIT
+
+Status:
+- Issue: https://github.com/epics-base/epics-base/issues/573
+- PR: https://github.com/epics-base/epics-base/pull/817
+
+
 ### Issue #489, caget quits without results if one or more PVs don't exist
 
 Marcio Donadio, SLAC
@@ -86,7 +95,13 @@ Status: Open PRs:
 - https://github.com/epics-base/epics-base/pull/808
 - https://github.com/epics-base/epics-base/pull/814
 
+Closed PRs:
+- https://github.com/epics-base/epics-base/pull/798
+
 ### Project: Bugs labelled 'Codeathon'
+
+Name, Lab: Edmund Blomley, KIT
+
 
 Name, Lab: Ronaldo Mercado, Diamond
 
