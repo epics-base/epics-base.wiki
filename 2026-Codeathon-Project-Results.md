@@ -61,6 +61,13 @@ Status: Open PRs:
 - https://github.com/epics-base/epics-base/pull/808
 - https://github.com/epics-base/epics-base/pull/814
 
+### Project: Bugs labelled 'Codeathon'
+
+Name, Lab: Ronaldo Mercado, Diamond
+
+Status: Open PRs:
+- https://github.com/epics-base/epics-base/pull/806 to address bug #791 https://github.com/epics-base/epics-base/issues/791
+
 ## CSS/Phoebus Bugs and Development
 
 ### Project: core-pva add support for DBE_MASK
