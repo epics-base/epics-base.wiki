@@ -115,6 +115,17 @@ Name, Lab: Sky Brewer
 
 Status: Merged
 
+### Project: Turn on sonarcloud for all projects
+
+Added to phoebus 
+https://sonarcloud.io/project/overview?id=ControlSystemStudio_phoebus 
+
+Added to olog
+https://sonarcloud.io/project/overview?id=Olog_phoebus-olog
+
+Name, Lab: Sky Brewer
+
+Status: Merged
 
 
 ## CSS/Phoebus Documentation
