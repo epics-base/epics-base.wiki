@@ -35,11 +35,11 @@ Status:
 
 ## CSS/Phoebus Bugs and Development
 
-### Project:
+### Project: core-pva add support for DBE_MASK
 
-Name, Lab: 
+Name, Lab: Sky Brewer
 
-Status:
+Status: Submitted PR
 
 
 
