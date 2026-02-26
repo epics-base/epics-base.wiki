@@ -69,7 +69,7 @@ Pull requests:
 
 ### Project: Prepare to Release the caPutLog module
 
-Name, Lab: Latif Kabir, Brookhaven National Lab (EIC)
+Name, Lab: Latif Kabir, Brookhaven National Lab (EIC) and P. Hanlet, Fermilab 
 
 Status: Performed self-tests and ensured it passed. Verified that the current version works for PV Access put operations for IOCs using both QSRV and QSRV2 (PVXS ) staring from EPICS 7.0.7. Updated documentation and release notes to prepare for a new release R4-2 after following the instructions [here](https://github.com/epics-base/epics-base/wiki/2026-Codeathon-project-ideas#prepare-to-release-the-caputlog-module).
 
