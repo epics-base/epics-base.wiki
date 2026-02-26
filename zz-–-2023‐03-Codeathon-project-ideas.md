@@ -1,6 +1,6 @@
 # Codeathon Project Ideas
 
-A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
+A collection of projects and development ideas for the 2023 EPICS Codeathon. They are not presented in any particular order.
 
 ## Review Recent Pull Requests
 
