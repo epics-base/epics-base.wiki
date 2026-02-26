@@ -65,11 +65,19 @@ Status: Open PRs:
 
 ### Project: core-pva add support for DBE_MASK
 
-Name, Lab: Sky Brewer
+Should mean that the Archiver Appliance will then support the ADEL field when using pvAccess. As well as the Alarm server can support only receiving alarm updates, rather than every event when using pvAccess.
+
+https://github.com/ControlSystemStudio/phoebus/pull/3710 
+
+Name, Lab: Sky Brewer, ESS
 
 Status: Submitted PR
 
 ### Project: Add formatting and linting to recsync-rs
+
+Follows standard linting and formatting for rust/python projects.
+
+https://github.com/ChannelFinder/recsync-rs/pull/7 
 
 Name, Lab: Sky Brewer
 
