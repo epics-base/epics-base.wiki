@@ -41,6 +41,12 @@ Name, Lab: Sky Brewer
 
 Status: Submitted PR
 
+### Project: Add formatting and linting to recsync-rs
+
+Name, Lab: Sky Brewer
+
+Status: Merged
+
 
 
 ## CSS/Phoebus Documentation
