@@ -22,6 +22,14 @@ Name, Lab:
 
 Status:
 
+### Issue #489, caget quits without results if one or more PVs don't exist
+
+Marcio Donadio, SLAC
+
+Status: this is a continuation of the work started in Codeathon 2024. My approach was to have multiple threads reading PVs and printing the results (disconnected or returned value from IOC) to accelerate the run time of caget, instead of waiting `timeout * numbers of disconnected PVs`. After two days of development and discussions with experts, we decided that the best approach would be to use ca callbacks instead of multiple threads with an epicsQueueMessage.
+
+I restarted the development from scratch, and couldn't finish it during Codeathon 2026. 
+
 ### Project: EPICS Language Server
 
 Name, Lab: Alex Wells, Diamond Light Source
