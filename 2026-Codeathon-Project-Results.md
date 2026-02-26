@@ -14,6 +14,8 @@ Status: Presenting how to pick and work on projects, technical advice etc.
 
 
 
+***
+
 ## EPICS Core Bugs and Development
 
 ### Project:
@@ -59,6 +61,9 @@ Pull requests:
   - https://github.com/areaDetector/ADCore/pull/572
   - https://github.com/areaDetector/ADGenICam/pull/49
   - https://github.com/areaDetector/ADAravis/pull/39
+
+
+***
 
 ## EPICS Core Documentation
 
@@ -123,6 +128,9 @@ Name, Lab: Ronaldo Mercado, Diamond
 Status: Open PRs:
 - https://github.com/epics-base/epics-base/pull/806 to address bug #791 https://github.com/epics-base/epics-base/issues/791
 
+
+***
+
 ## CSS/Phoebus Bugs and Development
 
 ### Project: core-pva add support for DBE_MASK
@@ -157,6 +165,8 @@ Name, Lab: Sky Brewer
 
 Status: Merged
 
+
+***
 
 ## CSS/Phoebus Documentation
 
