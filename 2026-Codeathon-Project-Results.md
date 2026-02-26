@@ -43,13 +43,23 @@ The Language Server can be found here: https://github.com/AlexanderWells-diamond
 
 ## EPICS Core Documentation
 
-### Project:
+### Project: establish a consensus for migrating EPICS core's documentation into the `epics-base` repository
 
-Name, Lab: 
+- Create a new documentation team in the `epics-base` GitHub organization
+- Create a [`CODEOWNERS` file](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) so that the documentation is automatically notified on documentation-related pull requests
+- Make it so that pull requests that are only documentation-related have a shorter review process
 
-Status:
+Name, Lab: Rémi NICOLE (CEA)
 
+Status: Verbal consensus with the core team on how to proceed, and an open pull request for the `CODEOWNERS` file here: https://github.com/epics-base/epics-base/pull/810
 
+### Project: fix building the epics-base documentation with a recent version of Doxygen
+
+Name, Lab: Edmund Blomley (KIT), Rémi NICOLE (CEA)
+
+Status: Open PRs:
+- https://github.com/epics-base/epics-base/pull/808
+- https://github.com/epics-base/epics-base/pull/814
 
 ## CSS/Phoebus Bugs and Development
 
