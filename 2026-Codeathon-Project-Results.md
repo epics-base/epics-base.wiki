@@ -69,9 +69,23 @@ Status: Merged
 
 ## CSS/Phoebus Documentation
 
-### Project:
+### Project: Establish common user roles and articles for ChannelFinder, Olog, Alarm services, and Archiver Appliance
 
-Name, Lab: 
+Name, Lab: Everyone on the Phoebus table!
 
-Status:
+Status: A list of common roles, and a list of wanted documentation articles for them can be found here: 
+https://docs.google.com/document/d/10oipk7mUnPIMryraRGQpPgFCsdGvfIuPCNlf4ueU-sc/edit?usp=sharing
 
+### Project: Creating a Sphinx template for Phoebus projects
+
+The goal was to create a Sphinx documentation project that Phoebus developers can integrate into their own project, with an already existing architecture with roles, and article types, common Sphinx configurations and extensions, etc.
+
+Name, Lab: Rémi NICOLE (CEA)
+
+Status: the template and its instructions can be found here: https://github.com/ControlSystemStudio/phoebus-codeathon/tree/master/documentation-tasks/template
+
+### Project: Migrate Olog's documentation to the new structure
+
+Name, Lab: Rémi NICOLE (CEA), Georg Weiss (ESS)
+
+Status: the new documentation structure has been merged, and the results can be seen here: https://olog.readthedocs.io/en/latest/
