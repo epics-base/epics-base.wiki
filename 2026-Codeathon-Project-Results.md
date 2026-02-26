@@ -100,16 +100,13 @@ Closed PRs:
 
 ### Project: Improve database records documentation
 
-Name, Lab: Edmund Blomley (KIT)
+Name, Lab: Edmund Blomley, KIT
 
 Status:
 - Issue: https://github.com/epics-docs/epics-docs/issues/142
 - PR: https://github.com/epics-docs/epics-docs/pull/171
 
 ### Project: Bugs labelled 'Codeathon'
-
-Name, Lab: Edmund Blomley, KIT
-
 
 Name, Lab: Ronaldo Mercado, Diamond
 
