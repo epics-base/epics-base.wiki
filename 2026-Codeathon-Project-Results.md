@@ -51,19 +51,23 @@ Status: Performed self-tests and ensured it passed. Verified that the current ve
 
 Open PR: https://github.com/epics-modules/caPutLog/pull/52
 
-### Project: Add Doxygen annotations to C/C++ header files
+### Project: [Add Doxygen annotations to C/C++ header files](https://github.com/epics-base/epics-base/wiki/Header-annotations-project)
 
 Name, Lab: Ronaldo Mercado (Diamond) , Rebecca Barsoti (HZB), Irie Rialton (STFC)
 
 Open pull requests:
 [797](https://github.com/epics-base/epics-base/pull/797)
+
 [811](https://github.com/epics-base/epics-base/pull/811)
+
 [800](https://github.com/epics-base/epics-base/pull/800)
+
 [815](https://github.com/epics-base/epics-base/pull/815)
+
 [809](https://github.com/epics-base/epics-base/pull/809)
+
 [804](https://github.com/epics-base/epics-base/pull/804)
  
-
 ### Project: establish a consensus for migrating EPICS core's documentation into the `epics-base` repository
 
 - Create a new documentation team in the `epics-base` GitHub organization
