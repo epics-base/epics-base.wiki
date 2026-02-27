@@ -171,6 +171,14 @@ Name, Lab: Sky Brewer
 Status: Merged
 
 
+### Project: Fix swagger ui for ChannelFinderService
+
+https://github.com/ChannelFinder/ChannelFinderService/pull/203
+
+Name, Lab: Sky Brewer
+
+Status: Merged
+
 ### Project: Analytics Graphing and Heatmapping
 
 Name, Lab: Evan Daykin, FRIB
