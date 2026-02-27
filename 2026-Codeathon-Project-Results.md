@@ -87,7 +87,7 @@ Status: Under development, still potential deadlock.
 
 https://github.com/epics-base/epics-base/pull/803
 
-### Project: PVXS Driver for EPICS4.0v
+### Project: PVXS Driver for Area Detector, on EPICS7.0v
 
 Name, Lab: Famous Alele, Diamond Light Source
 
