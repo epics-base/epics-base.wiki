@@ -246,3 +246,8 @@ Name, Lab: Loic Caouen (CEA)
 Status: In progress
 
 
+### Project DOC-STRUCT-004: Improve Phoebus.org Website
+
+Name, Lab: Anna Ziegler (HZB)
+Status: 50% https://github.com/ControlSystemStudio/phoebus-codeathon/tree/master/documentation-tasks
+Updated all Links and References, Added Missing Information, Proofread and improved all Texts, Added "Quickstart Guide" in Download section
