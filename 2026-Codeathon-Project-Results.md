@@ -15,11 +15,6 @@ Status: Presenting how to pick and work on projects, technical advice etc.
 
 
 ***
-
-### Project PVXS Driver for EPICS4.0v
-
-Name: Famous Alele
-
 ## EPICS Core Bugs and Development
 
 ### Project:
