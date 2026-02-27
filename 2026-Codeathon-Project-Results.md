@@ -155,6 +155,7 @@ Status: Open PRs:
 ### Finish the work of splitting the CI setup (minimize GHA job time)
 
 Name, Lab: Ralph Lange, ITER
+           Simon Rose, ESS
 
 Status: CI is split into two stages of workflows. Stage 1 builds container images for the four Linux flavors, with EPICS Base installed. Stage 2 installs Training-VM roles into these containers, currently 3 parallel jobs: EPICS Modules, oac-tree, Phoebus & Archiver Appliance.
 Branch works, needs to be cleaned up for a proper PR.
