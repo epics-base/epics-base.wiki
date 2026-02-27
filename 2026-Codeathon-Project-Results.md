@@ -233,6 +233,11 @@ Name, Lab: Loic Caouen (CEA)
 
 Status: Merged
 
+### Project: Allow customization of Kafka topics partition count and replication factor
+
+https://github.com/ControlSystemStudio/phoebus/pull/3715
+
+Name, Lab: Georg Weiss (ESS)
 
 ***
 
