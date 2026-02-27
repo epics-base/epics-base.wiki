@@ -143,6 +143,15 @@ Please look for and run any self-tests that relate to any code you remove, to co
 
 ********
 
+## Remove Cygwin
+* Added by: @anjohnson
+* Claimed by: @hanlet
+* Difficulty: low
+
+There is no indication that Cygwin is still used.  It, and "all" references, have been removed - apart from release notes and VxWorks (which will be removed wholesale with v7.1). PR #818
+
+********
+
 ## *Add more work packages here, like this*
 
 * Added by: @me
