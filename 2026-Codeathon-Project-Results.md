@@ -190,6 +190,12 @@ Status:
   - deferred network IO on application thread
   - deferral broke test assumptions, need to fix them 
 
+### Project: Merge contribution from CSNS (Data Browser enhancements)
+
+Pull request https://github.com/ControlSystemStudio/phoebus/pull/3462 has been tested. A few quirks need attention, but works as described.
+
+Name, Lab: Georg Weiss (ESS)
+
 ***
 
 ### Project: Refactor how colors are used in Phoebus codebase
