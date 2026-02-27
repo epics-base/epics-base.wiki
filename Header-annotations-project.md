@@ -133,7 +133,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbBase.h @ronaldomercado https://github.com/epics-base/epics-base/pull/815
 - [ ] dbConvertFast.h
 - [ ] dbConvert.h
-- [ ] dbEvent.h
+- [ ] dbEvent.h - already annotated (?)
 - [ ] dbExtractArray.h @ReBarsotti-HZB (already annotated) https://github.com/epics-base/epics-base/pull/822
 - [ ] dbFldTypes.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/809
 - [ ] dbJLink.h
