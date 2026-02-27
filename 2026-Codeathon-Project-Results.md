@@ -340,7 +340,7 @@ Name, Lab: Anna Ziegler (HZB)
 
 Status: 70% https://github.com/ControlSystemStudio/phoebus-codeathon/tree/master/documentation-tasks
 
-Updated all Links and References, Added Missing Information, Proofread and improved all Texts, Added "Quickstart Guide" in Download section
+Updated all Links and References, Added Missing Information, Proofread and improved all Texts, Added "Quickstart Guide" in Download section, Added upcoming Events section, Contribute overhaul
 
 ### Project: Migrate ChannelFinder documentation to new structure
 
