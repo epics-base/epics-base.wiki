@@ -253,3 +253,9 @@ Name, Lab: Anna Ziegler (HZB)
 Status: 50% https://github.com/ControlSystemStudio/phoebus-codeathon/tree/master/documentation-tasks
 
 Updated all Links and References, Added Missing Information, Proofread and improved all Texts, Added "Quickstart Guide" in Download section
+
+### Project: Migrate ChannelFinder documentation to new structure
+
+Name, Lab: Kacper Potoczny, ELI Beamlines
+
+Status: 30%, merged old documents into new structure, and working on completing missing information.
