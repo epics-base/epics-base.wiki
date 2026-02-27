@@ -190,6 +190,12 @@ https://github.com/Olog/phoebus-olog/pull/256
 
 Name, Lab: Kunal Shroff
 
+### Project: Test the PR "Make the alarm logging and the alarm config logging services more resilient"
+
+Name, Lab: Loic Caouen (CEA)
+
+Status: Tested / Merged
+
 ***
 
 ## CSS/Phoebus Documentation
