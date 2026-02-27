@@ -179,6 +179,19 @@ Status:
 
 ***
 
+### Project: Add health endpoints to Phoebus Services
+
+Implemented health check endpoints for Phoebus services to improve service observability and operational monitoring. These endpoints provide standardized health status reporting to support deployment environments, container orchestration systems, and automated monitoring tools.
+
+The work ensures services can expose readiness and liveness information, improving reliability and maintainability of the Phoebus ecosystem.
+
+https://github.com/ControlSystemStudio/phoebus/pull/3714  
+https://github.com/Olog/phoebus-olog/pull/256  
+
+Name, Lab: Kunal Shroff
+
+***
+
 ## CSS/Phoebus Documentation
 
 ### Project: Establish common user roles and articles for ChannelFinder, Olog, Alarm services, and Archiver Appliance
