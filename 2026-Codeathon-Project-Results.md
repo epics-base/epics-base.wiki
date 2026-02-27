@@ -179,6 +179,8 @@ Status:
 
 ***
 
+## Phoebus Middle Layer Services
+
 ### Project: Add health endpoints to Phoebus Services
 
 Implemented health check endpoints for Phoebus services to improve service observability and operational monitoring. These endpoints provide standardized health status reporting to support deployment environments, container orchestration systems, and automated monitoring tools.
