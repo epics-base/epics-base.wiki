@@ -62,7 +62,7 @@ Pull requests:
   - https://github.com/areaDetector/ADGenICam/pull/49
   - https://github.com/areaDetector/ADAravis/pull/39
 
-### Add Configurable Alarm Messages
+### Project: Add Configurable Alarm Messages
 
 Name, Lab: Ivan Finch, ISIS / STFC
 
