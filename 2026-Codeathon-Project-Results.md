@@ -70,6 +70,13 @@ Status: Experimental code that allow INFO records to be added to record which co
 
 PR in preparation.
 
+### Project: Clean up compiler warnings reported during windows builds
+
+Status: number of warnings reduced, but many still present
+
+Freddie Akeroyd, STFC ISIS
+
+https://github.com/epics-base/epics-base/pull/805
 
 ***
 
