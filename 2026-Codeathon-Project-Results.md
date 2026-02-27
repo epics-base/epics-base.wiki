@@ -66,7 +66,7 @@ Pull requests:
 
 Name, Lab: Ivan Finch, ISIS / STFC
 
-Status: Experimental code that allow INFO records to be added to record which controls the alarm message that will appear pvAccess alarm messages for HIHI, HIGH, LOW, LOLO on an `ai` record.
+Status: Experimental code that allow INFO fields to be added to a record which then controls the pvAccess alarm message that appear. Currently works with alarm messages for HIHI, HIGH, LOW, LOLO on an `ai` record.
 
 EPICS Base PR in preparation.
 
