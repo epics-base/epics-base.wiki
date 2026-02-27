@@ -192,6 +192,22 @@ Status:
 
 ***
 
+### Project: Refactor how colors are used in Phoebus codebase
+
+Name, Lab: Urban Bobek, Cosylab
+
+Status: Started migrating the widget color service to `core/ui` and started compiling a list of all places where colors are either hard-coded or implemented in a non-standard way. This project is meant to lay the groundwork for the possibility of having the option to theme Phoebus. 
+
+Pull requests: https://github.com/ControlSystemStudio/phoebus/pull/3716
+***
+
+### Project: Migrate Olog's documentation to the new structure
+
+Name, Lab: Rémi NICOLE (CEA), Georg Weiss (ESS)
+
+Status: the new documentation structure has been merged, and the results can be seen here: https://olog.readthedocs.io/en/latest/
+
+
 ## Phoebus Middle Layer Services
 
 ### Project: Add health endpoints to Phoebus Services
