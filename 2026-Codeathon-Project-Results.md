@@ -211,8 +211,6 @@ Name, Lab: Aqeel AlShafei, ISIS Neutron and Muon Source
 
 Status: Merged
 
-Status: Merged
-
 ### Project: Turn on sonarcloud for all projects
 
 Added to phoebus 
