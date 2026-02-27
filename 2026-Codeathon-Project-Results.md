@@ -68,7 +68,9 @@ Name, Lab: Ivan Finch, ISIS / STFC
 
 Status: Experimental code that allow INFO records to be added to record which controls the alarm message that will appear pvAccess alarm messages for HIHI, HIGH, LOW, LOLO on an `ai` record.
 
-PR in preparation.
+EPICS Base PR in preparation.
+
+Related to pvxs PR: https://github.com/epics-base/pvxs/pull/153
 
 ### Project: Clean up compiler warnings reported during windows builds
 
