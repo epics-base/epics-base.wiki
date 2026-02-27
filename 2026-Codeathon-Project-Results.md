@@ -161,7 +161,15 @@ Branch works, needs to be cleaned up for a proper PR.
 
 ### Update oac-tree in preparation for the next Training (April, Saclay)
 
+Name, Lab: Ralph Lange (ITER)
+
 Status: PR reviewed by Walter VanHerck, next iteration pending.
+
+### Start using Molecule tests for the Ansible roles
+
+Name, Lab: Simon Rose (ESS)
+
+Status: A first PR shows how to do that.
 
 ***
 
