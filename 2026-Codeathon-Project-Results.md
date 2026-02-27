@@ -358,6 +358,6 @@ Status: 30%, merged old documents into new structure, and working on completing 
 
 ### Project PVXS Driver for EPICS4.0v
 
-Name, Lab: Famous Alele
+Name, Lab: Famous Alele, Diamond Light Source
 
 Status: In progress
