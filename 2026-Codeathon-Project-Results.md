@@ -80,6 +80,14 @@ Freddie Akeroyd, STFC ISIS
 
 https://github.com/epics-base/epics-base/pull/805
 
+### Project: Add TOUT (timeout) field to dbCommon
+
+Name, Lab: Dirk Zimoch, PSI
+
+Status: Under development, still potential deadlock.
+
+https://github.com/epics-base/epics-base/pull/803
+
 ***
 
 ## EPICS Core Documentation
