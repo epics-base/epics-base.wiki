@@ -229,3 +229,17 @@ Status: the template and its instructions can be found here: https://github.com/
 Name, Lab: Rémi NICOLE (CEA), Georg Weiss (ESS)
 
 Status: the new documentation structure has been merged, and the results can be seen here: https://olog.readthedocs.io/en/latest/
+
+### Project: add swagger documentation
+
+Add Swagger documentation to read_the_docs and off line documentation
+
+Olog : in progress
+
+Channel Finder : in progress
+
+Name, Lab: Loic Caouen (CEA)
+
+Status: In progress
+
+
