@@ -150,6 +150,18 @@ Name, Lab: Ronaldo Mercado, Diamond
 Status: Open PRs:
 - https://github.com/epics-base/epics-base/pull/806 to address bug #791 https://github.com/epics-base/epics-base/issues/791
 
+## Improving the Training-VM Setup
+
+### Finish the work of splitting the CI setup (minimize GHA job time)
+
+Name, Lab: Ralph Lange, ITER
+
+Status: CI is split into two stages of workflows. Stage 1 builds container images for the four Linux flavors, with EPICS Base installed. Stage 2 installs Training-VM roles into these containers, currently 3 parallel jobs: EPICS Modules, oac-tree, Phoebus & Archiver Appliance.
+Branch works, needs to be cleaned up for a proper PR.
+
+### Update oac-tree in preparation for the next Training (April, Saclay)
+
+Status: PR reviewed by Walter VanHerck, next iteration pending.
 
 ***
 
