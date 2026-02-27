@@ -270,6 +270,13 @@ Name, Lab: Rémi NICOLE (CEA), Georg Weiss (ESS)
 
 Status: the new documentation structure has been merged, and the results can be seen here: https://olog.readthedocs.io/en/latest/
 
+### Project: Improve Olog User/operator documentation
+
+Following the new Olog structure, rework the user-level information.
+
+Status: PR: https://github.com/Olog/phoebus-olog/pull/257
+
+
 ### Project: add swagger documentation
 
 Add Swagger documentation to read_the_docs and off line documentation
