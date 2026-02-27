@@ -166,6 +166,17 @@ Name, Lab: Sky Brewer
 Status: Merged
 
 
+### Project: Analytics Graphing and Heatmapping
+
+Name, Lab: Evan Daykin, FRIB
+
+Status: 
+  - Rebased on 5.0.3 
+  - fixed deadlocking
+  - created docker environment for backend
+  - deferred network IO on application thread
+  - deferral broke test assumptions, need to fix them 
+
 ***
 
 ## CSS/Phoebus Documentation
