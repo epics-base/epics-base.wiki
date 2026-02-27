@@ -137,11 +137,12 @@ A Public Bus service is available between The Bear and Diamond.
 
 ## Friday
 
-The Friday afternoon session will be short to allow participants time to travel as necessary. We could even have the wrap-up session before lunch if anyone has an early connection.
+The Friday afternoon session will be short to allow participants time to travel as necessary. We will have a wrap-up session at 11am since some people have early flight connections.
 
 | Time         | Activity      | Parallel activity |
 | ------------ | ------------- | ----------------- |
 | 9:30 onwards | Coding        |                   |
+| 11:00        | Wrap-up       |                   |
 |              | Lunch Break   |                   |
 | 14:00        | Workshop ends |                   |
 
