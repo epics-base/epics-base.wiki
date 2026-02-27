@@ -356,7 +356,7 @@ Name, Lab: Kacper Potoczny, ELI Beamlines
 Status: 30%, merged old documents into new structure, and working on completing missing information.
 
 
-### Project PVXS Driver for EPICS4.0v
+### Project: PVXS Driver for EPICS4.0v
 
 Name, Lab: Famous Alele, Diamond Light Source
 
