@@ -62,6 +62,14 @@ Pull requests:
   - https://github.com/areaDetector/ADGenICam/pull/49
   - https://github.com/areaDetector/ADAravis/pull/39
 
+### Add Configurable Alarm Messages
+
+Name, Lab: Ivan Finch, ISIS / STFC
+
+Status: Experimental code that allow INFO records to be added to record which controls the alarm message that will appear pvAccess alarm messages for HIHI, HIGH, LOW, LOLO on an `ai` record.
+
+PR in preparation.
+
 
 ***
 
