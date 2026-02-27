@@ -201,6 +201,16 @@ https://github.com/ChannelFinder/recsync-rs/pull/7
 
 Name, Lab: Sky Brewer
 
+### Project: Add pyreccaster from recsync-rs to PyPi
+
+Stabilize pyreccaster project and make it accessible from Pip.
+
+https://github.com/ChannelFinder/recsync-rs/pull/9
+
+Name, Lab: Aqeel AlShafei, ISIS Neutron and Muon Source
+
+Status: Merged
+
 Status: Merged
 
 ### Project: Turn on sonarcloud for all projects
