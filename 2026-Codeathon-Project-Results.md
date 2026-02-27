@@ -241,6 +241,13 @@ Pull requests: https://github.com/ControlSystemStudio/phoebus/pull/3716
 Name, Lab: Rémi NICOLE (CEA), Georg Weiss (ESS)
 
 Status: the new documentation structure has been merged, and the results can be seen here: https://olog.readthedocs.io/en/latest/
+***
+
+### Project: Default Email Address Preferences
+
+Name, Lab: Martin Gaughran (DLS)
+
+Status: PR has been opened: https://github.com/ControlSystemStudio/phoebus/pull/3717
 
 
 ## Phoebus Middle Layer Services
