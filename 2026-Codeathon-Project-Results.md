@@ -198,6 +198,13 @@ Name, Lab: Loic Caouen (CEA)
 
 Status: Tested / Merged
 
+### Project: Remove State topic from the delete_alarm_topics.sh script
+
+Name, Lab: Loic Caouen (CEA)
+
+Status: Merged
+
+
 ***
 
 ## CSS/Phoebus Documentation
