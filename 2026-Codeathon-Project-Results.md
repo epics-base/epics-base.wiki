@@ -94,6 +94,8 @@ Open pull requests:
 [804](https://github.com/epics-base/epics-base/pull/804)
 
 [821](https://github.com/epics-base/epics-base/pull/821)
+
+[822](https://github.com/epics-base/epics-base/pull/822)
  
 ### Project: establish a consensus for migrating EPICS core's documentation into the `epics-base` repository
 
