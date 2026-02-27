@@ -138,7 +138,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbFldTypes.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/809
 - [ ] dbJLink.h
 - [ ] dbLoadTemplate.h
-- [ ] dbLock.h @ReBarsotti-HZB
+- [ ] dbLock.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/821
 - [ ] dbNotify.h
 - [ ] dbScan.h
 - [ ] dbServer.h - already annotated(?)
