@@ -1,21 +1,11 @@
-# 2026 Codeathon Project Summary
+# 2026 Codeathon Project Results
 
-Please provide a project title, your name and affiliation, and some status about progress with links to the PR or Issue(s).
-Repeat this for each project that you have worked on during the Codeathon, under the project groupings given below.
+This page provides status about the projects worked on during the Codeathon at Diamond from February 24-27, 2026.
 
-
-## Codeathon Administration
-
-### Project: Codeathon Chair and Mentor
-
-Name, Lab: Andrew Johnson @anjohnson, Argonne
-
-Status: Presenting how to pick and work on projects, technical advice etc.
+<img width="814" height="937" alt="image" src="https://github.com/user-attachments/assets/e2152df1-d08d-4fad-9ad8-dbbfb51fd8b2" />
 
 
-
-***
-## EPICS Core Bugs and Development
+## 1. EPICS Core Bugs and Development
 
 ### Project:
 
@@ -107,7 +97,7 @@ PR: [#812](https://github.com/epics-base/epics-base/pull/812)
 
 ***
 
-## EPICS Core Documentation
+## 2. EPICS Core Documentation
 
 ### Project: Prepare to Release the caPutLog module
 
@@ -123,21 +113,21 @@ Name, Lab: Ronaldo Mercado (Diamond) , Rebecca Barsotti (HZB), Irie Rialton (STF
 
 Open pull requests:
 
-[797](https://github.com/epics-base/epics-base/pull/797)
+* [797](https://github.com/epics-base/epics-base/pull/797)
 
-[811](https://github.com/epics-base/epics-base/pull/811)
+* [811](https://github.com/epics-base/epics-base/pull/811)
 
-[800](https://github.com/epics-base/epics-base/pull/800)
+* [800](https://github.com/epics-base/epics-base/pull/800)
 
-[815](https://github.com/epics-base/epics-base/pull/815)
+* [815](https://github.com/epics-base/epics-base/pull/815)
 
-[809](https://github.com/epics-base/epics-base/pull/809)
+* [809](https://github.com/epics-base/epics-base/pull/809)
 
-[804](https://github.com/epics-base/epics-base/pull/804)
+* [804](https://github.com/epics-base/epics-base/pull/804)
 
-[821](https://github.com/epics-base/epics-base/pull/821)
+* [821](https://github.com/epics-base/epics-base/pull/821)
 
-[822](https://github.com/epics-base/epics-base/pull/822)
+* [822](https://github.com/epics-base/epics-base/pull/822)
  
 ### Project: establish a consensus for migrating EPICS core's documentation into the `epics-base` repository
 
@@ -175,7 +165,7 @@ Name, Lab: Ronaldo Mercado, Diamond
 Status: Open PRs:
 - https://github.com/epics-base/epics-base/pull/806 to address bug #791 https://github.com/epics-base/epics-base/issues/791
 
-## Improving the Training-VM Setup
+## 3. Improving the Training-VM Setup
 
 ### Finish the work of splitting the CI setup (minimize GHA job time)
 
@@ -198,7 +188,7 @@ Status: A first PR shows how to do that.
 
 ***
 
-## CSS/Phoebus Bugs and Development
+## 4. CSS/Phoebus Bugs and Development
 
 ### Project: core-pva add support for DBE_MASK
 
@@ -283,7 +273,7 @@ Name, Lab: Martin Gaughran (DLS)
 Status: PR has been opened: https://github.com/ControlSystemStudio/phoebus/pull/3717
 
 
-## Phoebus Middle Layer Services
+## 5. Phoebus Middle Layer Services
 
 ### Project: Add health endpoints to Phoebus Services
 
@@ -316,7 +306,7 @@ Name, Lab: Georg Weiss (ESS)
 
 ***
 
-## CSS/Phoebus Documentation
+## 6. CSS/Phoebus Documentation
 
 ### Project: Establish common user roles and articles for ChannelFinder, Olog, Alarm services, and Archiver Appliance
 
@@ -379,3 +369,14 @@ Status: 30%, merged old documents into new structure, and working on completing 
 Name, Lab: Famous Alele, Diamond Light Source
 
 Status: In progress
+
+
+***
+
+## 7. Codeathon Administration
+
+### Codeathon Master of Ceremonies, Technical Advisor & Mentor
+
+Name, Lab: Andrew Johnson @anjohnson, Argonne
+
+Status: Presented how to pick and work on projects, technical advice etc.
