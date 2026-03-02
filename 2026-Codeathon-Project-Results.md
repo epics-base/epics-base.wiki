@@ -7,12 +7,6 @@ This page provides status about the projects worked on during the Codeathon at D
 
 ## 1. EPICS Core Bugs and Development
 
-### Project:
-
-Name, Lab: 
-
-Status:
-
 ### Project: Add AFTC to bi record
 
 Name, Lab: Edmund Blomley, KIT
