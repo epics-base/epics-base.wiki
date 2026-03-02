@@ -96,9 +96,14 @@ Status: In progress
 ### Project: Delete Solaris target config files, code, docs and comments
 
 Name, Lab: Irie Railton, CLF \
-Status: In progress \
-Issue: [#705](https://github.com/epics-base/epics-base/issues/705)\
+Status: Making changes after reviews \
 PR: [#802](https://github.com/epics-base/epics-base/pull/802)
+
+### Project: Expose dbCreateRecord as an ioc shell command
+
+Name, Lab: Irie Railton, CLF \
+Status: Ready for re-review \
+PR: [#812](https://github.com/epics-base/epics-base/pull/812)
 
 ***
 
