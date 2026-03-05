@@ -1,9 +1,27 @@
-# 2026 Codeathon Project Results
+This page contains status reports about the projects worked on during the Codeathon at Diamond from February 24-27, 2026.
 
-This page provides status about the projects worked on during the Codeathon at Diamond from February 24-27, 2026.
+# Summary & Statistics
+
+## Attendees
 
 <img width="814" height="937" alt="image" src="https://github.com/user-attachments/assets/e2152df1-d08d-4fad-9ad8-dbbfb51fd8b2" />
 
+35 people from 18 different organizations and 9 countries registered for the Codeathon.
+
+Many Pull Requests were filed against these GitHub projects during the event, this is a rough count that is probably inaccurate:
+
+* epics-base - 20
+* epics-docs - 4
+* pvxs - 1
+* asyn - 1
+* areaDetector - 3
+* caPutLog - 1
+* CSS Phoebus - 10
+
+
+***
+
+# Specific Project Reports
 
 ## 1. EPICS Core Bugs and Development
 
