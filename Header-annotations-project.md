@@ -131,7 +131,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbAccessDefs.h @ronaldomercado https://github.com/epics-base/epics-base/pull/811
 - [ ] dbAddr.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/800
 - [ ] dbBase.h @ronaldomercado https://github.com/epics-base/epics-base/pull/815
-- [ ] dbConvertFast.h
+- [x] dbConvertFast.h
 - [ ] dbConvert.h
 - [ ] dbEvent.h - already annotated (?)
 - [ ] dbExtractArray.h @ReBarsotti-HZB (already annotated) https://github.com/epics-base/epics-base/pull/822
@@ -141,8 +141,8 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbLock.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/821
 - [ ] dbNotify.h
 - [ ] dbScan.h
-- [ ] dbServer.h - already annotated(?)
-- [ ] dbStaticLib.h
+- [x] dbServer.h
+- [x] dbStaticLib.h
 - [ ] db_field_log.h
 - [ ] guigroup.h
 - [ ] iocInit.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/804
