@@ -142,7 +142,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 - [ ] dbNotify.h
 - [ ] dbScan.h
 - [x] dbServer.h
-- [x] dbStaticLib.h
+- [x] dbStaticLib.h - Claude AI
 - [ ] db_field_log.h
 - [ ] guigroup.h
 - [ ] iocInit.h @ReBarsotti-HZB https://github.com/epics-base/epics-base/pull/804
@@ -156,6 +156,7 @@ already have Doxygen annotations in the 7.0 branch or in a PR.
 ### `modules/libcom/src/*`
 
 - [ ] registry.h
+- [x] taskwd - Claude AI
 
 ### `modules/database/src/ioc/*`
 
