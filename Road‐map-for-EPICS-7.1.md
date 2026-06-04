@@ -3,7 +3,7 @@ The format is this page could (should?) change over time.
 
 Adding something here doesn't mean you're promising to do all the development work yourself, but who does it should be a consideration for anything which will require significant development effort.
 
-See the issue #722 for a super-issue of issues.
+See issue [#722](https://github.com/epics-base/epics-base/issues/722) for a super-issue collecting work needed for 7.1
 
 Please include a point of contact for any suggestions
 
