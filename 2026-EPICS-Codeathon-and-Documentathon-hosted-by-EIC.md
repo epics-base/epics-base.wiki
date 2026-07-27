@@ -1,10 +1,8 @@
 # 2026 EPICS Codeathon and Documentathon hosted by EIC
 
-**Dates:** October 19–23, 2026
-**Location:** Brookhaven National Laboratory (BNL), Upton, NY
-[https://www.bnl.gov](https://www.bnl.gov)
-
-> **Registration and the official event website are coming soon — check back for updates.**
+**Dates:** October 19–23, 2026  
+**Location:** [Brookhaven National Laboratory (BNL)](https://www.bnl.gov), Upton, NY  
+**Registration and the official event website are coming soon — check back for updates.**  
 
 ---
 
@@ -35,7 +33,7 @@ There is a dedicated chat channel for the event on Matrix:
 
 ## Contact
 
-**Kunal Shroff**
-Software Technical Lead, EIC Project
-Brookhaven National Laboratory
-📧 [shroffk@bnl.gov](mailto:shroffk@bnl.gov)
+**Kunal Shroff**  
+Software Technical Lead, EIC Project  
+Brookhaven National Laboratory  
+[shroffk@bnl.gov](mailto:shroffk@bnl.gov)
