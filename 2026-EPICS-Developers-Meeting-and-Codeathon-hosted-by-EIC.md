@@ -22,8 +22,6 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Project List | _Coming soon_ |
 | Developer Meeting Topics | _Coming soon_ |
 
-# 2026 EPICS Codeathon and Documentathon – Diamond
-
 ## Monday, October 19
 
 | Time | EPICS Base | Phoebus |
