@@ -1,4 +1,3 @@
-# 2026 EPICS Codeathon and Documentathon hosted by EIC
 
 **Dates:** October 19–23, 2026  
 **Location:** [Brookhaven National Laboratory (BNL)](https://www.bnl.gov), Upton, NY  
