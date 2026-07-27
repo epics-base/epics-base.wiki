@@ -22,7 +22,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Project List | _Coming soon_ |
 | Developer Meeting Topics | _Coming soon_ |
 
-## Monday, October 19
+## Agenda
+
+### Monday, October 19
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
@@ -36,7 +38,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 ---
 
-## Tuesday, October 20
+### Tuesday, October 20
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
@@ -49,7 +51,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 ---
 
-## Wednesday, October 21
+### Wednesday, October 21
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
@@ -76,7 +78,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 ---
 
-## Friday, October 23
+### Friday, October 23
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
@@ -84,7 +86,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | 10:45 – 11:00 | Coffee Break |
 | 11:00 – 12:00 | Common Wrap-up Session |
 
-### Chat
+## Chat
 
 There is a dedicated chat channel for the event on Matrix:
 [#codeathon-oct26:epics-controls.org](https://matrix.to/#/#codeathon-oct26:epics-controls.org)
