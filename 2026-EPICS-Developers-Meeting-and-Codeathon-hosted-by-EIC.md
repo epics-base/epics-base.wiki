@@ -1,7 +1,8 @@
 
 **Dates:** October 19–23, 2026  
 **Location:** [Brookhaven National Laboratory (BNL)](https://www.bnl.gov), Upton, NY  
-**Registration and the official event website are coming soon — check back for updates.**  
+**Event website:** https://www.bnl.gov/epics-codeathon/
+**Registration webpages are coming soon — check back for updates.**  
 
 ---
 
