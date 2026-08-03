@@ -32,9 +32,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | 09:00 – 09:30 | Arrival & Registration |
 | 09:30 – 10:00 | Welcome & Safety Briefing |
 | 10:00 – 12:00 | Joint Session – Highlight discussion topics, major projects & mentor introductions |
-| 12:00 – 13:00 | Lunch |
+| 12:00 – 13:00 | Working Lunch: Technology Direction |
 | 13:00 – 15:00 | Joint Session – Highlight discussion topics, major projects & mentor introductions |
-| 15:00 – 15:30 | Coffee Break |
+| 15:00 – 15:30 | Coffee Discussions |
 | 15:30 – 17:00 | EPICS Base Session | Phoebus Session |
 
 ---
@@ -44,9 +44,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
 | 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
-| 10:45 – 11:00 | Coffee Break |
+| 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
-| 12:00 – 13:00 | Lunch |
+| 12:00 – 13:00 | Working Lunch: Security Across the EPICS Stack |
 | 13:00 – 17:00 | EPICS Base Session | Phoebus Session |
 | 17:00 | End of Day |
 
@@ -57,9 +57,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
 | 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
-| 10:45 – 11:00 | Coffee Break |
+| 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
-| 12:00 – 13:00 | Lunch |
+| 12:00 – 13:00 | Working Lunch: DevOps and CI/CD |
 | 13:00 – 17:00 | EPICS Base Session | Phoebus Session |
 | _TBD_ | 📷 Group Photo |
 | 17:00 | End of Day |
@@ -71,9 +71,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
 | 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
-| 10:45 – 11:00 | Coffee Break |
+| 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
-| 12:00 – 13:00 | Lunch |
+| 12:00 – 13:00 | Working Lunch: Open Technical Topics |
 | 13:00 – 17:00 | EPICS Base Session | Phoebus Session |
 | 17:00 | End of Day |
 
@@ -84,7 +84,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
 | 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
-| 10:45 – 11:00 | Coffee Break |
+| 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | Common Wrap-up Session |
 
 ## Chat
