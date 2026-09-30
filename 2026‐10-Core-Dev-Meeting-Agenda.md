@@ -5,3 +5,4 @@
 - cagw3 (reimplementation)
 
 - AI co-generated code in Base
+- PVAccess security status
