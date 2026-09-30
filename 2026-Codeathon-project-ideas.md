@@ -120,6 +120,16 @@ There is no indication that Cygwin is still used.  It, and "all" references, hav
 
 ********
 
+## *Make INFO items available across the network*
+
+* Added by: @ralphlange
+* Claimed by: 
+* Difficulty: medium
+
+Resurrect the existing attempt to make INFO items available across the network.
+
+********
+
 ## *Add more work packages here, like this*
 
 * Added by: @me
