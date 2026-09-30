@@ -97,24 +97,6 @@ How to Claim: Add the module(s) you are working on to this list:
 
 ********
 
-## Prepare to Release the caPutLog module
-
-* Added by: @anjohnson
-* Claimed by: @LatifKabir
-* Difficulty: low
-
-[Several commits](https://github.com/epics-modules/caPutLog/compare/R4.1...master) have been merged into the
-[caPutLog module](https://github.com/epics-modules/caPutLog) since the last release, but the
-[documentation](https://github.com/epics-modules/caPutLog/blob/master/docs/index.rst) and
-[Release Notes](https://github.com/epics-modules/caPutLog/blob/master/docs/releasenotes.rst) files have not been updated to cover those changes. Create a Pull Request updating those documents.
-
-Optional but encouraged:
-- Build the module and run its self-tests, and check that the changes documented work as claimed.
-- Confirm [this issue comment](https://github.com/epics-modules/caPutLog/issues/21#issuecomment-1927022728) that PVA puts to IOCs running the QSRV pvAccess server from EPICS 7.0.10 get logged.
-- Build an IOC that includes QSRV2 from the PVXS module and test PVA puts to this as well.
-
-********
-
 ## Investigate Codacy Unused Code issues
 
 * Added by: @anjohnson
