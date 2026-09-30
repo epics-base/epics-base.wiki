@@ -6,4 +6,4 @@
 
 - AI co-generated code in Base
 - PVAccess security status
-
+- long string representation in PVA (QSRV1/2)
