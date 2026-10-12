@@ -2,36 +2,23 @@
 
 A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
 
-## Review and/or Test Pull Requests
+## Test and Review Pull Requests
 
-* [EPICS Base Pull Requests](https://github.com/epics-base/epics-base/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
-* [EPICS Documentation Pull Requests](https://github.com/epics-docs/epics-docs/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse)
+* [EPICS Base Pull Requests](https://github.com/epics-base/epics-base/pulls)
+* [EPICS PVXS Pull Requests](https://github.com/epics-base/pvxs/pulls)
+* [EPICS Documentation Pull Requests](https://github.com/epics-docs/epics-docs/pulls)
+* [EPICS pvData Pull Requests](https://github.com/epics-base/pvDataCPP/pulls)
+* [EPICS pvAccess Pull Requests](https://github.com/epics-base/pvAccessCPP/pulls)
+* [EPICS pva2pva Pull Requests](https://github.com/epics-base/pva2pva/pulls)
 
-Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon, but if you see an older PR in an area that you have experience in we'd be happy for any additional insight that you might have in that area.
+Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon, but if you see an older PR for an area that you have experience with we'd be happy for any additional insight that you might have about it.
 
 ********
 
-## Bugs labelled 'Codeathon'
+## Triage and/or Fix Bugs Labelled 'Codeathon'
 
-* [EPICS Base](https://github.com/epics-base/epics-base/issues?q=is%3Aissue%20state%3Aopen%20label%3ACodeathon)
+* [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
-* [EPICS Archiver Appliance](https://github.com/archiver-appliance/epicsarchiverap/labels/Codeathon)
-
-********
-
-## Add Doxygen annotations to C/C++ header files
-
-* Added by: @anjohnson
-* Difficulty: low
-* Claiming: Edit the wiki page linked below
-
-https://github.com/epics-base/epics-base/wiki/Header-annotations-project
-
-At previous Codeathons we have been annotating the public C/C++ API header files that get installed into the `base/include` directory so they can be parsed by [Doxygen](http://www.doxygen.nl/manual/docblocks.html) to generate reference documentation. The task then was to take the API descriptions from the libCom and libCom OSI chapters of the Application Developers Guide and add them to the relevant header files as Doxygen annotations. Many of those annotations have now been completed, but there are still many remaining, including those for the IOC and Channel Access APIs.
-
-This task requires you to checkout and build the EPICS 7.0 development branch, and to have installed the Doxygen program and any tools which it needs (the tool `dot` is used to generate diagrams for instance, that may be installed as part of GraphicsMagick). Before you can run Doxygen you must have configured and built Base for your host architecture, or at least run `make inc` at the top level. Run that again after you've edited any header files (don't edit files directly in the `include` directory, it's easy to lose all your work if you do that). Then to have Doxygen process the annotations `cd documentation; make`. To view the results in your browser, use File Open and navigate to the `base/documentation/O.linux-x86_64/html` directory (or its equivalent for your `$EPICS_HOST_ARCH` setting) and open the `index.html` file to see the main page.
-
-Many of the APIs in the include files are described detail in the [EPICS Application Developers Guide](https://epics.anl.gov/base/R3-16/2.php) &mdash; that link goes to the last version we published, for Base-3.16.2. There's a useful Index at the end of that which can help you find documentation about specific functions or commands.
 
 ********
 
@@ -41,8 +28,8 @@ Many of the APIs in the include files are described detail in the [EPICS Applica
 * Claiming: Edit this wiki page, add your name/handle to the record type in the list below:
 
 The following records have PRs adding tests:
-- calcout: https://github.com/epics-base/epics-base/pull/659
-- stringout: https://github.com/epics-base/epics-base/pull/658
+- calcout: [PR #659](https://github.com/epics-base/epics-base/pull/659)
+- stringout: [PR #658](https://github.com/epics-base/epics-base/pull/658)
 
 The following records do not appear to have tests in EPICS base:
 - aai
@@ -58,9 +45,8 @@ The following records do not appear to have tests in EPICS base:
 - longin
 - lsi
 - lso
-- mbbi
 - mbbo
-- permissive
+- permissive (deprecated)
 - sel
 - state
 - stringin
@@ -120,7 +106,7 @@ There is no indication that Cygwin is still used.  It, and "all" references, hav
 
 ********
 
-## *Make INFO items available across the network*
+## Make INFO items available across the network
 
 * Added by: @ralphlange
 * Claimed by: 
@@ -133,7 +119,7 @@ Resurrect the existing attempt to make INFO items available across the network.
 ## *Add more work packages here, like this*
 
 * Added by: @me
-* Claimed by: (filled during the event, probably @dev and @otherdev)
+* Claimed by: (filled during the event)
 * Difficulty: low
 
 Add/expand the xyz module to allow things that have never been done before.
