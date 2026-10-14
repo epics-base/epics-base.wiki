@@ -19,6 +19,9 @@ Check the existing discussions and when there was last any activity to judge whe
 
 * [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
+* [EPICS CI-Scripts](https://github.com/epics-base/ci-scripts/pulls)
+
+* Ideas from the [7.1 Roadmap](https://github.com/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
 
 ********
 
@@ -65,7 +68,7 @@ and soft device support included. Some do have tests, although they might only c
 Create [Language Server](https://microsoft.github.io/language-server-protocol/)s for some of the Domain Specific Languages (DSLs) of the EPICS world.  The most useful, and most difficult, being the DB/DBD language.  Other possibilities include IOCsh or ACF.  The Language Server Protocol (LSP) is an editor agnostic means for UIs to be made aware of language specific context.  Supported by [many](https://microsoft.github.io/language-server-protocol/implementors/tools/) programming IDEs and advanced editors.
 
 * Added by: @mdavidsaver
-* Claimed by: @AlexanderWells-diamond 
+* Prototyped by @AlexanderWells-diamond in February, not complete
 * Difficulty: high
 
 ********
@@ -80,20 +83,6 @@ Check the EPICS module repositories in the [epics-modules organization](https://
 How to Claim: Add the module(s) you are working on to this list:
 
 - 
-
-********
-
-## Investigate Codacy Unused Code issues
-
-* Added by: @anjohnson
-* Claimed by: @hanlet
-* Difficulty: low
-
-[This page](https://app.codacy.com/gh/epics-base/epics-base/issues/current?languages=C%2CCPP&categories=UnusedCode)
-is a report from Codacy about C and C++ code in EPICS Base that may be superfluous.
-The task is to investigate these individual reports (don't believe everything that it says), and create one or more
-pull requests to remove any code that isn't actually needed.
-Please look for and run any self-tests that relate to any code you remove, to confirm that it isn't needed.
 
 ********
 
@@ -112,7 +101,8 @@ There is no indication that Cygwin is still used.  It, and "all" references, hav
 * Claimed by: 
 * Difficulty: medium
 
-Resurrect the existing attempt to make INFO items available across the network.
+Resurrect the attempt [by Dirk Zimoch](/dirk-zimoch/epics-base/tree/FilterForInfoFields) to make INFO items available across the network.
+Opt-in and tag-name patterns are important. Discuss with mentors before implementing.
 
 ********
 
