@@ -43,7 +43,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
-| 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
+| 09:00 – 10:45 | EPICS Base Session - Review PRs | Phoebus Session |
 | 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
 | 12:00 – 13:00 | Working Lunch: Security Across the EPICS Stack |
@@ -56,7 +56,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
-| 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
+| 09:00 – 10:45 | EPICS Base Session - Review PRs | Phoebus Session |
 | 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
 | 12:00 – 13:00 | Working Lunch: DevOps and CI/CD |
@@ -70,7 +70,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
-| 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
+| 09:00 – 10:45 | EPICS Base Session - Review PRs | Phoebus Session |
 | 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | EPICS Base Session | Phoebus Session |
 | 12:00 – 13:00 | Working Lunch: Open Technical Topics |
@@ -83,7 +83,7 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 | Time | EPICS Base | Phoebus |
 |------|------------|---------|
-| 09:00 – 10:45 | EPICS Base Session | Phoebus Session |
+| 09:00 – 10:45 | EPICS Base Session - Review PRs? | Phoebus Session |
 | 10:45 – 11:00 | Coffee Discussions |
 | 11:00 – 12:00 | Common Wrap-up Session |
 
