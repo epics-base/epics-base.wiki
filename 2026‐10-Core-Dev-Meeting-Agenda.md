@@ -12,5 +12,6 @@
 
 - RTEMS status
 - 7.0.11 Release
+- Keep Codacy?
 - cagw3 (RSRV-based reimplementation)
 - long string representation in PVA (QSRV1/2)
