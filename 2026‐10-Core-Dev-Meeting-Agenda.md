@@ -1,9 +1,16 @@
 ## Core Developers Meeting Agenda
 
-- 7.1 planning
-- RTEMS status
-- cagw3 (RSRV-based reimplementation)
+### With CSS Developers
 
-- AI co-generated code in Base
+- 7.1 planning
+- New CA Client name resolution mechanism 
 - PVAccess security status
+- AI co-generated code in Base policies
+- EPICS & CSS Packaging collaboration
+
+### Without CSS Developers
+
+- RTEMS status
+- 7.0.11 Release
+- cagw3 (RSRV-based reimplementation)
 - long string representation in PVA (QSRV1/2)
