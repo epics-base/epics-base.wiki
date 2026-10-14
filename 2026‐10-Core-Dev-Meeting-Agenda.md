@@ -15,3 +15,4 @@
 - Keep Codacy?
 - cagw3 (RSRV-based reimplementation)
 - long string representation in PVA (QSRV1/2)
+- Review hardening PRs
