@@ -26,15 +26,25 @@ Check the existing discussions and when there was last any activity to judge whe
 ********
 
 ## Create tests for functionality of the Base record types and device support
-* Added by: @anjohnson
-* Difficulty: medium-low
-* Claiming: Edit this wiki page, add your name/handle to the record type in the list below:
 
-The following records have PRs adding tests:
+* Added by: [Andrew Johnson](https://github.com/anjohnson)
+* Difficulty: medium-low
+* Claiming: Edit this wiki page, add your name to the record type in the lists below, and link to your PR once you have created one.
+
+The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
+and soft device support layers.
+Some do have tests that might only cover more recently-added functionality.
+New tests that demonstrate the documented operation of these record types would be welcome.
+The descriptions in the Record's reference documentation (`…Record.dbd.pod` file) may also be out of date, so please check and update that text first and ask if you're not sure — in general the code should be definitive.
+A first step would be to examine what tests would be worth adding for the record type.
+
+The following record types have incomplete PRs from older Codeathons that added test code:
 - calcout: [PR #659](https://github.com/epics-base/epics-base/pull/659)
 - stringout: [PR #658](https://github.com/epics-base/epics-base/pull/658)
 
-The following records do not appear to have tests in EPICS base:
+For the above, please examine the work done so far in those PRs, add a PR comment about your intent, and either pull and continue the work in your own GitHub fork or reimplement tests from scratch.
+
+The following record types do not currently have comprehensive tests in EPICS base, although some aspects of their behavior may be checked in tests of other functionality:
 - aai
 - aao
 - ao
@@ -56,20 +66,21 @@ The following records do not appear to have tests in EPICS base:
 - subArray
 - waveform
 
-0. xxRecord your-name
-
-The self-tests in Base (`make runtests` or `make tapfiles test-results`) don't cover the behavior of many of the built-in record types 
-and soft device support included. Some do have tests, although they might only cover some more recently-added functionality. New tests that demonstrate the documented operation of these would be welcome. The descriptions in the Record's reference page might also be out of date, so please check and update the text first and ask if you're not sure — in general the code should be definitive. A first project might be to examine what tests would be worth adding.
-
 ********
 
 ## Language Server for DSLs
 
-Create [Language Server](https://microsoft.github.io/language-server-protocol/)s for some of the Domain Specific Languages (DSLs) of the EPICS world.  The most useful, and most difficult, being the DB/DBD language.  Other possibilities include IOCsh or ACF.  The Language Server Protocol (LSP) is an editor agnostic means for UIs to be made aware of language specific context.  Supported by [many](https://microsoft.github.io/language-server-protocol/implementors/tools/) programming IDEs and advanced editors.
-
-* Added by: @mdavidsaver
-* Prototyped by @AlexanderWells-diamond in February, not complete
+* Added by: [Michael Davidsaver](https://github.com/mdavidsaver)
+* Claimed by:
 * Difficulty: high
+
+Create [Language Server](https://microsoft.github.io/language-server-protocol/)s for some of the Domain Specific Languages (DSLs) of the EPICS world.
+The most useful, and most difficult, would be the DB/DBD/DBD+POD language (`.db`, `.dbd`, `.dbd.pod`).
+Other possibilities include IOC shell scripts (`.cmd`, `.iocsh`) and Access Security Configurations (`.acf`)
+The Language Server Protocol (LSP) is an editor agnostic means for UIs to be made aware of language specific context.
+Supported by [many](https://microsoft.github.io/language-server-protocol/implementors/tools/) programming IDEs and advanced editors.
+Some aspects of this were prototyped by [Alexander Wells](https://github.com/AlexanderWells-diamond) in February, but not completed.
+[Rémi NICOLE](https://github.com/minijackson) and colleagues at CEA have used tree-sitter to parse some of the languages.
 
 ********
 
@@ -78,38 +89,43 @@ Create [Language Server](https://microsoft.github.io/language-server-protocol/)s
 * Added by Core Group
 * Difficulty: low-medium
 
-Check the EPICS module repositories in the [epics-modules organization](https://github.com/epics-modules) for modules with no CI script integration, or with broken or outdated configurations. Using the instructions in the EPICS [CI-Scripts module](https://github.com/epics-base/ci-scripts) to add CI configuration files to the module. At GitHub you will have work in the main branch and enable the Actions process for it to run the scripts.
+Check the EPICS module repositories in the [epics-modules organization](https://github.com/epics-modules) for modules with no CI script integration, or with broken or outdated configurations.
+Use the instructions in the EPICS [CI-Scripts module](https://github.com/epics-base/ci-scripts) to add CI configuration files to the module.
+For GitHub to run the CI you will have to work in the main branch of your fork and enable the Actions process.
 
-How to Claim: Add the module(s) you are working on to this list:
+How to Claim: Add the module(s) you are working on below:
 
-- 
+- …module…
 
 ********
 
-## Remove Cygwin
-* Added by: @anjohnson
-* Claimed by: @hanlet
+## Finish Removing Cygwin
+* Added by: [Andrew Johnson](https://github.com/anjohnson)
+* Claimed by: 
 * Difficulty: low
 
-There is no indication that Cygwin is still used.  It, and "all" references, have been removed - apart from release notes and VxWorks (which will be removed wholesale with v7.1). PR #818
+There is no indication that Cygwin is still used at any EPICS site.
+All remnants of it (except for Release Notes entries) will be removed while creating the 7.1 branch of Base.
+[Pierrick Hanlet](https://github.com/hanlet) worked on this in February (see issue #818 and PR #819) but some comments in the PR remain unresolved.
+Please review his work, pull his branch into your own fork, fix any remaining issues and add an entry to the Release Notes to document the removal.
 
 ********
 
 ## Make INFO items available across the network
 
-* Added by: @ralphlange
+* Added by: [Ralph Lange](https://github.com/ralphlange)
 * Claimed by: 
 * Difficulty: medium
 
-Resurrect the attempt [by Dirk Zimoch](/dirk-zimoch/epics-base/tree/FilterForInfoFields) to make INFO items available across the network.
-Opt-in and tag-name patterns are important. Discuss with mentors before implementing.
+Look at and resurrect the work [started by Dirk Zimoch](/dirk-zimoch/epics-base/tree/FilterForInfoFields) to make INFO item strings readable across the network.
+Explicit opt-in by only publishing items whose name matches a specific pattern is important. Discuss details with Core developers before implementing.
 
 ********
 
 ## *Add more work packages here, like this*
 
-* Added by: @me
+* Added by: …me…
 * Claimed by: (filled during the event)
-* Difficulty: low
+* Difficulty: low/medium/high
 
 Add/expand the xyz module to allow things that have never been done before.
