@@ -35,7 +35,7 @@ There is significant overlap between these links:
 * The [7.1 super-issue #722](https://github.com/epics-base/epics-base/issues/722)
 * Other ideas from the older [7.1 Roadmap Wiki page](https://github.com/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
 
-Some of the issues liked from there already have incomplete PRs that implement some of the work.
+Some of the issues linked from there already have incomplete PRs that implemented some of the work.
 Adopting and finishing off those PRs would be appropriate and helpful, e.g.:
 
 > ### Finish Removing Cygwin
