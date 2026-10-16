@@ -1,8 +1,9 @@
 # 2026 Codeathon Project Ideas
 
-A collection of projects and development ideas for EPICS Codeathon sessions. They are not presented in any particular order.
+A collection of projects and development ideas for EPICS Codeathon sessions.
+They are not presented in any particular order.
 
-## Test and Review Pull Requests
+## Test/Review and possibly adopt existing Pull Requests
 
 * [EPICS Base Pull Requests](https://github.com/epics-base/epics-base/pulls)
 * [EPICS PVXS Pull Requests](https://github.com/epics-base/pvxs/pulls)
@@ -11,17 +12,28 @@ A collection of projects and development ideas for EPICS Codeathon sessions. The
 * [EPICS pvAccess Pull Requests](https://github.com/epics-base/pvAccessCPP/pulls)
 * [EPICS pva2pva Pull Requests](https://github.com/epics-base/pva2pva/pulls)
 
-Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of review. Concentrate on PRs from this Codeathon, but if you see an older PR for an area that you have experience with we'd be happy for any additional insight that you might have about it.
+Check the existing discussions and when there was last any activity to judge whether a particular PR is in need of further review or adoption.
+Concentrate on reviewing PRs from this Codeathon, but if you see an older PR for an area that you have experience with we'd be happy for any additional insight that you might have about it.
+
 
 ********
 
-## Triage and/or Fix Bugs Labelled 'Codeathon'
+## Fix issues labelled 'Codeathon'
+
+Some issues suitable for more experienced developers might not have had that label added, so check the other issues too.
 
 * [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
 * [EPICS CI-Scripts](https://github.com/epics-base/ci-scripts/pulls)
 
-* Ideas from the [7.1 Roadmap](https://github.com/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
+********
+
+## Work needed for the EPICS Base 7.1 branch
+
+There is significant overlap between these links:
+* Issues tagged for the [7.1 Series Milestone](https://github.com/epics-base/epics-base/milestone/2)
+* The [7.1 super-issue #722](https://github.com/epics-base/epics-base/issues/722)
+* Other ideas from the older [7.1 Roadmap Wiki page](https://github.com/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
 
 ********
 
