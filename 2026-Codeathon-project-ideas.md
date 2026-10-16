@@ -20,11 +20,11 @@ Concentrate on reviewing PRs from this Codeathon, but if you see an older PR for
 
 ## Fix issues labelled 'Codeathon'
 
-Some issues suitable for more experienced developers might not have had that label added, so check the other issues too.
-
 * [EPICS Base](https://github.com/epics-base/epics-base/labels/Codeathon)
 * [EPICS Documentation](https://github.com/epics-docs/epics-docs/labels/Codeathon)
 * [EPICS CI-Scripts](https://github.com/epics-base/ci-scripts/pulls)
+
+Some issues suitable for more experienced developers might not have had the label added, so check the other issues too by clicking the "Clear Filter" `×` at the right of the search box on those pages.
 
 ********
 
@@ -36,7 +36,19 @@ There is significant overlap between these links:
 * Other ideas from the older [7.1 Roadmap Wiki page](https://github.com/epics-base/epics-base/wiki/Road%E2%80%90map-for-EPICS-7.1)
 
 Some of the issues liked from there already have incomplete PRs that implement some of the work.
-Adopting and finishing off those PRs would be appropriate and helpful.
+Adopting and finishing off those PRs would be appropriate and helpful, e.g.:
+
+> ### Finish Removing Cygwin
+> * Added by: [Andrew Johnson](https://github.com/anjohnson)
+> * Claimed by: 
+> * Difficulty: low
+> 
+> There is no indication that Cygwin is still used at any EPICS site.
+> All remnants of it (except for Release Notes entries) will be removed for the 7.1 branch of Base.
+> [Pierrick Hanlet](https://github.com/hanlet) worked on this in February (see [issue #818](https://github.com/epics-base/epics-base/issues/818) and [PR #819](https://github.com/epics-base/epics-base/pull/819)) but some comments in the PR remain unresolved.
+> Please review his work, pull his branch into your own fork, fix any remaining issues and add an entry to the Release Notes to document the removal.
+
+A similar [incomplete PR](https://github.com/epics-base/epics-base/pull/802) exists for [removing Solaris](https://github.com/epics-base/epics-base/issues/705).
 
 ********
 
@@ -111,18 +123,6 @@ For GitHub to run the CI you will have to work in the main branch of your fork a
 How to Claim: Add the module(s) you are working on below:
 
 - …module…
-
-********
-
-## Finish Removing Cygwin
-* Added by: [Andrew Johnson](https://github.com/anjohnson)
-* Claimed by: 
-* Difficulty: low
-
-There is no indication that Cygwin is still used at any EPICS site.
-All remnants of it (except for Release Notes entries) will be removed while creating the 7.1 branch of Base.
-[Pierrick Hanlet](https://github.com/hanlet) worked on this in February (see issue #818 and PR #819) but some comments in the PR remain unresolved.
-Please review his work, pull his branch into your own fork, fix any remaining issues and add an entry to the Release Notes to document the removal.
 
 ********
 
