@@ -18,10 +18,9 @@ This wiki page serves as a hub to collect and share links to technical sessions,
 
 *Links to session materials, agenda, and project lists will be posted here as the event approaches.*
 
-| Resource | Link |
-|----------|------|
-| Project List | _Coming soon_ |
-| Developer Meeting Topics | _Coming soon_ |
+Phoebus session:
+[Agenda & Minutes](https://drive.google.com/file/d/1zXbl_G0iVaOIvHeVN2tgihAa0jkWFIBL/view?usp=sharing)
+[Project and Discussion topics](https://github.com/ControlSystemStudio/phoebus-codeathon)
 
 ## Agenda
 
