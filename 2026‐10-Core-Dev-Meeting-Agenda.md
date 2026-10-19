@@ -1,6 +1,6 @@
 ## Core Developers Meeting Agenda
 
-### With CSS Developers
+### Topics With CSS Developers
 
 - 7.1 planning
 - New CA Client name resolution mechanism 
@@ -8,7 +8,7 @@
 - AI co-generated code in Base policies
 - EPICS & CSS Packaging collaboration
 
-### Without CSS Developers
+### Topics Without CSS Developers
 
 - RTEMS status
 - 7.0.11 Release
