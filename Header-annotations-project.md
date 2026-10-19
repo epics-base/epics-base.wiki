@@ -1,4 +1,16 @@
-# Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
+# This Project is Currently Suspended
+
+There have been many contributions of Doxygen annotations to EPICS at previous Codeathons that have not yet been merged.
+I have been working on updating them for merging as I get time, so may existing PRs have already been worked on in private.
+I have also experimented with having AI do the (somewhat boring) work to annotate headers, with encouraging results.
+Thus I believe Codeathon effort is better spent on other tasks.
+
+Please talk to me if you are interested in helping with this though.
+
+- Andrew Johnson
+
+
+## Codeathon projects to add/fix/verify Doxygen-annotated comments in public headers.
 
 You can find the Doxygen HTML output from the EPICS 7.0.10 release
 [here](https://epics.anl.gov/base/R7-0/10-docs/doxygen/files.html).
