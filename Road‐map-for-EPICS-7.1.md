@@ -11,12 +11,16 @@ Please include a point of contact for any suggestions
 
 + C++ Compilers must support C++11 or higher
   - Drop support for VxWorks 6.x. Users will have to switch to RTEMS or other targets
-  - Drop support for RTEMS-4? How about RTEMS-5 too?
-    - RTEMS-4.10.2 official GCC is 4.6, but SLAC has a 4.8.5 GCC that builds RTEMS-4.10.2 which supports C++11.
+  - Drop support for RTEMS-4? Ok by APS, SLAC
+    - RTEMS-4.10.2 official GCC is 4.6, but SLAC has a 4.8.5 GCC that builds RTEMS-4.10.2 and supports C++11.
+    - SLAC doesn't need RTEMS-4 (now on RTEMS-7), but is still using uC5282, so can't use libbsd (too large).
+    - If the new Init system can work with the legacy network stack and the Posix APIs they won't need the SCORE API.
+  - Drop support for RTEMS-5? Ok by APS, SLAC
   - Which Microsoft VS compilers does that affect?
     - MSVC 2017 only supports C++14 or later. Docs for older MSVC versions have been removed from MS websites.
 
-+ PVXS relies on libevent for network handling, tested on Linux, Windows, Mac, libBSD on RTEMS
++ PVXS relies on libevent for network handling, tested on Linux, Windows, Mac, libBSD on RTEMS.
+  - Agree to unbundle and make libevent a prerequisite for building the PVXS module in EPICS.
 
 ## PVA Submodules
 
