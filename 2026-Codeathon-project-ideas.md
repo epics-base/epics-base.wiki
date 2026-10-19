@@ -78,7 +78,7 @@ The following record types do not currently have comprehensive tests in EPICS ba
 - aSub
 - calc
 - event
-- fanout
+- fanout (Nick Marks)
 - histogram
 - int64in
 - int64out
