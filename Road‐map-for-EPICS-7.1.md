@@ -15,7 +15,8 @@ Please include a point of contact for any suggestions
     - RTEMS-4.10.2 official GCC is 4.6, but SLAC has a 4.8.5 GCC that builds RTEMS-4.10.2 and supports C++11.
     - SLAC doesn't need RTEMS-4 (now on RTEMS-7), but is still using uC5282, so can't use libbsd (too large).
     - If the new Init system can work with the legacy network stack and the Posix APIs they won't need the SCORE API.
-  - Drop support for RTEMS-5? Ok by APS, SLAC
+  - Drop support for RTEMS-5? Ok by APS, SLAC, FHI.
+    - ALS hopefully ok? Any other sites?
   - Which Microsoft VS compilers does that affect?
     - MSVC 2017 only supports C++14 or later. Docs for older MSVC versions have been removed from MS websites.
 
