@@ -82,7 +82,7 @@ The following record types do not currently have comprehensive tests in EPICS ba
 - histogram
 - int64in
 - int64out
-- longin
+- longin (Matthew Pearson)
 - lsi
 - lso
 - mbbo
