@@ -66,7 +66,7 @@ The descriptions in the Record's reference documentation (`…Record.dbd.pod` fi
 A first step would be to examine what tests would be worth adding for the record type.
 
 The following record types have incomplete PRs from older Codeathons that added test code:
-- calcout: [PR #659](https://github.com/epics-base/epics-base/pull/659) - Resumed by Marnelli Martinez
+- calcout: [PR #659](https://github.com/epics-base/epics-base/pull/659) - New PR [#1021](https://github.com/epics-base/epics-base/pull/1021)
 - stringout: [PR #658](https://github.com/epics-base/epics-base/pull/658)
 
 For the above, please examine the work done so far in those PRs, add a PR comment about your intent, and either pull and continue the work in your own GitHub fork or reimplement tests from scratch.
@@ -77,6 +77,7 @@ The following record types do not currently have comprehensive tests in EPICS ba
 - ao
 - aSub
 - calc (Marnelli Martinez)
+- calcout (Marnelli Martinez [#1021](https://github.com/epics-base/epics-base/pull/1021))
 - event
 - fanout (Nick Marks [#1012](https://github.com/epics-base/epics-base/pull/1012))
 - histogram
