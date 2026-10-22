@@ -123,7 +123,7 @@ For GitHub to run the CI you will have to work in the main branch of your fork a
 
 How to Claim: Add the module(s) you are working on below:
 
-- ether_ip: Latif Kabir (PR#[36](https://github.com/epics-modules/ether_ip/pull/36))
+- ether_ip: Latif Kabir ([PR#36](https://github.com/epics-modules/ether_ip/pull/36))
 - quadEM: Nick Marks
 
 ********
