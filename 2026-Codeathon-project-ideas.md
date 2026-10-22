@@ -78,7 +78,7 @@ The following record types do not currently have comprehensive tests in EPICS ba
 - aSub
 - calc (Marnelli Martinez)
 - calcout (Marnelli Martinez [#1021](https://github.com/epics-base/epics-base/pull/1021))
-- event (Grass Wang [#1025](https://github.com/epics-base/epics-base/pull/1025)
+- event (Grass Wang [#1025](https://github.com/epics-base/epics-base/pull/1025))
 - fanout (Nick Marks [#1012](https://github.com/epics-base/epics-base/pull/1012))
 - histogram
 - int64in
