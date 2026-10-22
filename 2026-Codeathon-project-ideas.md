@@ -91,7 +91,7 @@ The following record types do not currently have comprehensive tests in EPICS ba
 - state
 - stringin
 - subArray (Nick Marks [#1012](https://github.com/epics-base/epics-base/pull/1012))
-- waveform
+- waveform (Grass Wang)
 
 ********
 
