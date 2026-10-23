@@ -183,4 +183,7 @@ EPICS Archiver Appliance
 
 - ChannelFinder ecosystem
 
-  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially undefined when Receiver itself is stopped and cannot determine their status.
+  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially 
+  - New REST end points designing for 
+     - Batch operations
+     - Property/Tag metadata management
