@@ -140,20 +140,10 @@ _Insert project stat's here_
     * Converted devBusMapped, a16vme to use typed dsets, support C23, and RTEMS 7
     * RTEMS 7 build fix for IPAC driver
 
-* **ci-scripts: fix failing Windows-22 MinGW builds**
-
-  * Ralph Lange - ITER \\
-    Sang-Woo Kim - PLS 
-
-  * Issue found, fixed and released as v3.4.4
-
 
 ### CSS/Phoebus Developments
 
 
-- Integration of Chartfx
-   
-  - Waveform plot in waveform inspection databrowser viewer replaced. [#3981](https://github.com/ControlSystemStudio/phoebus/pull/3981)
 
 ### Other ...
 
@@ -193,10 +183,16 @@ EPICS Archiver Appliance
 
 - ChannelFinder ecosystem
 
+  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially 
   - New REST end points designing for 
      - Batch operations
      - Property/Tag metadata management
 
-  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially 
+- **Correct Phoebus transalations (only menus at the moment) : https://github.com/ControlSystemStudio/phoebus/pull/3982
 
-  - RecSync is being modularized: RecCaster and Receiver are now separate projects, while RecSync is intended to hold the shared protocol definition.
+    - Loic Caouen - CEA
+
+- **Test removing alarm topics (Ghost alarms) : 
+
+    - Loic Caouen - CEA
+
