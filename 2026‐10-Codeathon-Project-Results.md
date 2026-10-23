@@ -188,11 +188,12 @@ EPICS Archiver Appliance
      - Batch operations
      - Property/Tag metadata management
 
+
 - **Correct Phoebus transalations (only menus at the moment) : https://github.com/ControlSystemStudio/phoebus/pull/3982
 
     - Loic Caouen - CEA
 
-- **Test removing alarm topics (Ghost alarms) : 
+- **Test removing alarm topics (Ghost alarms) : https://github.com/ControlSystemStudio/phoebus/issues/3978
 
     - Loic Caouen - CEA
 
