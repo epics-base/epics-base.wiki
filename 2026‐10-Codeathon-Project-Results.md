@@ -91,6 +91,18 @@ _Insert project stat's here_
 
     - Removed six obsolete `cadef.h` macros for string and float get/put operations after verification that EPICS Base has no in-tree users. The full Base build and documentation check passed locally.
 
+- ** Issue [830](https://github.com/epics-base/epics-base/issues/830)
+
+    - Angela Marotta - BNL
+
+    -Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
+
+-** Issue [959](https://github.com/epics-base/epics-base/issues/959)
+
+    - Angela Marotta - BNL
+
+    - Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
+
 - **Add tests for fanout and subArray records**
     - Nick Marks - Argonne National Laboratory
     - [#1012](https://github.com/epics-base/epics-base/pull/1012)
