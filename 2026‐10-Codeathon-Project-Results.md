@@ -59,7 +59,7 @@ _Insert project stat's here_
     * Need to complete INP link status test
 
 
-* **Add/Update CI-Scripts for module `ether_ip`**
+* **Add CI-Scripts for module `ether_ip`**
     * Latif Kabir - BNL
     * Submitted PR:[#36](https://github.com/epics-modules/ether_ip/pull/36)
 
