@@ -193,3 +193,7 @@ PVInfo project
 phoebusgen and phoebuslint projects
    - [phoebusgen](https://github.com/als-epics/phoebusgen/) Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
    - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing on existing bob repos, finds lots of issues!
+
+Olog
+
+ - "AI search" demonstrated by NSLS2, with promising results. To be evaluated further by ESS.
