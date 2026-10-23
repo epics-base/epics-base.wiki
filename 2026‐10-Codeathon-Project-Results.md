@@ -8,16 +8,23 @@ _Insert photo here_
 
 _Insert #attendees from #organizations and #countries here_
 
+
+### Projects
+
 _Insert project stat's here_
 
 
+
+***
+
 ## Specific Project Reports
 
-### EPICS Core Development
+### EPICS Base Developments
 
 
 
-### CSS/Phoebus Development
+
+### CSS/Phoebus Developments
 
 
 
