@@ -238,4 +238,7 @@ EPICS Archiver Appliance
 
 - **phoebusgen and phoebuslint**
     - [phoebusgen](https://github.com/als-epics/phoebusgen) Preparing v4 to become the new default. Major rewrite by Jakub, also includes reading XML into python objects. Almost all functionality is complete
-    - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing linter on Berkeley phoebus repositories. Many (1000s) of issues found :)  
+    - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing linter on Berkeley phoebus repositories. Many (1000s) of issues found :) 
+
+- **pyDevSup**
+    - [pyDevSup](https://github.com/epics-modules/pyDevSup) Alarm msg handling (Peter Heesterman), 2.2.0 release soon 
