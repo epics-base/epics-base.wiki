@@ -38,8 +38,8 @@ _Insert project stat's here_
 
   * Completed so far:
     * Created two functions in addition to scanppl:
-    * A function for retrieving a data struct with information from periodic scans.
-    * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
+      * A function for retrieving a data struct with information from periodic scans.
+      * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
     * Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
     * A counter for how many times a scan event was posted.
 
