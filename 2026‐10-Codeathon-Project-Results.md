@@ -33,3 +33,5 @@ Added a `-i` argument for caget and cainfo so a user can see values from a list 
 
 
 ### Other ...
+#### CI scripts for modules
+quadEM: [#43](https://github.com/epics-modules/quadEM/pull/43)
