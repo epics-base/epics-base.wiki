@@ -97,11 +97,11 @@ _Insert project stat's here_
 
     -Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
 
--** Issue [959](https://github.com/epics-base/epics-base/issues/959)
+- ** Issue [959](https://github.com/epics-base/epics-base/issues/959)
 
     - Angela Marotta - BNL
 
-    - Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
+    -Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
 
 - **Add tests for fanout and subArray records**
     - Nick Marks - Argonne National Laboratory
