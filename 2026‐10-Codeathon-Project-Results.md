@@ -178,6 +178,13 @@ _Insert project stat's here_
    * RTEMS MR [MR #1543](https://gitlab.rtems.org/rtems/rtos/rtems/-/merge_requests/1543)
    * Format and modernize shared PowerPC codebase
 
+* **ci-scripts: fix failing Windows-22 MinGW builds**
+
+  * Ralph Lange - ITER
+    Sang-Woo Kim - PLS 
+
+  * Issue found, fixed and released as v3.4.4
+
 ### CSS/Phoebus Developments
 
 * Next steps towards alignment on handling colors. [Wiki entry](https://github.com/ControlSystemStudio/phoebus/wiki/Defining-colors)
