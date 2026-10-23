@@ -149,6 +149,12 @@ EPICS Archiver Appliance
 
     - Support for PVAccess user tag across all DBR types supported by EAA. The userTag is now returned as part of the RAW/JSON/Matlab/txt response.
 
+- **Issue [#560](https://github.com/archiver-appliance/epicsarchiverap/issues/560) - Improve performance of getCurrentlyDisconnectedPVsForThisAppliance**
+
+    - Murali Shankar - SLAC
+
+    - Submitted [PR #561](https://github.com/archiver-appliance/epicsarchiverap/pull/561).
+
 - Alarm configuration management
 
 - PVWS project
