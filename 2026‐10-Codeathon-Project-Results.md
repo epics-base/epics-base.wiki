@@ -49,45 +49,14 @@ _Insert project stat's here_
 
   * [PR #1021](https://github.com/epics-base/epics-base/pull/1021)
 
+  * Completed:
+    * DOPT test
+    * Test of all INP links
+
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
     * Need to redo OOPT tests and utilize both VAL and OVAL
     * Need to complete INP link status test
-
-- **Issue [#522](https://github.com/epics-base/epics-base/issues/522) - Add `casmatch` Channel Access client report command**
-
-    - Grass Wang - Argonne National Laboratory
-
-    - Submitted [PR #1013](https://github.com/epics-base/epics-base/pull/1013).
-
-    - Added the `casmatch` IOC-shell command to report connected TCP Channel Access clients whose channel names match a glob pattern. The command shares TCP-client reporting with `casr`, and includes release notes and automated tests.
-
-- **Issue [#784](https://github.com/epics-base/epics-base/issues/784) - Add synchronous negative-delay link groups to the sequence record**
-
-    - Grass Wang - Argonne National Laboratory
-
-    - Submitted [PR #1016](https://github.com/epics-base/epics-base/pull/1016).
-
-    - Added negative `DLYn` handling to the `seq` record so consecutive link groups retain their lockset and avoid interleaved processing. Added regression tests for zero, positive, and negative delays, and verified the issue example in a soft IOC.
-
-- **Issue [#625](https://github.com/epics-base/epics-base/issues/625) - Remove obsolete Channel Access client macros**
-
-    - Grass Wang - Argonne National Laboratory
-
-    - Submitted [PR #1018](https://github.com/epics-base/epics-base/pull/1018).
-
-    - Removed six obsolete `cadef.h` macros for string and float get/put operations after verification that EPICS Base has no in-tree users. The full Base build and documentation check passed locally.
-
-- **Add waveform and event record tests to EPICS Base**
-
-    - Grass Wang - Argonne National Laboratory
-
-    - Submitted [PR #1022](https://github.com/epics-base/epics-base/pull/1022) and [PR #1025](https://github.com/epics-base/epics-base/pull/1025).
-
-    - Added focused tests for waveform soft input, array length handling, monitor policies, and metadata; and for event posting, retargeting, Soft Channel input, forward links, and value monitors.
-
-
-
 
 ### CSS/Phoebus Developments
 
