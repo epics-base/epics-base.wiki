@@ -187,3 +187,4 @@ EPICS Archiver Appliance
   - New REST end points designing for 
      - Batch operations
      - Property/Tag metadata management
+  - RecSync is being modularized: RecCaster and Receiver are now separate projects, while RecSync is intended to hold the shared protocol definition.
