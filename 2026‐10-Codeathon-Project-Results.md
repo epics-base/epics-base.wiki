@@ -63,6 +63,10 @@ _Insert project stat's here_
     * Latif Kabir - BNL
     * Submitted PR:[#36](https://github.com/epics-modules/ether_ip/pull/36)
 
+- **Add CI-scripts for module `quadEM`**
+    - Nick Marks - Argonne National Laboratory
+    - [#43](https://github.com/epics-modules/quadEM/pull/43)
+
 - **Issue [#522](https://github.com/epics-base/epics-base/issues/522) - Add `casmatch` Channel Access client report command**
 
     - Grass Wang - Argonne National Laboratory
@@ -137,30 +141,6 @@ _Insert project stat's here_
     * RTEMS 7 build fix for IPAC driver
 
 
-- **Issue N/A - Improving RTEMS build support on EPICS base**
-
-    - Vijay Banerjee - Argonne National Laboratory
-
-    - Merged [PR #971](https://github.com/epics-base/epics-base/pull/971) [PR #972](https://github.com/epics-base/epics-base/pull/971).
-
-    - Added dependency tracking for RTEMS and support for setting Clock tick frequency
-
-- **Issue N/A - Improving BSP support for RTEMS targets**
-    - Vijay Banerjee - Argonne National Laboratory
-    - WIP - No PRs yet
-    - Added EPICS base support for using VxWorks Boot ROM with a custom parser
-
-- **Issue N/A - Improving BSP support for mvme 5100**
-    - Vijay Banerjee - Argonne National Laboratory
-    - WIP - No PRs yet
-    - Added support for extending usable memory region for high-memory-linked EPICS apps on 5100
-
-- **Issue N/A - Improving RTEMS PowerPC codebase**
-    - Vijay Banerjee - Argonne National Laboratory
-    - RTEMS MR [MR #1543](https://gitlab.rtems.org/rtems/rtos/rtems/-/merge_requests/1543)
-    - Format and modernize shared PowerPC codebase
-
-
 ### CSS/Phoebus Developments
 
 
@@ -200,8 +180,3 @@ EPICS Archiver Appliance
 
 - PVWS project
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
-  
-
-
-#### Add/update CI scripts for modules
-quadEM: [#43](https://github.com/epics-modules/quadEM/pull/43)
