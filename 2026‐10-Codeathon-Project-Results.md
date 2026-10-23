@@ -21,27 +21,27 @@ _Insert project stat's here_
 
 ### EPICS Base Developments
 
-#### Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements
+* **Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements**
 
-Marcio Donadio - SLAC
+  * Marcio Donadio - SLAC
 
-Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
+  * Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
 
-Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
+  * Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
 
 
-#### Issue [#751](https://github.com/epics-base/epics-base/issues/751) - Add Periodic and Event scan statistics APIs, and Event counters
+* **Issue [#751](https://github.com/epics-base/epics-base/issues/751) - Add Periodic and Event scan statistics APIs, and Event counters**
 
-Marcio Donadio - SLAC
+  * Marcio Donadio - SLAC
 
-Work in progress.
+  * Work in progress.
 
-Completed so far:
-- Created two functions in addition to scanppl:
-  - A function for retrieving a data struct with information from periodic scans.
-  - A function to reset the overrun counters. Either one specific counter can be reset or all of them.
-- Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
-- A counter for how many times a scan event was posted.
+  * Completed so far:
+    * Created two functions in addition to scanppl:
+    * A function for retrieving a data struct with information from periodic scans.
+    * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
+    * Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
+    * A counter for how many times a scan event was posted.
 
 ### CSS/Phoebus Developments
 
