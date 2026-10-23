@@ -55,7 +55,7 @@ _Insert project stat's here_
 
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
-    * Need to redo OOPT tests and utilize both VAL and OVAL with predefined test patterns
+    * Need to redo OOPT tests and utilize both VAL and OVAL
     * Need to complete INP link status test
 
 
@@ -170,30 +170,17 @@ EPICS Archiver Appliance
     - Add a cluster-wide database check for the existence of a PVTypeInfo in the archive PV workflow.
 - **Issue [#432](https://github.com/archiver-appliance/epicsarchiverap/issues/432) - Add LTTB postprocessor for data downsampling**
 
-    - Lingran Xiao - Argonne National Laboratory
+    - Lingran Xiao - APS
 
     - Submitted [PR #563](https://github.com/archiver-appliance/epicsarchiverap/pull/563).
 
     - Add LTTB post processor for data downsampling, which complements the existing algorithms (optimized, mean) by returning real archived samples instead of synthesized ones, while preserving the visual shape of the trace.
 
-Alarm configuration management
+- Alarm configuration management
 
-  - Several sites find it difficult to work with alarm configurations. Separating configuration management into a RDB-backed service would address several issues and also offer a REST API.
-
-  - Improvements to the alarm config UI proposed by ISIS, pending contribution.
-
-  - Save&restore could be considered to meet needs for easy/quick alarm limit config changes (e.g. mode switch). 
-
-PVWS project
+- PVWS project
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
 
-PVInfo project
-  - [pvinfo](https://github.com/ChannelFinder/pvinfo/) New 3.0.0 release - React v19, MUI v5 -> v7, Vite v7 -> v8, DataGrid v5 -> v9. Some quality of life improvements (OR/AND searches, IOC page customization, flexible column sizes,csv exports)
+- ChannelFinder ecosystem
 
-phoebusgen and phoebuslint projects
-   - [phoebusgen](https://github.com/als-epics/phoebusgen/) Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
-   - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing on existing bob repos, finds lots of issues!
-
-Olog
-
- - "AI search" demonstrated by NSLS2, with promising results. To be evaluated further by ESS.
+  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially undefined when Receiver itself is stopped and cannot determine their status.
