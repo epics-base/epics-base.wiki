@@ -138,5 +138,16 @@ _Insert project stat's here_
 
 
 ### Other ...
+
+EPICS Archiver Appliance
+
+- **Issue [#428](https://github.com/archiver-appliance/epicsarchiverap/issues/428) - Add the user tag to other data types other than V4GenericBytes**
+
+    - Murali Shankar - SLAC
+
+    - Submitted [PR #559](https://github.com/archiver-appliance/epicsarchiverap/pull/559).
+
+    - Support for PVAccess user tag across all DBR types supported by EAA. The userTag is now returned as part of the RAW/JSON/Matlab/txt response.
+
 #### Add/update CI scripts for modules
 quadEM: [#43](https://github.com/epics-modules/quadEM/pull/43)
