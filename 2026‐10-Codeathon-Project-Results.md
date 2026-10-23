@@ -144,6 +144,9 @@ _Insert project stat's here_
 ### CSS/Phoebus Developments
 
 
+- Integration of Chartfx
+   
+  - Waveform plot in waveform inspection databrowser viewer replaced.
 
 ### Other ...
 
