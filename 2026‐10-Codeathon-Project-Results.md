@@ -51,7 +51,7 @@ _Insert project stat's here_
 
   * Completed:
     * DOPT test
-    * Test of all INP links
+    * Test of all INP links to show that the record reads/uses the correct value in the calculation
 
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
