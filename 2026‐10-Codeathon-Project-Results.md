@@ -176,7 +176,7 @@ EPICS Archiver Appliance
 
     - Add LTTB post processor for data downsampling, which complements the existing algorithms (optimized, mean) by returning real archived samples instead of synthesized ones, while preserving the visual shape of the trace.
 
-- Alarm configuration management
+Alarm configuration management
 
   - Several sites find it difficult to work with alarm configurations. Separating configuration management into a RDB-backed service would address several issues and also offer a REST API.
 
@@ -184,12 +184,12 @@ EPICS Archiver Appliance
 
   - Save&restore could be considered to meet needs for easy/quick alarm limit config changes (e.g. mode switch). 
 
-- PVWS project
+PVWS project
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
 
-- PVInfo project
+PVInfo project
   - [pvinfo](https://github.com/ChannelFinder/pvinfo/) New 3.0.0 release - React v19, MUI v5 -> v7, Vite v7 -> v8, DataGrid v5 -> v9. Some quality of life improvements (OR/AND searches, IOC page customization, flexible column sizes,csv exports)
 
-- phoebusgen and phoebuslint projects
+phoebusgen and phoebuslint projects
    - [phoebusgen](https://github.com/als-epics/phoebusgen/) Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
    - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing on existing bob repos, finds lots of issues!
