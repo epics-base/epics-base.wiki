@@ -153,7 +153,7 @@ _Insert project stat's here_
 
 - Integration of Chartfx
    
-  - Waveform plot in waveform inspection databrowser viewer replaced.
+  - Waveform plot in waveform inspection databrowser viewer replaced. [#3981](https://github.com/ControlSystemStudio/phoebus/pull/3981)
 
 ### Other ...
 
