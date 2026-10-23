@@ -38,8 +38,8 @@ _Insert project stat's here_
 
   * Completed so far:
     * Created two functions in addition to scanppl:
-      * A function for retrieving a data struct with information from periodic scans.
-      * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
+    * A function for retrieving a data struct with information from periodic scans.
+    * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
     * Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
     * A counter for how many times a scan event was posted.
 
@@ -51,12 +51,18 @@ _Insert project stat's here_
 
   * Completed:
     * DOPT test
-    * Test of all INP links to show that the record reads/uses the correct value in the calculation
+    * Test of all INP links
 
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
     * Need to redo OOPT tests and utilize both VAL and OVAL
     * Need to complete INP link status test
+
+
+* **Add/Update CI-Scripts for module `ether_ip`**
+    * Latif Kabir - BNL
+    * Submitted PR:[#36](https://github.com/epics-modules/ether_ip/pull/36)
+
 
 ### CSS/Phoebus Developments
 
