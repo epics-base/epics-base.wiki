@@ -170,7 +170,7 @@ EPICS Archiver Appliance
     - Add a cluster-wide database check for the existence of a PVTypeInfo in the archive PV workflow.
 - **Issue [#432](https://github.com/archiver-appliance/epicsarchiverap/issues/432) - Add LTTB postprocessor for data downsampling**
 
-    - Lingran Xiao - APS
+    - Lingran Xiao - Argonne National Laboratory
 
     - Submitted [PR #563](https://github.com/archiver-appliance/epicsarchiverap/pull/563).
 
