@@ -149,5 +149,10 @@ EPICS Archiver Appliance
 
     - Support for PVAccess user tag across all DBR types supported by EAA. The userTag is now returned as part of the RAW/JSON/Matlab/txt response.
 
+- Alarm configuration management
+
+- PVWS project
+
+
 #### Add/update CI scripts for modules
 quadEM: [#43](https://github.com/epics-modules/quadEM/pull/43)
