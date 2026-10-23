@@ -21,7 +21,11 @@ _Insert project stat's here_
 
 ### EPICS Base Developments
 
+#### Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements
 
+Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
+
+Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
 
 
 ### CSS/Phoebus Developments
