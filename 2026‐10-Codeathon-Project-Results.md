@@ -159,6 +159,12 @@ EPICS Archiver Appliance
 
     - Submitted [PR #561](https://github.com/archiver-appliance/epicsarchiverap/pull/561).
 
+- **[PR #562](https://github.com/archiver-appliance/epicsarchiverap/pull/562) - Improve cluster startup/split brain handling**
+
+    - Murali Shankar - SLAC
+
+    - Add a cluster-wide database check for the existence of a PVTypeInfo in the archive PV workflow.
+
 - Alarm configuration management
 
 - PVWS project
