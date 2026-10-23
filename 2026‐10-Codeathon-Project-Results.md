@@ -95,7 +95,42 @@ _Insert project stat's here_
 
     - Added focused tests for waveform soft input, array length handling, monitor policies, and metadata; and for event posting, retargeting, Soft Channel input, forward links, and value monitors.
 
+* **Issue epics-base/pvxs#66 - More options and better output formatting for pvxget and pvxmonitor.**
 
+  * Jeremy Lorelli - SLAC 
+
+  * Work in progress (No PR yet).
+
+  * Completed:
+    * Improved pvxget and pvxput output for NTScalar, NTScalarArray, NTTable and NTEnum.
+    * Added -F <value> option to pvxget and pvxmonitor
+
+  * ToDo:
+    * Find and test edge cases with unit tests.
+    * Update the spec on the PVXS wiki with further implementation details.
+
+* **Issue N/A - Support for RTEMS-uC5282 in new RTEMS init system**
+
+  * Jeremy Lorelli - SLAC
+
+  * Work in progress (No PR yet, depends on another PR).
+
+  * Completed:
+    * Added support for the RTEMS legacy networking stack in the new RTEMS init system
+    * Added support for Till Straumann's "netboot" RTEMS chain loader to configure EPICS base via its provided environment (BP_FILE, BP_PARM, etc.)
+
+  * ToDo:
+    * Cleanup and further testing on uC5282, mvme3100 and mvme6100.
+
+* **Issue N/A - C23 compliance and RTEMS 7 fixes on a couple of modules**
+
+  * Jeremy Lorelli - SLAC
+
+  * PRs: [ipac#11](https://github.com/epics-modules/ipac/pull/11) [devBusMapped#1](https://github.com/slac-epics/devBusMapped/pull/1) 
+
+  * Completed:
+    * Converted devBusMapped, a16vme to use typed dsets, support C23, and RTEMS 7
+    * RTEMS 7 build fix for IPAC driver
 
 
 ### CSS/Phoebus Developments
