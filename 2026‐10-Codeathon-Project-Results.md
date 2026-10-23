@@ -175,6 +175,8 @@ EPICS Archiver Appliance
 - Alarm configuration management
 
 - PVWS project
+  - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4.
+  
 
 
 #### Add/update CI scripts for modules
