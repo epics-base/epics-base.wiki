@@ -145,7 +145,6 @@ _Insert project stat's here_
 
 * Next steps towards alignment on handling colors. [Wiki entry](https://github.com/ControlSystemStudio/phoebus/wiki/Defining-colors)
 
-* ChartFX integration ([PR #3981](vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/8a7abeba6e/resources/app/out/vs/code/electron-browser/workbench/workbench.html)): An open pull request replaces the Data Browser’s waveform inspection display with ChartFX.
 EPICS Archiver Appliance
 
 - **Issue [#428](https://github.com/archiver-appliance/epicsarchiverap/issues/428) - Add the user tag to other data types other than V4GenericBytes**
@@ -196,3 +195,10 @@ EPICS Archiver Appliance
 
     - Loic Caouen - CEA
 
+
+- **PVInfo**
+    - [pvinfo](https://github.com/ChannelFinder/pvinfo) - Version 3.0.0 release. Updates to many dependencies (React 19, MUI v5->v7, DataGrid v5->9, Vite v7->v8, …) . Some quality of life improvements (IOC page customization, AND/OR searches, CSV exports, lazy load non-root components, resizable columns)
+
+- **phoebusgen and phoebuslint**
+    - [phoebusgen](https://github.com/als-epics/phoebusgen) Preparing v4 to become the new default. Major rewrite by Jakub, also includes reading XML into python objects. Almost all functionality is complete
+    - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing linter on Berkeley phoebus repositories. Many (1000s) of issues found :)  
