@@ -140,6 +140,13 @@ _Insert project stat's here_
     * Converted devBusMapped, a16vme to use typed dsets, support C23, and RTEMS 7
     * RTEMS 7 build fix for IPAC driver
 
+* **ci-scripts: fix failing Windows-22 MinGW builds**
+
+  * Ralph Lange - ITER \\
+    Sang-Woo Kim - PLS 
+
+  * Issue found, fixed and released as v3.4.4
+
 
 ### CSS/Phoebus Developments
 
