@@ -43,6 +43,14 @@ _Insert project stat's here_
     * Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
     * A counter for how many times a scan event was posted.
 
+* **calcout Record Unit Test**
+
+  * Marnelli Martinez - ORNL
+
+  * [PR #1021](https://github.com/epics-base/epics-base/pull/1021)
+
+  * Status:  Currently have 205 tests with 7 ‘to-do’ passes.  Need to redo OOPT tests and utilize both VAL and OVAL.
+
 ### CSS/Phoebus Developments
 
 
