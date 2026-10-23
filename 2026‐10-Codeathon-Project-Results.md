@@ -191,7 +191,5 @@ EPICS Archiver Appliance
   - [pvinfo](https://github.com/ChannelFinder/pvinfo/) New 3.0.0 release - React v19, MUI v5 -> v7, Vite v7 -> v8, DataGrid v5 -> v9. Some quality of life improvements (OR/AND searches, IOC page customization, flexible column sizes,csv exports)
 
 - phoebusgen and phoebuslint projects
-   - [phoebusgen](https://github.com/als-epics/phoebusgen/)
-   - [phoebuslint](https://github.com/NSLS2/phoebuslint)
-   - Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
-   - phoebuslint testing on existing bob repos
+   - [phoebusgen](https://github.com/als-epics/phoebusgen/) Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
+   - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing on existing bob repos, finds lots of issues!
