@@ -242,10 +242,13 @@ EPICS Archiver Appliance
 
 - **PVInfo**
     - [pvinfo](https://github.com/ChannelFinder/pvinfo) - Version 3.0.0 release. Updates to many dependencies (React 19, MUI v5->v7, DataGrid v5->9, Vite v7->v8, …) . Some quality of life improvements (IOC page customization, AND/OR searches, CSV exports, lazy load non-root components, resizable columns)
+    - Tynan Ford - LBNL
 
 - **phoebusgen and phoebuslint**
     - [phoebusgen](https://github.com/als-epics/phoebusgen) Preparing v4 to become the new default. Major rewrite by Jakub, also includes reading XML into python objects. Almost all functionality is complete
     - [phoebuslint](https://github.com/NSLS2/phoebuslint) Testing linter on Berkeley phoebus repositories. Many (1000s) of issues found :) 
+    - Jakub Wlodek (BNL) & Tynan Ford (LBNL)
 
 - **pyDevSup**
-    - [pyDevSup](https://github.com/epics-modules/pyDevSup) Alarm msg handling (Peter Heesterman), 2.2.0 release soon 
+    - [pyDevSup](https://github.com/epics-modules/pyDevSup) Alarm msg handling (Peter Heesterman), 2.2.0 release soon
+    - Tynan Ford (LBNL) & Peter Heesterman
