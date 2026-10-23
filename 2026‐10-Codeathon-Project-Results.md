@@ -178,6 +178,12 @@ EPICS Archiver Appliance
 
 - Alarm configuration management
 
+  - Several sites find it difficult to work with alarm configurations. Separating configuration management into a RDB-backed service would address several issues and also offer a REST API.
+
+  - Improvements to the alarm config UI proposed by ISIS, pending contribution.
+
+  - Save&restore could be considered to meet needs for easy/quick alarm limit config changes (e.g. mode switch). 
+
 - PVWS project
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
 
