@@ -55,7 +55,7 @@ _Insert project stat's here_
 
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
-    * Need to redo OOPT tests and utilize both VAL and OVAL
+    * Need to redo OOPT tests and utilize both VAL and OVAL with predefined test patterns
     * Need to complete INP link status test
 
 
