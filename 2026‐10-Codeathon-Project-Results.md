@@ -4,7 +4,7 @@ Status reports about the projects worked on during the Codeathon at Brookhaven N
 
 ### Attendees
 
-_Insert photo here_
+<img width="867" height="569" alt="image" src="https://github.com/user-attachments/assets/350fd821-62a3-4554-aa6c-7af17106b5cb" />
 
 _Insert #attendees from #organizations and #countries here_
 
