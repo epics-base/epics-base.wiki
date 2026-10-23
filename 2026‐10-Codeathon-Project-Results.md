@@ -143,6 +143,8 @@ _Insert project stat's here_
 
 ### CSS/Phoebus Developments
 
+* Next steps towards alignment on handling colors. [Wiki entry](https://github.com/ControlSystemStudio/phoebus/wiki/Defining-colors)
+
 EPICS Archiver Appliance
 
 - **Issue [#428](https://github.com/archiver-appliance/epicsarchiverap/issues/428) - Add the user tag to other data types other than V4GenericBytes**
