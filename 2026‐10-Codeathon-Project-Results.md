@@ -49,7 +49,10 @@ _Insert project stat's here_
 
   * [PR #1021](https://github.com/epics-base/epics-base/pull/1021)
 
-  * Status:  In progress... Currently have 205 tests with 7 ‘to-do’ passes.  Need to redo OOPT tests and utilize both VAL and OVAL.
+  * Status:  In progress... 
+    * Currently have 205 tests with 7 ‘to-do’ passes
+    * Need to redo OOPT tests and utilize both VAL and OVAL
+    * Need to complete INP link status test
 
 ### CSS/Phoebus Developments
 
