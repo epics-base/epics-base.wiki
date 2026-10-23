@@ -180,3 +180,12 @@ EPICS Archiver Appliance
 
 - PVWS project
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
+
+- PVInfo project
+  - [pvinfo](https://github.com/ChannelFinder/pvinfo/) New 3.0.0 release - React v19, MUI v5 -> v7, Vite v7 -> v8, DataGrid v5 -> v9. Some quality of life improvements (OR/AND searches, IOC page customization, flexible column sizes,csv exports)
+
+- phoebusgen and phoebuslint projects
+   - [phoebusgen](https://github.com/als-epics/phoebusgen/)
+   - [phoebuslint](https://github.com/NSLS2/phoebuslint)
+   - Preparing for v4 release which is a major rewrite of the module. Almost all functionality is there now
+   - phoebuslint testing on existing bob repos
