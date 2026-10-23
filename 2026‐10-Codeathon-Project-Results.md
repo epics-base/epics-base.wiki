@@ -145,6 +145,7 @@ _Insert project stat's here_
 
 * Next steps towards alignment on handling colors. [Wiki entry](https://github.com/ControlSystemStudio/phoebus/wiki/Defining-colors)
 
+* ChartFX integration ([PR #3981](vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/8a7abeba6e/resources/app/out/vs/code/electron-browser/workbench/workbench.html)): An open pull request replaces the Data Browser’s waveform inspection display with ChartFX.
 EPICS Archiver Appliance
 
 - **Issue [#428](https://github.com/archiver-appliance/epicsarchiverap/issues/428) - Add the user tag to other data types other than V4GenericBytes**
