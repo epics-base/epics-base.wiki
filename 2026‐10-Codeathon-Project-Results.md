@@ -230,7 +230,7 @@ EPICS Archiver Appliance
 
   - **Recceiver**
     - Cyril Roy - FRIB
-    - [Issue #1] (https://github.com/ChannelFinder/recceiver/issues/1) and [Issue #5] (https://github.com/ChannelFinder/recceiver/issues/5) - Rework how RecCeiver cleans up its channels in ChannelFinder: [PR #7] (https://github.com/ChannelFinder/recceiver/pull/7)
+    - [Issue #1](https://github.com/ChannelFinder/recceiver/issues/1) and [Issue #5](https://github.com/ChannelFinder/recceiver/issues/5) - Rework how RecCeiver cleans up its channels in ChannelFinder: [PR #7](https://github.com/ChannelFinder/recceiver/pull/7)
 
 
 - **Correct Phoebus transalations (only menus at the moment) : https://github.com/ControlSystemStudio/phoebus/pull/3982
@@ -257,8 +257,8 @@ EPICS Archiver Appliance
 
 - **Alarm**
     - Cyril Roy - FRIB
-    - [PR #3977] (https://github.com/ControlSystemStudio/phoebus/pull/3977) docker: update Kafka and remove Zookeeper
+    - [PR #3977](https://github.com/ControlSystemStudio/phoebus/pull/3977) docker: update Kafka and remove Zookeeper
 
 - **Phoebus**
     - Cyril Roy - FRIB
-    - [PR #3971] (https://github.com/ControlSystemStudio/phoebus/pull/3971) add pre-commit documentation
+    - [PR #3971](https://github.com/ControlSystemStudio/phoebus/pull/3971) add pre-commit documentation
