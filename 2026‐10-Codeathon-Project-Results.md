@@ -224,11 +224,13 @@ EPICS Archiver Appliance
   - [Spring Boot pvws](https://github.com/ControlSystemStudio/pvws) selected for long term support. At Java25 and Spring Boot 4. Tested by Berkeley during Codathon.
 
 - ChannelFinder ecosystem
-
-  - receiver lifecycle behavior was clarified: PVs are active when connected, inactive when the IOC is unreachable, and potentially 
   - New REST end points designing for 
      - Batch operations
      - Property/Tag metadata management
+
+  - **Recceiver**
+    - Cyril Roy - FRIB
+    - [Issue #1] (https://github.com/ChannelFinder/recceiver/issues/1) and [Issue #5] (https://github.com/ChannelFinder/recceiver/issues/5) - Rework how RecCeiver cleans up its channels in ChannelFinder: [PR #7] (https://github.com/ChannelFinder/recceiver/pull/7)
 
 
 - **Correct Phoebus transalations (only menus at the moment) : https://github.com/ControlSystemStudio/phoebus/pull/3982
@@ -252,3 +254,11 @@ EPICS Archiver Appliance
 - **pyDevSup**
     - [pyDevSup](https://github.com/epics-modules/pyDevSup) Alarm msg handling (Peter Heesterman), 2.2.0 release soon
     - Tynan Ford (LBNL) & Peter Heesterman
+
+- **Alarm**
+    - Cyril Roy - FRIB
+    - [PR #3977] (https://github.com/ControlSystemStudio/phoebus/pull/3977) docker: update Kafka and remove Zookeeper
+
+- **Phoebus**
+    - Cyril Roy - FRIB
+    - [PR #3971] (https://github.com/ControlSystemStudio/phoebus/pull/3971) add pre-commit documentation
