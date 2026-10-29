@@ -6,7 +6,7 @@ Status reports about the projects worked on during the Codeathon at Brookhaven N
 
 <img width="867" height="569" alt="image" src="https://github.com/user-attachments/assets/350fd821-62a3-4554-aa6c-7af17106b5cb" />
 
-38 attendees from 14 organizations across 7 countries, including one remote participant.
+37 attendees from 14 organizations across 7 countries, including one remote participant.
 
 
 | Full Name | Affiliation / Institution |
@@ -22,7 +22,6 @@ Status reports about the projects worked on during the Codeathon at Brookhaven N
 | Jennefer Maldonado | Brookhaven National Laboratory |
 | Angela Marotta | Brookhaven National Laboratory |
 | Seth Nemesure | Brookhaven National Laboratory |
-| Max Rakitin | Brookhaven National Laboratory |
 | Alexa Rivera | Brookhaven National Laboratory |
 | Kunal Shroff | Brookhaven National Laboratory |
 | Jakub Wlodek | Brookhaven National Laboratory |
