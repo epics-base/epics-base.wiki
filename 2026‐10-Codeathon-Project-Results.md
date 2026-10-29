@@ -6,7 +6,54 @@ Status reports about the projects worked on during the Codeathon at Brookhaven N
 
 <img width="867" height="569" alt="image" src="https://github.com/user-attachments/assets/350fd821-62a3-4554-aa6c-7af17106b5cb" />
 
-_Insert #attendees from #organizations and #countries here_
+38 attendees from 14 organizations across 7 countries, including one remote participant.
+
+
+| Full Name | Affiliation / Institution |
+| --- | --- |
+| Vijay Banerjee | Argonne National Laboratory |
+| Andrew Johnson | Argonne National Laboratory |
+| Nick Marks | Argonne National Laboratory |
+| Suyin Wang | Argonne National Laboratory |
+| Lingran Xiao | Argonne National Laboratory |
+| Levente Hajdu | Brookhaven National Laboratory |
+| Md Latiful Kabir | Brookhaven National Laboratory |
+| Weijian Lin | Brookhaven National Laboratory |
+| Jennefer Maldonado | Brookhaven National Laboratory |
+| Angela Marotta | Brookhaven National Laboratory |
+| Seth Nemesure | Brookhaven National Laboratory |
+| Max Rakitin | Brookhaven National Laboratory |
+| Alexa Rivera | Brookhaven National Laboratory |
+| Kunal Shroff | Brookhaven National Laboratory |
+| Jakub Wlodek | Brookhaven National Laboratory |
+| Loic Caouen | CEA Paris Saclay |
+| Jure Varlec | Cosylab |
+| Georg Weiss | European Spallation Source |
+| Bhargavi Aasam | Facility for Rare Isotope Beams (Michigan State University) |
+| Sri Naga Jyothi Gudu | Facility for Rare Isotope Beams (Michigan State University) |
+| Cyril Roy | Facility for Rare Isotope Beams (Michigan State University) |
+| Heinz Junkes | Fritz Haber Institute |
+| Mauro Giacchini | Istituto Nazionale di Fisica Nucleare |
+| Ralph Lange | ITER Organization |
+| Tynan Ford | Lawrence Berkeley National Laboratory |
+| Gregory Guyotte | Oak Ridge National Laboratory |
+| Bhargavi Krishna | Oak Ridge National Laboratory |
+| Marnelli Martinez | Oak Ridge National Laboratory |
+| Bayan Sobhani | Oak Ridge National Laboratory |
+| Steven Webb | Oak Ridge National Laboratory |
+| Leo Dalesio | Osprey DCS |
+| Michael Davidsaver | Osprey DCS |
+| Marcio Donadio | SLAC National Accelerator Laboratory |
+| Kuktae Kim | SLAC National Accelerator Laboratory |
+| Jeremy Lorelli | SLAC National Accelerator Laboratory |
+| Kaushik Malapati | SLAC National Accelerator Laboratory |
+| Murali Shankar | SLAC National Accelerator Laboratory |
+
+### Remote Participants
+
+| Full Name | Affiliation / Institution |
+| --- | --- |
+| Percy Baker | ISIS, United Kingdom |
 
 
 ### Projects
