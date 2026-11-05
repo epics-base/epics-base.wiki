@@ -54,23 +54,17 @@ Status reports about the projects worked on during the Codeathon at Brookhaven N
 | --- | --- |
 | Percy Baker | ISIS, United Kingdom |
 
-
-### Projects
-
-_Insert project stat's here_
-
-
-
 ***
 
 ## Specific Project Reports
 
 ### EPICS Base Developments
 
-* **Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements**
-  * Marcio Donadio - SLAC
-  * Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
-  * Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
+#### Executive Summary
+
+Key projects during the week included extending Base runtime diagnostics, link behaviors, and security configurations; adding record-type tests (`calcout`, `fanout`, `subArray`, `waveform`, and `event` record types); enhancing the Channel Access and PVXS CLI tools; modernizing RTEMS BSP initialization and the code's C23 compliance; and extending continuous integration workflows to several external modules.
+
+#### Core Engine & Record Features
 
 * **Issue [#751](https://github.com/epics-base/epics-base/issues/751) - Add Periodic and Event scan statistics APIs, and Event counters**
   * Marcio Donadio - SLAC
@@ -81,6 +75,21 @@ _Insert project stat's here_
       * A function to reset the overrun counters. Either one specific counter can be reset or all of them.
     * Changed the periodic scan overrun counter to be accessed with the epicsAtomic library.
     * A counter for how many times a scan event was posted.
+
+- **Issue [#784](https://github.com/epics-base/epics-base/issues/784) - Add synchronous negative-delay link groups to the sequence record**
+    - Grass Wang - Argonne National Laboratory
+    - Submitted [PR #1016](https://github.com/epics-base/epics-base/pull/1016).
+    - Added negative `DLYn` handling to the `seq` record so consecutive link groups retain their lockset and avoid interleaved processing. Added regression tests for zero, positive, and negative delays, and verified the issue example in a soft IOC.
+
+- **Issue [830](https://github.com/epics-base/epics-base/issues/830) - Add and use a C/C++ macro `EPICS_FALLTHROUGH`**
+    - Angela Marotta - BNL
+    - Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
+
+- **Issue [959](https://github.com/epics-base/epics-base/issues/959) - Make the IOC's Access Security config filename accessible**
+    - Angela Marotta - BNL
+    - Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
+
+#### Record Testing & Verification
 
 * **calcout Record Unit Test**
   * Marnelli Martinez - ORNL
@@ -93,37 +102,6 @@ _Insert project stat's here_
     * Need to redo OOPT tests and utilize both VAL and OVAL
     * Need to complete INP link status test
 
-* **Add CI-Scripts for module `ether_ip`**
-    * Latif Kabir - BNL
-    * Submitted PR:[#36](https://github.com/epics-modules/ether_ip/pull/36)
-
-- **Add CI-scripts for module `quadEM`**
-    - Nick Marks - Argonne National Laboratory
-    - [#43](https://github.com/epics-modules/quadEM/pull/43)
-
-- **Issue [#522](https://github.com/epics-base/epics-base/issues/522) - Add `casmatch` Channel Access client report command**
-    - Grass Wang - Argonne National Laboratory
-    - Submitted [PR #1013](https://github.com/epics-base/epics-base/pull/1013).
-    - Added the `casmatch` IOC-shell command to report connected TCP Channel Access clients whose channel names match a glob pattern. The command shares TCP-client reporting with `casr`, and includes release notes and automated tests.
-
-- **Issue [#784](https://github.com/epics-base/epics-base/issues/784) - Add synchronous negative-delay link groups to the sequence record**
-    - Grass Wang - Argonne National Laboratory
-    - Submitted [PR #1016](https://github.com/epics-base/epics-base/pull/1016).
-    - Added negative `DLYn` handling to the `seq` record so consecutive link groups retain their lockset and avoid interleaved processing. Added regression tests for zero, positive, and negative delays, and verified the issue example in a soft IOC.
-
-- **Issue [#625](https://github.com/epics-base/epics-base/issues/625) - Remove obsolete Channel Access client macros**
-    - Grass Wang - Argonne National Laboratory
-    - Submitted [PR #1018](https://github.com/epics-base/epics-base/pull/1018).
-    - Removed six obsolete `cadef.h` macros for string and float get/put operations after verification that EPICS Base has no in-tree users. The full Base build and documentation check passed locally.
-
-- **Issue [830](https://github.com/epics-base/epics-base/issues/830)**
-    - Angela Marotta - BNL
-    - Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
-
-- **Issue [959](https://github.com/epics-base/epics-base/issues/959)**
-    - Angela Marotta - BNL
-    - Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
-
 - **Add tests for fanout and subArray records**
     - Nick Marks - Argonne National Laboratory
     - [#1012](https://github.com/epics-base/epics-base/pull/1012)
@@ -132,6 +110,25 @@ _Insert project stat's here_
     - Grass Wang - Argonne National Laboratory
     - Submitted [PR #1022](https://github.com/epics-base/epics-base/pull/1022) and [PR #1025](https://github.com/epics-base/epics-base/pull/1025).
     - Added focused tests for waveform soft input, array length handling, monitor policies, and metadata; and for event posting, retargeting, Soft Channel input, forward links, and value monitors.
+
+#### Channel Access & CLI Tools
+
+* **Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements**
+  * Marcio Donadio - SLAC
+  * Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
+  * Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
+
+- **Issue [#522](https://github.com/epics-base/epics-base/issues/522) - Add `casmatch` Channel Access client report command**
+    - Grass Wang - Argonne National Laboratory
+    - Submitted [PR #1013](https://github.com/epics-base/epics-base/pull/1013).
+    - Added the `casmatch` IOC-shell command to report connected TCP Channel Access clients whose channel names match a glob pattern. The command shares TCP-client reporting with `casr`, and includes release notes and automated tests.
+
+- **Issue [#625](https://github.com/epics-base/epics-base/issues/625) - Remove obsolete Channel Access client macros**
+    - Grass Wang - Argonne National Laboratory
+    - Submitted [PR #1018](https://github.com/epics-base/epics-base/pull/1018).
+    - Removed six obsolete `cadef.h` macros for string and float get/put operations after verification that EPICS Base has no in-tree users. The full Base build and documentation check passed locally.
+
+#### PVXS & PVA Support
 
 * **Issue epics-base/pvxs#66 - More options and better output formatting for pvxget and pvxmonitor.**
   * Jeremy Lorelli - SLAC 
@@ -142,6 +139,8 @@ _Insert project stat's here_
   * ToDo:
     * Find and test edge cases with unit tests.
     * Update the spec on the PVXS wiki with further implementation details.
+
+#### RTEMS, BSP & Architecture Support
 
 * **Issue N/A - Support for RTEMS-uC5282 in new RTEMS init system**
   * Jeremy Lorelli - SLAC
@@ -178,6 +177,16 @@ _Insert project stat's here_
    * Vijay Banerjee - Argonne National Laboratory
    * RTEMS MR [MR #1543](https://gitlab.rtems.org/rtems/rtos/rtems/-/merge_requests/1543)
    * Format and modernize shared PowerPC codebase
+
+#### CI & Build Infrastructure
+
+* **Add CI-Scripts for module `ether_ip`**
+    * Latif Kabir - BNL
+    * Submitted PR:[#36](https://github.com/epics-modules/ether_ip/pull/36)
+
+- **Add CI-scripts for module `quadEM`**
+    - Nick Marks - Argonne National Laboratory
+    - [#43](https://github.com/epics-modules/quadEM/pull/43)
 
 * **ci-scripts: fix failing Windows-22 MinGW builds**
   * Ralph Lange - ITER
