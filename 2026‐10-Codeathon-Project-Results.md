@@ -68,20 +68,13 @@ _Insert project stat's here_
 ### EPICS Base Developments
 
 * **Issue [#489](https://github.com/epics-base/epics-base/issues/489) - catools enhancements**
-
   * Marcio Donadio - SLAC
-
   * Submitted [PR 1014](https://github.com/epics-base/epics-base/pull/1014).
-
   * Added a `-i` argument for caget and cainfo so a user can see values from a list of PVs even when one or more PVs are disconnected.
 
-
 * **Issue [#751](https://github.com/epics-base/epics-base/issues/751) - Add Periodic and Event scan statistics APIs, and Event counters**
-
   * Marcio Donadio - SLAC
-
   * Work in progress.
-
   * Completed so far:
     * Created two functions in addition to scanppl:
       * A function for retrieving a data struct with information from periodic scans.
@@ -90,20 +83,15 @@ _Insert project stat's here_
     * A counter for how many times a scan event was posted.
 
 * **calcout Record Unit Test**
-
   * Marnelli Martinez - ORNL
-
   * [PR #1021](https://github.com/epics-base/epics-base/pull/1021)
-
   * Completed:
     * DOPT test
     * Test of all INP links
-
   * Status:  In progress... 
     * Currently have 205 tests with 7 ‘to-do’ passes
     * Need to redo OOPT tests and utilize both VAL and OVAL
     * Need to complete INP link status test
-
 
 * **Add CI-Scripts for module `ether_ip`**
     * Latif Kabir - BNL
@@ -114,121 +102,86 @@ _Insert project stat's here_
     - [#43](https://github.com/epics-modules/quadEM/pull/43)
 
 - **Issue [#522](https://github.com/epics-base/epics-base/issues/522) - Add `casmatch` Channel Access client report command**
-
     - Grass Wang - Argonne National Laboratory
-
     - Submitted [PR #1013](https://github.com/epics-base/epics-base/pull/1013).
-
     - Added the `casmatch` IOC-shell command to report connected TCP Channel Access clients whose channel names match a glob pattern. The command shares TCP-client reporting with `casr`, and includes release notes and automated tests.
 
 - **Issue [#784](https://github.com/epics-base/epics-base/issues/784) - Add synchronous negative-delay link groups to the sequence record**
-
     - Grass Wang - Argonne National Laboratory
-
     - Submitted [PR #1016](https://github.com/epics-base/epics-base/pull/1016).
-
     - Added negative `DLYn` handling to the `seq` record so consecutive link groups retain their lockset and avoid interleaved processing. Added regression tests for zero, positive, and negative delays, and verified the issue example in a soft IOC.
 
 - **Issue [#625](https://github.com/epics-base/epics-base/issues/625) - Remove obsolete Channel Access client macros**
-
     - Grass Wang - Argonne National Laboratory
-
     - Submitted [PR #1018](https://github.com/epics-base/epics-base/pull/1018).
-
     - Removed six obsolete `cadef.h` macros for string and float get/put operations after verification that EPICS Base has no in-tree users. The full Base build and documentation check passed locally.
 
-- ** Issue [830](https://github.com/epics-base/epics-base/issues/830)
-
+- **Issue [830](https://github.com/epics-base/epics-base/issues/830)**
     - Angela Marotta - BNL
+    - Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
 
-    -Submitted PR [1015](https://github.com/epics-base/epics-base/pull/1015)
-
-- ** Issue [959](https://github.com/epics-base/epics-base/issues/959)
-
+- **Issue [959](https://github.com/epics-base/epics-base/issues/959)**
     - Angela Marotta - BNL
-
-    -Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
+    - Submitted PR [1024](https://github.com/epics-base/epics-base/pull/1024)
 
 - **Add tests for fanout and subArray records**
     - Nick Marks - Argonne National Laboratory
     - [#1012](https://github.com/epics-base/epics-base/pull/1012)
 
 - **Add waveform and event record tests to EPICS Base**
-
     - Grass Wang - Argonne National Laboratory
-
     - Submitted [PR #1022](https://github.com/epics-base/epics-base/pull/1022) and [PR #1025](https://github.com/epics-base/epics-base/pull/1025).
-
     - Added focused tests for waveform soft input, array length handling, monitor policies, and metadata; and for event posting, retargeting, Soft Channel input, forward links, and value monitors.
 
 * **Issue epics-base/pvxs#66 - More options and better output formatting for pvxget and pvxmonitor.**
-
   * Jeremy Lorelli - SLAC 
-
   * Work in progress (No PR yet).
-
   * Completed:
     * Improved pvxget and pvxput output for NTScalar, NTScalarArray, NTTable and NTEnum.
     * Added -F <value> option to pvxget and pvxmonitor
-
   * ToDo:
     * Find and test edge cases with unit tests.
     * Update the spec on the PVXS wiki with further implementation details.
 
 * **Issue N/A - Support for RTEMS-uC5282 in new RTEMS init system**
-
   * Jeremy Lorelli - SLAC
-
   * Work in progress (No PR yet, depends on another PR).
-
   * Completed:
     * Added support for the RTEMS legacy networking stack in the new RTEMS init system
     * Added support for Till Straumann's "netboot" RTEMS chain loader to configure EPICS base via its provided environment (BP_FILE, BP_PARM, etc.)
-
   * ToDo:
     * Cleanup and further testing on uC5282, mvme3100 and mvme6100.
 
 * **Issue N/A - C23 compliance and RTEMS 7 fixes on a couple of modules**
-
   * Jeremy Lorelli - SLAC
-
   * PRs: [ipac#11](https://github.com/epics-modules/ipac/pull/11) [devBusMapped#1](https://github.com/slac-epics/devBusMapped/pull/1) 
-
   * Completed:
     * Converted devBusMapped, a16vme to use typed dsets, support C23, and RTEMS 7
     * RTEMS 7 build fix for IPAC driver
 
 - **Issue N/A - Improving RTEMS build support on EPICS base**
-
    * Vijay Banerjee - Argonne National Laboratory
-
    * Merged [PR #971](https://github.com/epics-base/epics-base/pull/971) [PR #972](https://github.com/epics-base/epics-base/pull/971).
-
    * Added dependency tracking for RTEMS and support for setting Clock tick frequency**
 
 - ** Issue N/A - Improving BSP support for RTEMS targets**
-
    * Vijay Banerjee - Argonne National Laboratory
    * WIP - No PRs yet
    * Added EPICS base support for using VxWorks Boot ROM with a custom parser
 
 - **Issue N/A - Improving BSP support for mvme 5100**
-
    * Vijay Banerjee - Argonne National Laboratory
    * WIP - No PRs yet
    * Added support for extending usable memory region for high-memory-linked EPICS apps on 5100
 
 - **Issue N/A - Improving RTEMS PowerPC codebase**
-
    * Vijay Banerjee - Argonne National Laboratory
    * RTEMS MR [MR #1543](https://gitlab.rtems.org/rtems/rtos/rtems/-/merge_requests/1543)
    * Format and modernize shared PowerPC codebase
 
 * **ci-scripts: fix failing Windows-22 MinGW builds**
-
   * Ralph Lange - ITER
     Sang-Woo Kim - PLS 
-
   * Issue found, fixed and released as v3.4.4
 
 ### CSS/Phoebus Developments
