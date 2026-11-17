@@ -270,3 +270,20 @@ EPICS Archiver Appliance
 - **Phoebus**
     - Cyril Roy - FRIB
     - [PR #3971](https://github.com/ControlSystemStudio/phoebus/pull/3971) add pre-commit documentation
+
+### Deployment and Integration Tooling
+
+* **RAPIDS - One-command deployment of a complete EPICS stack, built on the EPICS Training VM**
+  * Mauro Giacchini - INFN-LNL
+  * Repository: [Jack-at-LNL/rapids](https://github.com/Jack-at-LNL/rapids) (branch `rapids`), a fork of [epics-training/training-vm](https://github.com/epics-training/training-vm) extended for production use.
+  * Completed:
+    * In preparation for the Codeathon, reorganised RAPIDS from a standalone repository into a public fork of the Training VM, so that it follows upstream development and can contribute back to it more easily.
+    * Discussed with Ralph Lange possible improvements to RAPIDS, for example deploying ChannelFinder alongside the latest stable Archiver Appliance release.
+    * Discussed with Kunal Shroff the shared Ansible roles he is preparing for the community; offered to contribute to them and to build RAPIDS on top of them, so that the work benefits everyone.
+  * ToDo:
+    * Upgrade the Archiver Appliance role to the latest upstream release (2.5.0).
+    * Help test the shared Ansible roles when they become available.
+    * Later: add a ChannelFinder role.
+  * Status: in use at INFN-LNL (ANTHEM collaboration with the University of Campania "Luigi Vanvitelli", Nuclei beamline); under validation at SPES.
+  * Looking for testers: if your lab, beamline or experiment would like to try RAPIDS on an AlmaLinux machine, feedback of any kind is very welcome. Contact: [mauro.giacchini@lnl.infn.it](mailto:mauro.giacchini@lnl.infn.it)
+
